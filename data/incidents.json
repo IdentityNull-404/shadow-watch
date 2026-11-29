@@ -1,5 +1,25 @@
 [
   {
+    "id": "college-board-breach-2026-11-26",
+    "date": "2026-11-26",
+    "title": "College Board confirms breach affecting account and financial aid systems",
+    "organization": "College Board",
+    "sector": "Education / Financial aid",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Unexpected password changes were reported November 26; College Board disclosed the intrusion November 27. Names and email addresses of some users were exposed and attackers initiated password resets. New registrations and CSS Profile access were suspended. A separate breach at a financial-aid data vendor is suspected to be related; exposure of tax or income records remains under investigation. Exact intrusion date and affected count are unknown.",
+    "source": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
+    "sourceName": "Reuters, November 28",
+    "confidence": "Organization-confirmed intrusion; preliminary ARTEX attribution reported by Reuters, not independently established.",
+    "connection": "No verified link to tracked infrastructure outages, Optimizely, or federal intrusions. Suspected vendor connection remains under investigation.",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, November 28",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      }
+    ]
+  },
+  {
     "id": "uk-dwp-cyberattack-2026-11-26",
     "date": "2026-11-26",
     "title": "UK Department for Work and Pensions confirms cyberattack",
@@ -71,11 +91,17 @@
     "sector": "U.S. government / Defense / Cloud services",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Reuters reported November 27 that an intrusion was discovered during a system upgrade within the preceding month; exact event date is undisclosed. Application migrations and updates were reportedly paused and some administrative privileges revoked. A source described exploitation of a software vulnerability to access the control plane. The Air Force declined to discuss specific system security. Data theft, scope and actor remain unknown.",
+    "summary": "Reuters reported November 27 that an intrusion was discovered during a system upgrade within the preceding month; exact event date is undisclosed. Application migrations and updates were reportedly paused and some administrative privileges revoked. A source described exploitation of a software vulnerability to access the control plane. The Air Force declined to discuss specific system security. Data theft, scope and actor remain unknown. Subsequent AP reporting describes an intrusion earlier in 2026 and reports mitigation and no impact to mission-critical or classified systems, citing officials and an anonymous source; exact scope remains under investigation.",
     "source": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
     "sourceName": "Reuters, November 27, 2026",
     "confidence": "Credible reporting; no public agency confirmation or technical indicators in the report. Date is reporting date.",
-    "connection": "Cloud One uses Microsoft, Amazon, Oracle and Alphabet services, but no specific provider compromise, matching IOC, shared vulnerability or link to November outages is established."
+    "connection": "Cloud One uses Microsoft, Amazon, Oracle and Alphabet services, but no specific provider compromise, matching IOC, shared vulnerability or link to November outages is established.",
+    "additionalSources": [
+      {
+        "name": "Associated Press, November 29",
+        "url": "https://apnews.com/article/ea8437e0d7d1017838713ef11c984f82"
+      }
+    ]
   },
   {
     "id": "hexpm-registry-intrusion-2026-11-23",
