@@ -1,5 +1,25 @@
 [
   {
+    "id": "uk-dwp-cyberattack-2026-11-26",
+    "date": "2026-11-26",
+    "title": "UK Department for Work and Pensions confirms cyberattack",
+    "organization": "UK Department for Work and Pensions",
+    "sector": "Government / Public benefits",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "An attempted unauthorized access was detected November 26. On November 28 the department confirmed a deliberate cyberattack and said some online services remained unavailable after precautionary shutdowns. Benefit and pension payments continued normally. No evidence of personal data compromise was reported; investigation continues.",
+    "source": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
+    "sourceName": "Reuters, November 28",
+    "confidence": "Department confirmation reported by Reuters and AP; successful access, actor and technical details not established.",
+    "connection": "No verified link to U.S. November outages or other tracked intrusions.",
+    "additionalSources": [
+      {
+        "name": "Associated Press, November 28",
+        "url": "https://apnews.com/article/7ea75dd0b1b54f2ec7242cb9b8fa6c1d"
+      }
+    ]
+  },
+  {
     "id": "booba-water-local-government-2026-11",
     "date": "2026-11-24",
     "title": "Booba ransomware spreads from water facility to local government network",
