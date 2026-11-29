@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-11-29T00:38:04.726499+00:00",
+  "updated_at": "2026-11-29T08:45:29.455662+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-2f79971f3e529c22",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
+      "publisher": "SecurityWeek",
+      "date": "2026-11-29T08:30:58+00:00",
+      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-db9e1de7767d7da0",
       "title": "College Board confirms data breach after unauthorized password changes",
@@ -590,16 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-11-24T16:30:19+00:00",
       "summary": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-e36f6aab2de8b96d",
-      "title": "European Commission confirms data theft in EU Academy breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-24T16:22:44+00:00",
-      "summary": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of users. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
