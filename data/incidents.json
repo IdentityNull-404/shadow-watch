@@ -1,5 +1,45 @@
 [
   {
+    "id": "turnitin-breach-2026-10-01",
+    "date": "2026-10-01",
+    "title": "Turnitin confirms prolonged unauthorized access to academic systems",
+    "organization": "Turnitin",
+    "sector": "Education / Cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "November 30 customer update confirms unauthorized access between October 1 and November 23 via application vulnerabilities affecting four integrity products. Some account names and email addresses may have been accessed; no indication of access to student submissions. Containment validated and services operational, according to vendor.",
+    "source": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026",
+    "sourceName": "Turnitin CEO, November 30",
+    "confidence": "Vendor-confirmed intrusion; scope and attribution under investigation.",
+    "connection": "No verified connection to College Board or tracked infrastructure outages.",
+    "additionalSources": [
+      {
+        "name": "Cybersecurity News, December 1",
+        "url": "https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/"
+      }
+    ]
+  },
+  {
+    "id": "easydns-breach-2026-11-25",
+    "date": "2026-11-25",
+    "title": "easyDNS confirms customer data and AWS credential breach",
+    "organization": "easyDNS",
+    "sector": "DNS / Cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Intrusion November 25, detected November 26 and disclosed November 27; December 1 specialist reporting corroborates exposure of customer contact details, limited billing information, AWS keys and mailbox password hashes. Some customers reported unauthorized use of AWS keys. Provider reports no operational disruption to DNS or email. Affected users should rotate AWS keys and mailbox passwords.",
+    "source": "https://easydns.com/blog/2026/11/27/easydns-data-breach/",
+    "sourceName": "easyDNS, November 27",
+    "confidence": "Provider-confirmed intrusion; actor unknown.",
+    "connection": "No verified link to tracked November outages or Optimizely.",
+    "additionalSources": [
+      {
+        "name": "SecurityWeek, December 1",
+        "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
+      }
+    ]
+  },
+  {
     "id": "college-board-breach-2026-11-26",
     "date": "2026-11-26",
     "title": "College Board confirms breach affecting account and financial aid systems",
@@ -897,7 +937,7 @@
     "sector": "Supply chain",
     "type": "Confirmed cyberattack",
     "severity": "critical",
-    "summary": "On November 16, attackers exploited Optimizely Web Experimentation to inject malicious JavaScript into customer sites associated with at least 178 organizations. Researchers identified cryptocurrency-address substitution, payment-card skimming, and conditional delivery of iOS exploit stages; successful iPhone compromise and the number of stolen cards are not established. On November 17 researchers also reported related malicious script delivery through Kissmetrics, StorifyMe and Minute.ly, with shared loader/infrastructure observations. Optimizely said it fixed the vulnerability and removed injected code. StorifyMe separately confirmed unauthorized JavaScript reached some customer integrations, said it removed code and disabled custom JavaScript, and reported no verified device compromise or data theft; investigation continues. Report URI researcher says CSP blocked malicious execution at 24 of 159 assessed organizations and blocked data theft at 17 more; exposure does not prove successful compromise. November 24 update: secondary KEV reporting identifies CVE-2026-132224 as added to CISA's exploited catalog, with a November 27 federal remediation deadline; direct catalog retrieval was not completed.",
+    "summary": "On November 16, attackers exploited Optimizely Web Experimentation to inject malicious JavaScript into customer sites associated with at least 178 organizations. Researchers identified cryptocurrency-address substitution, payment-card skimming, and conditional delivery of iOS exploit stages; successful iPhone compromise and the number of stolen cards are not established. On November 17 researchers also reported related malicious script delivery through Kissmetrics, StorifyMe and Minute.ly, with shared loader/infrastructure observations. Optimizely said it fixed the vulnerability and removed injected code. StorifyMe separately confirmed unauthorized JavaScript reached some customer integrations, said it removed code and disabled custom JavaScript, and reported no verified device compromise or data theft; investigation continues. Report URI researcher says CSP blocked malicious execution at 24 of 159 assessed organizations and blocked data theft at 17 more; exposure does not prove successful compromise. November 24 update: secondary KEV reporting identifies CVE-2026-132224 as added to CISA's exploited catalog, with a November 27 federal remediation deadline; direct catalog retrieval was not completed. December 1 reporting describes WhatsApp's November 30 warning and planned mandatory iOS updates for vulnerable devices amid website-delivered malware campaigns. The specific campaign prompting WhatsApp's warning is not confirmed.",
     "source": "https://www.reuters.com/legal/government/popular-websites-subverted-bid-steal-crypto-target-iphone-users-2026-11-17/",
     "sourceName": "Reuters",
     "confidence": "High (compromise)",
@@ -934,6 +974,10 @@
       {
         "name": "CybersecurityNews.us, KEV reporting",
         "url": "https://cybersecuritynews.us/cve/CVE-2026-132224"
+      },
+      {
+        "name": "The Hacker News, Dec. 1 — WhatsApp iOS update requirement and OPTIMJACK context",
+        "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
       }
     ]
   },
