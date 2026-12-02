@@ -1,5 +1,29 @@
 [
   {
+    "id": "700credit-intrusion-2026-10-28",
+    "date": "2026-10-28",
+    "title": "Michigan-based 700Credit reports new web application intrusion",
+    "organization": "700Credit",
+    "sector": "Financial services / Credit reporting",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "California regulator lists an October 28–30, 2026 incident reported November 27. December 1 reporting describes company-confirmed unauthorized server access and possible exposure of identity and credit-related information, including Social Security numbers and financial account information. Affected population and actual exfiltration remain undetermined. Separate from the October 2025 breach.",
+    "source": "https://oag.ca.gov/privacy/databreach/list",
+    "sourceName": "California Attorney General breach registry",
+    "confidence": "Regulatory filing corroborates dates; unauthorized access described in secondary reporting. Data theft and scope remain under investigation.",
+    "connection": "No verified connection to November infrastructure outages or the prior 700Credit breach.",
+    "additionalSources": [
+      {
+        "name": "Ally Incident Briefings, December 1",
+        "url": "https://www.ally.security/incidents/700credit-web-application-server-intrusion-2026"
+      },
+      {
+        "name": "SecurTek Security, December 1",
+        "url": "https://securteksecurity.com/news/700credit-breach-ssns-credit-reports-potentially-exfiltrated"
+      }
+    ]
+  },
+  {
     "id": "cyberav3ngers-ot-campaign-2026-11-30",
     "date": "2026-11-30",
     "title": "Research reveals CyberAv3ngers campaign targeting water and energy control systems",
