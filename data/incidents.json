@@ -1089,7 +1089,7 @@
     "sector": "Aviation",
     "type": "Service outage",
     "severity": "critical",
-    "summary": "Network and communications disruption caused a nationwide ground stop. Published explanations cite equipment and network instability; no verified cyberattack identified. November 19 reporting of FAA investigation: instability affected 17 of 22 en-route centers; about 1,000 connection attempts every 4–5 seconds; potential origins included Amarillo radar site and El Dorado router installation. These are investigated technical sources, not proof of malicious traffic.",
+    "summary": "Network and communications disruption caused a nationwide ground stop. Published explanations cite equipment and network instability; no verified cyberattack identified. November 19 reporting of FAA investigation: instability affected 17 of 22 en-route centers; about 1,000 connection attempts every 4–5 seconds; potential origins included Amarillo radar site and El Dorado router installation. These are investigated technical sources, not proof of malicious traffic. December 2 update: Transportation Secretary Sean Duffy requested an inspector general investigation into contractor network management, contractual compliance and FAA oversight. Officials attributed the failure to configuration and monitoring problems; L3Harris disputed allegations that it withheld logs, saying FAA had access beginning November 14. No malicious intrusion established.",
     "source": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
     "sourceName": "FAA",
     "confidence": "High (outage)",
@@ -1102,6 +1102,14 @@
       {
         "name": "Anadolu Agency — Nov. 19 technical incident analysis and researcher interviews",
         "url": "https://mobil.aa.com.tr/en/americas/microsoft-faa-disruptions-optimizely-attack-expose-tech-dependencies/4130429"
+      },
+      {
+        "name": "Reuters, December 2, 2026",
+        "url": "https://www.reuters.com/business/autos-transportation/l3harris-refuses-turn-over-logs-november-ground-stop-issue-us-says-2026-12-02/"
+      },
+      {
+        "name": "Associated Press, December 2, 2026",
+        "url": "https://apnews.com/article/9aa384320986bf68462b6deab83591c8"
       }
     ]
   },
