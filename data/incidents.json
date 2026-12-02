@@ -1,5 +1,25 @@
 [
   {
+    "id": "accenture-inc-ransom-claim-2026-12-02",
+    "date": "2026-12-02",
+    "title": "Accenture investigates INC Ransom data theft claim",
+    "organization": "Accenture",
+    "sector": "IT services / Third-party risk",
+    "type": "Ransomware claim",
+    "severity": "high",
+    "summary": "INC Ransom claims theft of more than 35 GB of company and contractor-client files. Accenture told Cybernews it is investigating an issue confined to one environment, with no evidence of widespread impact. The alleged theft volume, cloud credential exposure, entry vector and encryption remain unverified. Date refers to public reporting, not intrusion onset.",
+    "source": "https://cybernews.com/security/accenture-inc-ransom-claims-data-breach/",
+    "sourceName": "Cybernews, December 2, 2026",
+    "confidence": "Company acknowledges investigation; attacker claims unverified.",
+    "connection": "No verified connection to November infrastructure outages or the July Accenture incident.",
+    "additionalSources": [
+      {
+        "name": "SECNEWS, December 2",
+        "url": "https://secnews.co.uk/2026/12/accenture-inc-ransom-claim-35gb-client-files/"
+      }
+    ]
+  },
+  {
     "id": "700credit-intrusion-2026-10-28",
     "date": "2026-10-28",
     "title": "Michigan-based 700Credit reports new web application intrusion",
