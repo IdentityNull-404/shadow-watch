@@ -1,8 +1,108 @@
 {
-  "updated_at": "2026-12-01T11:48:58.300420+00:00",
+  "updated_at": "2026-12-02T10:51:19.728189+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-b2659a44053d01c8",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-02T09:26:17+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android de",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-092250344a31ec18",
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-02T08:15:56+00:00",
+      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-3821056ce961c81f",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-02T06:22:12+00:00",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely fami",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-6e33af26d65f2a83",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-01T19:59:41+00:00",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-c68839ac8168621a",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-01T18:07:57+00:00",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-c703e7c4e607a050",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-01T16:50:26+00:00",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versio",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": true
+    },
+    {
+      "id": "story-2edff55d7444571a",
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-01T14:18:36+00:00",
+      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-6d6531a65ffe98cc",
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-01T13:37:38+00:00",
+      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": true
+    },
+    {
+      "id": "story-19c40cb1bb38b95d",
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-01T13:27:50+00:00",
+      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-b852217eb127e542",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-01T12:36:27+00:00",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply ch",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-4735b1f9d653efd6",
       "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
@@ -500,106 +600,6 @@
       "publisher": "The Hacker News",
       "date": "2026-11-27T05:48:20+00:00",
       "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been trac",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-08c326dd24dcd490",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-26T17:15:27+00:00",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-e424a6c10fc1b866",
-      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-26T17:06:55+00:00",
-      "summary": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-928a41a9b2193962",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-26T15:23:28+00:00",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-0574110d7d17666e",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "publisher": "The Hacker News",
-      "date": "2026-11-26T15:13:41+00:00",
-      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-a179a17c70a588b1",
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-26T13:04:06+00:00",
-      "summary": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-92401dca047c23f9",
-      "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-      "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-26T11:50:17+00:00",
-      "summary": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-5b03a45cee39b79a",
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-26T11:35:25+00:00",
-      "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-54cc21ceab246c65",
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-      "publisher": "The Hacker News",
-      "date": "2026-11-26T10:57:55+00:00",
-      "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure ",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-5e5b0d3bb248d414",
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "publisher": "The Hacker News",
-      "date": "2026-11-26T10:57:25+00:00",
-      "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not ac",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-ccd06b47066e272e",
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-26T08:32:10+00:00",
-      "summary": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
