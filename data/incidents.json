@@ -1,5 +1,25 @@
 [
   {
+    "id": "foxconn-breach-2026-12-02",
+    "date": "2026-12-02",
+    "title": "Foxconn confirms server compromise following extortion claim",
+    "organization": "Foxconn (Hon Hai)",
+    "sector": "Electronics manufacturing / Supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "On December 2 Foxconn confirmed compromised servers had been secured and vulnerabilities patched. Operations remain normal and no malicious encryption was detected. WhiteArmor claimed data theft on November 29 and demanded $15 million; the claimed volume and data categories remain unverified. Intrusion onset is undisclosed.",
+    "source": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "sourceName": "BleepingComputer, December 2, 2026 (company statement)",
+    "confidence": "Server compromise confirmed by company; extortion attribution and theft scope remain claims.",
+    "connection": "No verified connection to November US infrastructure outages or Accenture. No confirmed downstream product compromise.",
+    "additionalSources": [
+      {
+        "name": "The Record, December 2, 2026",
+        "url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+      }
+    ]
+  },
+  {
     "id": "osaic-wealth-breach-2026-11-01",
     "date": "2026-11-01",
     "title": "Osaic Wealth breach affects 3.3 million individuals",
