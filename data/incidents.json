@@ -1,5 +1,19 @@
 [
   {
+    "id": "osaic-wealth-breach-2026-11-01",
+    "date": "2026-11-01",
+    "title": "Osaic Wealth breach affects 3.3 million individuals",
+    "organization": "Osaic Wealth",
+    "sector": "Financial services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 2 reporting citing company breach notices and an Oregon Department of Justice filing identifies 3,336,120 affected individuals. Unauthorized access occurred November 1–9, 2026; potentially exposed information includes names, Social Security numbers, account numbers and contact details. The company reports securing its systems and offering monitoring.",
+    "source": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+    "sourceName": "SecurityWeek, December 2, 2026",
+    "confidence": "Company notices and regulatory filing described by SecurityWeek; attacker identity and entry vector unknown.",
+    "connection": "No verified technical connection to November infrastructure outages."
+  },
+  {
     "id": "accenture-inc-ransom-claim-2026-12-02",
     "date": "2026-12-02",
     "title": "Accenture investigates INC Ransom data theft claim",
