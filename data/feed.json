@@ -1,8 +1,138 @@
 {
-  "updated_at": "2026-12-02T10:51:19.728189+00:00",
+  "updated_at": "2026-12-03T13:23:37.411174+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-3f77abe571516eb4",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-03T12:34:55+00:00",
+      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These are",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-9dea857b7a6fa244",
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-03T12:01:49+00:00",
+      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-8f2edfabdc100619",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-03T11:33:14+00:00",
+      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-464ff961f9b82e3c",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-03T09:08:34+00:00",
+      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-cb9a511461b24048",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-03T08:56:46+00:00",
+      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest clo",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-8c9e07c24d82057a",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-03T06:44:42+00:00",
+      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of ",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-9a84c23261ae5953",
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-03T05:44:47+00:00",
+      "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-fc92308284c5902f",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-02T22:32:39+00:00",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-fb83346b4abe235d",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-02T20:57:23+00:00",
+      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-2623085bb4cab07d",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-02T19:30:57+00:00",
+      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-af78e2dcb75abf7b",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-02T19:28:48+00:00",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-039492cc4b88ec26",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-02T16:06:23+00:00",
+      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-a201ff6868516883",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-02T13:05:42+00:00",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-b2659a44053d01c8",
       "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
@@ -21,7 +151,7 @@
       "date": "2026-12-02T08:15:56+00:00",
       "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-3821056ce961c81f",
@@ -470,136 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-11-27T15:09:40+00:00",
       "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-ebebe104d19597b0",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-27T14:22:06+00:00",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [.",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-a939823268298b23",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "publisher": "CISA",
-      "date": "2026-11-27T12:00:00+00:00",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulner",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-c60eeeaa334b435f",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "publisher": "The Hacker News",
-      "date": "2026-11-27T11:49:34+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bo",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-71303f180a77ed09",
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-27T11:00:00+00:00",
-      "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Ca",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-83cdb5b5663a9fe9",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-27T10:10:15+00:00",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-fee57041a852eff6",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-27T09:56:36+00:00",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-ebd56ce0aa604265",
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-27T09:30:54+00:00",
-      "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-d8fcf47e119ce6e7",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "publisher": "The Hacker News",
-      "date": "2026-11-27T09:29:30+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only w",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-553e4237c00d66bc",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges",
-      "publisher": "BleepingComputer",
-      "date": "2026-11-27T08:06:58+00:00",
-      "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-ae2c9dfba41e1efb",
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-27T07:44:49+00:00",
-      "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-0434c971935f3bbd",
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised",
-      "publisher": "SecurityWeek",
-      "date": "2026-11-27T07:36:14+00:00",
-      "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-979e934b372966d4",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "publisher": "The Hacker News",
-      "date": "2026-11-27T06:04:20+00:00",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure ",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-27f1645ed04a4e7e",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "publisher": "The Hacker News",
-      "date": "2026-11-27T05:48:20+00:00",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been trac",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
