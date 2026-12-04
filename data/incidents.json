@@ -1,5 +1,19 @@
 [
   {
+    "id": "texas-ers-cyber-incident-2026-12-03",
+    "date": "2026-12-03",
+    "title": "Texas retirement agency suspends benefits portal following cybersecurity incident",
+    "organization": "Employees Retirement System of Texas",
+    "sector": "Government / Financial services",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "On December 3 ERS disclosed a cybersecurity incident that forced its online member portal offline. The agency said pension payments and benefits were uninterrupted and member data was not accessed. ERS serves over 552,500 health insurance beneficiaries and manages approximately $46 billion in retirement trust assets. The cause and restoration timeline remain undisclosed.",
+    "source": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+    "sourceName": "Texas Tribune, updated December 3, 2026",
+    "confidence": "Agency-confirmed cybersecurity incident and portal disruption; malicious intrusion and data theft not established.",
+    "connection": "TCEQ disclosed a separate cyber incident December 2. Both agencies are working with Texas Cyber Command; no common vendor, exploit, indicators or actor established. No verified connection to November infrastructure incidents."
+  },
+  {
     "id": "inception-five-extortion-2026-12-02",
     "date": "2026-12-02",
     "reportedDate": "2026-12-03",
