@@ -1,5 +1,46 @@
 [
   {
+    "id": "inception-five-extortion-2026-12-02",
+    "date": "2026-12-02",
+    "reportedDate": "2026-12-03",
+    "title": "Inception claims data theft from Delta, Hilton, Roche and two other companies",
+    "organization": "Delta Air Lines / Hilton / Roche / Vail Resorts / Texas Roadhouse",
+    "sector": "Aviation / Hospitality / Healthcare",
+    "type": "Ransomware claim",
+    "severity": "high",
+    "summary": "Inception listed five companies December 2 with a December 4 deadline. Claimed data theft and passport and loyalty account exposure are unverified; no encryption or operational disruption established. Travelers should monitor rewards accounts through official channels.",
+    "source": "https://ransomnews.com/inception-delta-hilton-roche-lure-domains-2026/",
+    "sourceName": "Ransomnews, December 3, 2026",
+    "confidence": "Extortion listings reported by multiple trackers; underlying theft and scope unverified.",
+    "connection": "Researchers report impersonation domain patterns and cite Okta assessment of possible ShinyHunters relationship, disputed by Inception. No verified link to November outages.",
+    "additionalSources": [
+      {
+        "name": "Hacked.com, December 3",
+        "url": "https://hacked.com/news/inception-delta-hilton-loyalty-data-claims/"
+      }
+    ]
+  },
+  {
+    "id": "tceq-cyber-outage-2026-12-02",
+    "date": "2026-12-02",
+    "title": "Texas environmental agency confirms cyber-related IT outage",
+    "organization": "Texas Commission on Environmental Quality",
+    "sector": "Government / Environmental regulation",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Agency reported a cyber incident disrupting website, telephone, VPN and reporting software. Texas Cyber Command is assisting. Public information requirements temporarily suspended; core permit reviews and investigations expected to continue.",
+    "source": "https://www.texasattorneygeneral.gov/open-government/governmental-bodies/catastrophe-notice/catastrophe-notices/texas-commission-environmental-quality-2026-12-02",
+    "sourceName": "Texas Attorney General, December 2, 2026",
+    "confidence": "Disruption and agency acknowledgment confirmed; malicious intrusion and data exposure not established.",
+    "connection": "No verified connection to November infrastructure incidents.",
+    "additionalSources": [
+      {
+        "name": "Texas Tribune, December 2",
+        "url": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/"
+      }
+    ]
+  },
+  {
     "id": "cyberstrikeai-isp-2026-12-01",
     "date": "2026-12-01",
     "title": "Microsoft documents AI-assisted ISP intrusion",
