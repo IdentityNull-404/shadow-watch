@@ -55,7 +55,8 @@
     "source": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
     "sourceName": "SecurityWeek, December 2, 2026",
     "confidence": "Company notices and regulatory filing described by SecurityWeek; attacker identity and entry vector unknown.",
-    "connection": "No verified technical connection to November infrastructure outages."
+    "connection": "No verified technical connection to November infrastructure outages.",
+    "reportedDate": "2026-12-02"
   },
   {
     "id": "accenture-inc-ransom-claim-2026-12-02",
@@ -237,7 +238,8 @@
         "name": "BleepingComputer, November 27",
         "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
       }
-    ]
+    ],
+    "reportedDate": "2026-12-03"
   },
   {
     "id": "usaf-cloud-one-reported-intrusion-2026-11-27",
