@@ -1,5 +1,45 @@
 [
   {
+    "id": "huntress-entra-device-phishing-2026-12-03",
+    "date": "2026-12-03",
+    "title": "Huntress identifies device-code phishing campaign across 305 organizations",
+    "organization": "Microsoft Entra ID customers",
+    "sector": "Cloud services / Identity",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Huntress disclosed November 2026 telemetry showing 468 unauthorized device registrations across 326 identities in 305 organizations. Password resets alone may not remove unauthorized access. Administrators should remove rogue devices, revoke sessions and reset credentials.",
+    "source": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+    "sourceName": "Huntress technical research, December 3, 2026",
+    "confidence": "Observed malicious activity confirmed by researchers; actor unknown.",
+    "connection": "No verified connection to November Microsoft 365 outage or other infrastructure incidents.",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+      }
+    ]
+  },
+  {
+    "id": "acronis-kev-2026-87887",
+    "date": "2026-12-03",
+    "title": "CISA lists actively exploited Acronis backup vulnerability",
+    "organization": "Acronis",
+    "sector": "Cloud hosting / Backup software",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "CISA added CVE-2026-87887 to KEV on December 3; Canadian Cyber Centre issued an advisory December 4. Affected Linux hosting backup integrations may disclose sensitive information. Federal remediation deadline December 17. Follow vendor mitigations.",
+    "source": "https://www.cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
+    "sourceName": "Canadian Centre for Cyber Security, December 4, 2026",
+    "confidence": "Active exploitation established by KEV listing; victim count and attribution unknown.",
+    "connection": "No verified link to November outage cluster.",
+    "additionalSources": [
+      {
+        "name": "Acronis vendor advisory",
+        "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+      }
+    ]
+  },
+  {
     "id": "texas-ers-cyber-incident-2026-12-03",
     "date": "2026-12-03",
     "title": "Texas retirement agency suspends benefits portal following cybersecurity incident",
