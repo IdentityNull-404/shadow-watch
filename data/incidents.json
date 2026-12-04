@@ -1163,7 +1163,7 @@
     "sector": "Aviation",
     "type": "Service outage",
     "severity": "critical",
-    "summary": "Network and communications disruption caused a nationwide ground stop. Published explanations cite equipment and network instability; no verified cyberattack identified. November 19 reporting of FAA investigation: instability affected 17 of 22 en-route centers; about 1,000 connection attempts every 4–5 seconds; potential origins included Amarillo radar site and El Dorado router installation. These are investigated technical sources, not proof of malicious traffic. December 2 update: Transportation Secretary Sean Duffy requested an inspector general investigation into contractor network management, contractual compliance and FAA oversight. Officials attributed the failure to configuration and monitoring problems; L3Harris disputed allegations that it withheld logs, saying FAA had access beginning November 14. No malicious intrusion established.",
+    "summary": "Network and communications disruption caused a nationwide ground stop. Published explanations cite equipment and network instability; no verified cyberattack identified. November 19 reporting of FAA investigation: instability affected 17 of 22 en-route centers; about 1,000 connection attempts every 4–5 seconds; potential origins included Amarillo radar site and El Dorado router installation. These are investigated technical sources, not proof of malicious traffic. December 2 update: Transportation Secretary Sean Duffy requested an inspector general investigation into contractor network management, contractual compliance and FAA oversight. Officials attributed the failure to configuration and monitoring problems; L3Harris disputed allegations that it withheld logs, saying FAA had access beginning November 14. No malicious intrusion established. December 3 update: DOT requested an independent Inspector General investigation into L3Harris contract performance and an audit of FAA oversight, citing preliminary concerns about testing, installation quality and incident response. Misconduct is not established.",
     "source": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
     "sourceName": "FAA",
     "confidence": "High (outage)",
@@ -1184,8 +1184,13 @@
       {
         "name": "Associated Press, December 2, 2026",
         "url": "https://apnews.com/article/9aa384320986bf68462b6deab83591c8"
+      },
+      {
+        "name": "US DOT memorandum requesting OIG investigation, December 3, 2026",
+        "url": "https://www.transportation.gov/sites/dot.gov/files/2026-12/Memo%20to%20the%20OIG.pdf"
       }
-    ]
+    ],
+    "reportedDate": "2026-12-03"
   },
   {
     "id": "microsoft-phishing-2026",
