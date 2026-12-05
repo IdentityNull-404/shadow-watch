@@ -1,5 +1,40 @@
 [
   {
+    "id": "ionos-public-cloud-2026-12-03",
+    "date": "2026-12-03",
+    "title": "IONOS confirms unauthorized public cloud access",
+    "organization": "IONOS",
+    "sector": "Cloud infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "On December 3 IONOS confirmed unauthorized access and precautionary service restrictions. VPN gateway disruptions were reported from November 29; network provisioning and Kubernetes management were also degraded. Intrusion onset, customer data exposure and victim count are undisclosed.",
+    "source": "https://status.ionos.cloud/",
+    "sourceName": "IONOS Cloud official status advisory, December 3, 2026",
+    "confidence": "Vendor confirms unauthorized access; theft and causal relationship to every outage unconfirmed.",
+    "connection": "No verified connection to November infrastructure incidents or Acquia."
+  },
+  {
+    "id": "global-affairs-canada-nexcol-2026-11-25",
+    "date": "2026-11-25",
+    "reportedDate": "2026-12-02",
+    "title": "Canada confirms export-control system breach affecting 125,000 documents",
+    "organization": "Global Affairs Canada",
+    "sector": "Government / Trade",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Detected November 25; export permit services restored November 28. December 2 government update identifies approximately 125,000 affected documents and 4,600 affected individuals or organizations, all notified. Officials assess possible AI-enabled activity.",
+    "source": "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html",
+    "sourceName": "Global Affairs Canada, December 2, 2026",
+    "additionalSources": [
+      {
+        "name": "Initial government statement, November 30",
+        "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"
+      }
+    ],
+    "confidence": "Government-confirmed breach and affected counts; AI assistance assessed, actor unknown.",
+    "connection": "No verified connection to US infrastructure outages or other AI-assisted attacks."
+  },
+  {
     "id": "cisa-pingidm-azure-kev-2026-12-04",
     "date": "2026-12-04",
     "reportedDate": "2026-12-05",
