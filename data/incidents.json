@@ -1,5 +1,26 @@
 [
   {
+    "id": "acquia-cloud-2026-11-19",
+    "date": "2026-11-19",
+    "reportedDate": "2026-12-04",
+    "title": "Acquia cloud intrusion puts customer and third-party credentials at risk",
+    "organization": "Acquia",
+    "sector": "Cloud services / Supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Suspected malicious activity began November 19 and was detected November 21. Renewed suspicious activity on November 27 interrupted recovery. December 3 vendor guidance expanded credential replacement requirements to secrets in files, databases and configuration, including SAML keys. December 4 SecurityWeek reporting corroborates the incident. Customer websites remained operational during initial containment. Actual theft scope and victim count remain unknown.",
+    "source": "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident",
+    "sourceName": "Acquia customer guidance, updated December 3, 2026",
+    "confidence": "Malicious activity documented; copying of customer configuration data remains preliminary.",
+    "connection": "Potential downstream credential exposure; no verified shared actor, vulnerability or infrastructure with Optimizely or November outages.",
+    "additionalSources": [
+      {
+        "name": "SecurityWeek, December 4, 2026",
+        "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+      }
+    ]
+  },
+  {
     "id": "huntress-entra-device-phishing-2026-12-03",
     "date": "2026-12-03",
     "title": "Huntress identifies device-code phishing campaign across 305 organizations",
