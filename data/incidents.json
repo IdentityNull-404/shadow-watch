@@ -1,5 +1,26 @@
 [
   {
+    "id": "cisa-pingidm-azure-kev-2026-12-04",
+    "date": "2026-12-04",
+    "reportedDate": "2026-12-05",
+    "title": "CISA reportedly adds exploited PingIDM and Azure API Management vulnerabilities",
+    "organization": "Ping Identity / Microsoft",
+    "sector": "Cloud / Identity infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 5 reporting describes December 4 KEV additions for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 based on active exploitation. Specific victims and intrusion dates are not established. Administrators should consult vendor remediation guidance.",
+    "source": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "sourceName": "The Hacker News, December 5, 2026",
+    "confidence": "Active exploitation reported by security press citing CISA; original catalog entries not independently retrieved during this review.",
+    "connection": "Azure API Management also appears in November Norwegian energy incident reporting; matching CVE or common actor not established.",
+    "additionalSources": [
+      {
+        "name": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ]
+  },
+  {
     "id": "acquia-cloud-2026-11-19",
     "date": "2026-11-19",
     "reportedDate": "2026-12-04",
