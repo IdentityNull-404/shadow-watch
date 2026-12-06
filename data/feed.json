@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-06T07:29:59.621403+00:00",
+  "updated_at": "2026-12-06T17:07:45.300075+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-47bb5fe1e9f7122c",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-06T15:13:25+00:00",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-90ab452b86fb6579",
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -31,7 +41,7 @@
       "date": "2026-12-05T15:05:15+00:00",
       "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-c73bbbf48813a4cb",
@@ -590,16 +600,6 @@
       "publisher": "SecurityWeek",
       "date": "2026-12-01T13:27:50+00:00",
       "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-b852217eb127e542",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-01T12:36:27+00:00",
-      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply ch",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
