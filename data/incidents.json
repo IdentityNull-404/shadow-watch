@@ -1,5 +1,26 @@
 [
   {
+    "id": "nrg-energy-2026-12-04",
+    "date": "2026-12-04",
+    "reportedDate": "2026-12-04",
+    "title": "NRG Energy discloses unauthorized acquisition of customer data",
+    "organization": "NRG Energy",
+    "sector": "Energy / Utilities",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 4 SEC filing confirms unauthorized third party obtained company data, primarily customer and prospective customer names, addresses and dates of birth. Intrusion date and victim count undisclosed. NRG reports no impact to generation or customer service; investigation ongoing.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm",
+    "sourceName": "NRG Energy SEC Form 8-K, December 4, 2026",
+    "additionalSources": [
+      {
+        "name": "SEC filing index",
+        "url": "https://www.sec.gov/Archives/edgar/data/1013871/0001104659-26-134787-index.html"
+      }
+    ],
+    "confidence": "Company-confirmed unauthorized data acquisition; method and actor unknown. Date is disclosure date, not intrusion date.",
+    "connection": "No verified connection to November infrastructure incidents. No reported operational power impact."
+  },
+  {
     "id": "pipedream-2026-12-02",
     "date": "2026-12-02",
     "reportedDate": "2026-12-05",
