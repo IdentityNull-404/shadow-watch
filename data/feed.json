@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:02:09.512255+00:00",
+  "updated_at": "2026-12-06T07:29:59.621403+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
@@ -11,7 +11,7 @@
       "date": "2026-12-05T20:33:30+00:00",
       "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-3ccc371bffd4038a",
