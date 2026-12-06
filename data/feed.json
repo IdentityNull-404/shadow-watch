@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-06T17:07:45.300075+00:00",
+  "updated_at": "2026-12-06T23:21:31.214440+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-afb17754f4a00370",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-06T21:01:30+00:00",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-75d05deb5295f967",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-06T18:36:49+00:00",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-d969c555f3b1bf5a",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-06T17:23:14+00:00",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-47bb5fe1e9f7122c",
       "title": "Monash IVF data breach exposes fertility, patient data",
@@ -572,36 +602,6 @@
       "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versio",
       "status": "Developing / unverified lead",
       "potential_duplicate": true
-    },
-    {
-      "id": "story-2edff55d7444571a",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-01T14:18:36+00:00",
-      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-6d6531a65ffe98cc",
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-01T13:37:38+00:00",
-      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": true
-    },
-    {
-      "id": "story-19c40cb1bb38b95d",
-      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-01T13:27:50+00:00",
-      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
     }
   ]
 }
