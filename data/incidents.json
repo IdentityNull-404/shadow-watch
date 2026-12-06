@@ -1,5 +1,47 @@
 [
   {
+    "id": "pipedream-2026-12-02",
+    "date": "2026-12-02",
+    "reportedDate": "2026-12-05",
+    "title": "Pipedream confirms API key theft and shuts down integration platform",
+    "organization": "Pipedream",
+    "sector": "Cloud / Software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Vendor reports development environment intrusion December 2, workspace compromise and static API key theft December 3, and precautionary shutdown December 4. December 5 update confirms unauthorized requests to third-party services. Affected customers notified; rotate exposed keys at issuing services.",
+    "source": "https://status.pipedream.com/",
+    "sourceName": "Pipedream official status, December 5, 2026",
+    "additionalSources": [
+      {
+        "name": "Tasklet downstream incident update",
+        "url": "https://trust.tasklet.ai/updates"
+      }
+    ],
+    "confidence": "Vendor-confirmed intrusion and key theft; agentic framework involvement assessed, not independently established.",
+    "connection": "No verified connection to November infrastructure incidents."
+  },
+  {
+    "id": "mixpanel-2026-11-26",
+    "date": "2026-11-26",
+    "reportedDate": "2026-12-05",
+    "title": "Mixpanel confirms new third-party software-related breach",
+    "organization": "Mixpanel",
+    "sector": "Cloud / Analytics",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 5 vendor timeline identifies exploitation beginning November 26, detection November 30 and remediation December 1. A subset of customers affected; notifications began December 4. Vendor revoked third-party OAuth access and restricted API authentication. Scope remains under investigation.",
+    "source": "https://trust.mixpanel.com/updates",
+    "sourceName": "Mixpanel Trust Center, December 5, 2026",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+      }
+    ],
+    "confidence": "Vendor-confirmed unauthorized activity; affected data and actor not established.",
+    "connection": "No verified connection to Optimizely or November outages."
+  },
+  {
     "id": "ionos-public-cloud-2026-12-03",
     "date": "2026-12-03",
     "title": "IONOS confirms unauthorized public cloud access",
