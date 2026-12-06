@@ -692,10 +692,10 @@
     "sector": "Telecommunications / Network devices / Remote administration",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "GL.iNet disclosed November 20 that an unauthorized party exploited a vulnerability in its cloud remote-management service to install malware on a subset of routers and KVM devices. Its notice updated November 21 says the cloud attack path was closed, but malware on previously compromised devices may remain. It provided inspection instructions and scheduled stable security firmware for November 22; availability must be checked by model. Independent community researchers reported root-level reverse shells on some GL-AXT1800 devices, including connections to 170.39.226.219, but this indicator and proposed code-level root cause are not yet confirmed by the manufacturer. The number of affected devices, actor, data theft, and downstream impact on KVM-attached computers remain unknown. Owners should follow vendor inspection and recovery instructions, install official firmware, and revoke potentially exposed VPN credentials or SSH keys if compromise is found.",
+    "summary": "GL.iNet confirmed unauthorized GoodCloud activity dating to November 19, 2026, exploiting a messaging-service permission configuration error to send commands to connected routers and KVMs; malware was found on some devices. The cloud-side path was corrected November 20. In its December 4 update, the vendor confirmed that reverse-shell connections matching its specified November 20–21 time window, destination 170.39.226.219 and port criteria were its own remediation activity, not independently established attacker traffic. December 5 reporting describes researcher concerns about unencrypted remediation connections, but no evidence of third-party interception. Some KVM models have cloud services enabled by default. Device count, actor and impact on attached computers remain unknown. Install current official firmware, rotate potentially exposed credentials, and reinstall without retaining settings if compromise is suspected.",
     "source": "https://www.gl-inet.com/en-eu/blogs/blog/glinet-security-notice-2026-11-20",
     "sourceName": "GL.iNet official security notice, issued November 20 and updated November 21, 2026",
-    "confidence": "High for vendor-confirmed exploitation and malware installation; community reverse-shell details independently reported but not vendor-confirmed",
+    "confidence": "Vendor-confirmed exploitation and malware; specified remediation traffic vendor-confirmed, interception not established.",
     "connection": "Cloud remote management was the confirmed entry pathway. No evidence connects this incident to the November Microsoft 365, FAA, Chase, United Airlines, NSANet or Optimizely events.",
     "additionalSources": [
       {
@@ -705,6 +705,14 @@
       {
         "name": "Community technical investigation, November 21–22, 2026; not vendor-confirmed",
         "url": "https://github.com/RemoteToHome-io/gl-security-incident-2026"
+      },
+      {
+        "name": "GL.iNet official incident timeline, December 4, 2026",
+        "url": "https://www.gl-inet.com/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04"
+      },
+      {
+        "name": "BleepingComputer, December 5, 2026",
+        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
       }
     ]
   },
