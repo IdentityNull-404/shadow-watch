@@ -1,5 +1,55 @@
 [
   {
+    "id": "exchange-owa-2026-12-06",
+    "date": "2026-12-06",
+    "reportedDate": "2026-12-07",
+    "title": "Microsoft confirms active exploitation of Exchange OWA zero-day CVE-2026-145693",
+    "organization": "Microsoft Exchange",
+    "sector": "Information Technology / Email",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Microsoft confirms exploitation of an on-premises Exchange webmail vulnerability. No permanent patch at disclosure; emergency mitigation available. Exchange Online unaffected. Victims and actor not disclosed.",
+    "source": "https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693",
+    "sourceName": "Microsoft Security Response Center",
+    "additionalSources": [
+      {
+        "name": "Microsoft Exchange Team mitigation guidance",
+        "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+      }
+    ],
+    "confidence": "Vendor-confirmed exploitation; date is disclosure date, not first attack date.",
+    "connection": "Same mitigation as CVE-2026-42897, but shared root cause or actor not established. No verified link to November Microsoft 365 outage."
+  },
+  {
+    "id": "lg-energy-solution-2026-12-06",
+    "date": "2026-12-06",
+    "reportedDate": "2026-12-07",
+    "title": "LG Energy Solution cyberattack halts global production; Michigan plants restart",
+    "organization": "LG Energy Solution",
+    "sector": "Manufacturing / Automotive",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "External attack detected December 6 prompted precautionary shutdown of all 15 production facilities. Seven restarted December 7, including Holland and Lansing, Michigan; eight remained offline. LG CNS reported suspected intrusions in cloud PC environments used by several affiliates.",
+    "source": "https://apnews.com/article/ec86433b2652a0286e93b670fc0fda2b",
+    "sourceName": "Associated Press, December 7",
+    "additionalSources": [
+      {
+        "name": "Financial News: plant locations",
+        "url": "https://en.fnnews.com/news/202612071629372838"
+      },
+      {
+        "name": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261207004000320"
+      },
+      {
+        "name": "Reuters via MarketScreener",
+        "url": "https://www.marketscreener.com/news/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-ce7851d2d08aff2c"
+      }
+    ],
+    "confidence": "Company-confirmed external attack and production shutdown; ransomware and actor unconfirmed.",
+    "connection": "LG CNS suspected affiliate intrusions are a lead, not proof of common initial access. No verified link to November US incidents."
+  },
+  {
     "id": "nrg-energy-2026-12-04",
     "date": "2026-12-04",
     "reportedDate": "2026-12-04",
