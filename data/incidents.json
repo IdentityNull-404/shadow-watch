@@ -156,15 +156,23 @@
     "sector": "Cloud / Identity infrastructure",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "December 5 reporting describes December 4 KEV additions for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 based on active exploitation. Specific victims and intrusion dates are not established. Administrators should consult vendor remediation guidance.",
+    "summary": "December 5 reporting describes December 4 KEV additions for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 based on active exploitation. Specific victims and intrusion dates are not established. Administrators should consult vendor remediation guidance. December 7 update: Microsoft identifies the APIM flaw as CVE-2026-139934 (CVSS 9.8), confirms exploitation and a November 19 platform fix. Exposed credentials still require rotation. CISA listed it December 4 with a December 7 federal remediation deadline.",
     "source": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
     "sourceName": "The Hacker News, December 5, 2026",
     "confidence": "Active exploitation reported by security press citing CISA; original catalog entries not independently retrieved during this review.",
-    "connection": "Azure API Management also appears in November Norwegian energy incident reporting; matching CVE or common actor not established.",
+    "connection": "December 7 reporting explicitly associates CVE-2026-139934 with the Norwegian energy attacks. This supports a shared vulnerable service, not common actor attribution or a connection to the November US outages.",
     "additionalSources": [
       {
         "name": "CISA KEV catalog",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "name": "Microsoft Security Response Center, December 3 — CVE-2026-139934",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+      },
+      {
+        "name": "BleepingComputer, December 7 — CISA deadline and Norwegian energy attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
       }
     ]
   },
@@ -1707,11 +1715,11 @@
     "sector": "Cloud services / energy / critical infrastructure",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Norway's National Security Authority (NSM) reported November 20, updated November 23, that an unknown actor actively targeted access tokens, secrets and named values in Azure API Management, affecting several organizations including Equinor and Skagerak Energi. Reporting on a Microsoft customer notice says vulnerable Classic-tier instances could expose stored secrets; Microsoft identified the issue November 18 and closed the access path November 19. The number of affected customers and whether credentials were actually extracted at each company remain unknown. Both energy companies reported no interruption to production or energy deliveries. Administrators should inventory Classic instances, investigate access, rotate exposed secrets and tokens, and use Azure Key Vault. No public CVE was verified.",
+    "summary": "Norway's National Security Authority (NSM) reported November 20, updated November 23, that an unknown actor actively targeted access tokens, secrets and named values in Azure API Management, affecting several organizations including Equinor and Skagerak Energi. Reporting on a Microsoft customer notice says vulnerable Classic-tier instances could expose stored secrets; Microsoft identified the issue November 18 and closed the access path November 19. The number of affected customers and whether credentials were actually extracted at each company remain unknown. Both energy companies reported no interruption to production or energy deliveries. Administrators should inventory Classic instances, investigate access, rotate exposed secrets and tokens, and use Azure Key Vault. No public CVE was verified. December 7 update: Microsoft identifies the APIM flaw as CVE-2026-139934 (CVSS 9.8), confirms exploitation and a November 19 platform fix. Exposed credentials still require rotation. CISA listed it December 4 with a December 7 federal remediation deadline.",
     "source": "https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management",
     "sourceName": "Norwegian National Security Authority, advisory November 20, 2026, updated November 23",
     "confidence": "High for active targeting and affected organizations per NSM; exact victim-level exfiltration, actor identity and breadth unconfirmed",
-    "connection": "NSM links Equinor and Skagerak Energi through affected Azure APIM infrastructure, but no verified shared actor or IOCs. No demonstrated link to November Microsoft 365 outage, FAA, Chase, United Airlines, NSANet or Optimizely.",
+    "connection": "December 7 reporting explicitly associates CVE-2026-139934 with the Norwegian energy attacks. This supports a shared vulnerable service, not common actor attribution or a connection to the November US outages.",
     "additionalSources": [
       {
         "name": "The Register, November 23, 2026 — Microsoft customer advisory and affected Classic tiers",
@@ -1720,6 +1728,14 @@
       {
         "name": "SecurityWeek, November 23, 2026",
         "url": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/"
+      },
+      {
+        "name": "Microsoft Security Response Center, December 3 — CVE-2026-139934",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+      },
+      {
+        "name": "BleepingComputer, December 7 — CISA deadline and Norwegian energy attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
       }
     ]
   }
