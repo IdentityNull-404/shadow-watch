@@ -1,5 +1,41 @@
 [
   {
+    "id": "fortra-cobalt-strike-2026-11-30",
+    "date": "2026-11-30",
+    "reportedDate": "2026-12-08",
+    "title": "Fortra revokes Cobalt Strike licenses after AI-related security incident",
+    "organization": "Fortra",
+    "sector": "Information Technology / Cybersecurity",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Fortra took its Cobalt Strike download server offline November 30 and disclosed license revocation December 7. It describes an AI-driven cybersecurity event; external-facing services for Brand Protection, Suspicious Email Analysis and Cloud Email Protection were also disabled according to December 8 reporting. Vendor believes customer information and download packages were unaffected. Version 4.13.1 and replacement licenses are planned. Intrusion details, AI mechanism, actor and theft remain unverified. Obtain replacements only through official channels.",
+    "source": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance",
+    "sourceName": "Cobalt Strike official notice, December 7, 2026",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, December 8",
+        "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/amp/"
+      }
+    ],
+    "confidence": "Vendor-confirmed security event and service actions; malicious access details not established.",
+    "connection": "No verified link to November outages or specific AI offensive framework."
+  },
+  {
+    "id": "jpmorgan-alleged-leak-2026-12-08",
+    "date": "2026-12-08",
+    "reportedDate": "2026-12-08",
+    "title": "JPMorgan investigates new alleged data leak; no evidence found",
+    "organization": "JPMorgan Chase",
+    "sector": "Financial Services",
+    "type": "Developing report",
+    "severity": "medium",
+    "summary": "Reuters reported December 8 that JPMorgan is investigating social-media allegations of company information appearing on the dark web. The bank says it has found no evidence supporting the claims. No new intrusion, customer exposure or service disruption is established. The underlying alleged event date is unknown; date reflects disclosure.",
+    "source": "https://www.reuters.com/business/finance/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-2026-12-08/",
+    "sourceName": "Reuters, December 8, 2026",
+    "confidence": "Investigation confirmed by bank; leak unverified.",
+    "connection": "No established link to November third-party breach or transaction outage."
+  },
+  {
     "id": "hashicorp-ci-2026-12-05",
     "date": "2026-12-05",
     "reportedDate": "2026-12-07",
