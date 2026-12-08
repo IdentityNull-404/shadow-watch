@@ -1,5 +1,26 @@
 [
   {
+    "id": "hashicorp-ci-2026-12-05",
+    "date": "2026-12-05",
+    "reportedDate": "2026-12-07",
+    "title": "Researchers report suspected HashiCorp CI/CD credential compromise",
+    "organization": "HashiCorp",
+    "sector": "Information Technology / Software supply chain",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "December 7 reporting describes suspicious automation-account activity across 12 repositories on December 5. Researchers assess that release-signing and publishing credentials may have been exposed. No malicious release identified in cited reporting. Vendor confirmation and credential rotation not established. Review new upgrades and vendor guidance.",
+    "source": "https://www.thestack.technology/hashicorp-signing-keys-stolen-repos-tampered-with/",
+    "sourceName": "The Stack, December 7, 2026",
+    "additionalSources": [
+      {
+        "name": "ReleaseLock analysis",
+        "url": "https://releaselock.dev/learn/hashicorp-ci-breach-signing-keys"
+      }
+    ],
+    "confidence": "Researcher-reported; scope and vendor remediation unconfirmed.",
+    "connection": "No verified link to November infrastructure incidents."
+  },
+  {
     "id": "exchange-owa-2026-12-06",
     "date": "2026-12-06",
     "reportedDate": "2026-12-07",
@@ -314,7 +335,7 @@
     "sector": "Consumer services / Technology",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Disclosed December 3, 2026; unauthorized access and data theft occurred October 22–November 25. DoorDash confirmed automated AI tools were used to exploit a vulnerability and said it patched affected systems, terminated access and notified affected users. Exposed information includes names, email addresses, phone numbers and delivery addresses or drop-off locations. Passwords, payment card details and full bank account information were not accessed, according to the company. Victim count is undisclosed. Users should beware of targeted delivery and refund phishing, including in Michigan; no Michigan-specific victim count is available.",
+    "summary": "Disclosed December 3, 2026; unauthorized access and data theft occurred October 22–November 25. DoorDash confirmed automated AI tools were used to exploit a vulnerability and said it patched affected systems, terminated access and notified affected users. Exposed information includes names, email addresses, phone numbers and delivery addresses or drop-off locations. Passwords, payment card details and full bank account information were not accessed, according to the company. Victim count is undisclosed. Users should beware of targeted delivery and refund phishing, including in Michigan; no Michigan-specific victim count is available. December 7 update: Have I Been Pwned reported 273.9 million unique email addresses in data attributed to the breach, not a verified count of individuals. DoorDash has not confirmed that figure. October 22–November 25 refers to probing; exact intrusion date remains unknown.",
     "source": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
     "sourceName": "BleepingComputer, December 3, 2026 (company notification and FAQ)",
     "confidence": "Company-confirmed intrusion; attacker identity, AI framework and specific vulnerability undisclosed.",
@@ -327,6 +348,14 @@
       {
         "name": "Global News, December 3, 2026",
         "url": "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
+      },
+      {
+        "name": "Reuters, December 7, 2026",
+        "url": "https://www.reuters.com/legal/government/doordash-linked-breach-involving-274-million-email-addresses-notification-2026-12-07/"
+      },
+      {
+        "name": "DoorDash official incident FAQ",
+        "url": "https://help.doordash.com/consumers/s/article/dx-november-2026-security-incident"
       }
     ]
   },
