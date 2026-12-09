@@ -1,5 +1,51 @@
 [
   {
+    "id": "latitude-sh-2026-12-07",
+    "date": "2026-12-07",
+    "reportedDate": "2026-12-09",
+    "title": "Megaport confirms Latitude.sh physical server compromise",
+    "organization": "Megaport / Latitude.sh",
+    "sector": "Cloud infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 9 ASX disclosure reports five physical servers compromised among 20 accessed, following review of about 13,000 of more than 16,000 active customer servers. Back-office customer database apparently accessed. Virtual machine access suspended and management services restricted; core Megaport network unaffected. Customers advised to rotate root passwords and secrets and review SSH keys.",
+    "source": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf",
+    "sourceName": "Megaport ASX disclosure, December 9",
+    "additionalSources": [
+      {
+        "name": "Latitude.sh status",
+        "url": "https://status.latitude.sh/"
+      },
+      {
+        "name": "Reuters, December 9",
+        "url": "https://www.reuters.com/world/asia-pacific/australias-megaport-says-20-servers-accessed-cybersecurity-incident-2026-12-09/"
+      }
+    ],
+    "confidence": "Company-confirmed server compromise; actor and full scope unknown.",
+    "connection": "No verified shared attacker, vendor or vulnerability linking this incident to the November infrastructure outages."
+  },
+  {
+    "id": "iboc-2026-11-26",
+    "date": "2026-11-26",
+    "reportedDate": "2026-12-08",
+    "title": "International Bancshares discloses customer data theft",
+    "organization": "International Bancshares Corporation",
+    "sector": "Banking",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 8 filing reports customer data exfiltration November 25–26 from an offsite cloud account after employee-targeted impersonation. Data includes account numbers, SSNs and government IDs. Bank says funds and core operations were unaffected. Extortion demand reported; ransomware encryption not established.",
+    "source": "https://www.nasdaq.com/articles/international-bancshares-corporation-discloses-november-26-2026-cybersecurity-incident",
+    "sourceName": "Nasdaq / Fintel, December 8, SEC filing report",
+    "additionalSources": [
+      {
+        "name": "SEC filing record",
+        "url": "https://breachtally.com/notice/sec-8k/0001104659-26-135614"
+      }
+    ],
+    "confidence": "Company disclosure reported in SEC filing coverage.",
+    "connection": "No verified shared attacker, vendor or vulnerability linking this incident to the November infrastructure outages."
+  },
+  {
     "id": "fortra-cobalt-strike-2026-11-30",
     "date": "2026-11-30",
     "reportedDate": "2026-12-08",
@@ -39,21 +85,25 @@
     "id": "hashicorp-ci-2026-12-05",
     "date": "2026-12-05",
     "reportedDate": "2026-12-07",
-    "title": "Researchers report suspected HashiCorp CI/CD credential compromise",
+    "title": "HashiCorp confirms malicious CI activity; signing-key review finds no compromise",
     "organization": "HashiCorp",
     "sector": "Information Technology / Software supply chain",
-    "type": "Developing report",
+    "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "December 7 reporting describes suspicious automation-account activity across 12 repositories on December 5. Researchers assess that release-signing and publishing credentials may have been exposed. No malicious release identified in cited reporting. Vendor confirmation and credential rotation not established. Review new upgrades and vendor guidance.",
+    "summary": "Malicious CI activity identified December 5. December 8 vendor update found no evidence of Signore1 key compromise or exfiltration, unauthorized successful signing December 4–8, or integrity issues in reviewed Vault binaries. Other credentials, Terraform providers and Vault credential engines remain under investigation. Automated upgrades remain discouraged.",
     "source": "https://www.thestack.technology/hashicorp-signing-keys-stolen-repos-tampered-with/",
     "sourceName": "The Stack, December 7, 2026",
     "additionalSources": [
       {
         "name": "ReleaseLock analysis",
         "url": "https://releaselock.dev/learn/hashicorp-ci-breach-signing-keys"
+      },
+      {
+        "name": "HashiCorp HCSEC-2026-64, updated December 8",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
       }
     ],
-    "confidence": "Researcher-reported; scope and vendor remediation unconfirmed.",
+    "confidence": "Vendor-confirmed malicious CI activity; downstream release compromise not established.",
     "connection": "No verified link to November infrastructure incidents."
   },
   {
