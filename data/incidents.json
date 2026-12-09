@@ -1,5 +1,34 @@
 [
   {
+    "id": "nemesiis-2026-12-09",
+    "date": "2026-12-09",
+    "reportedDate": "2026-12-09",
+    "title": "Active exploitation of critical Microsoft ASP.NET NemesIIS vulnerability",
+    "organization": "Microsoft IIS / affected organizations",
+    "sector": "Enterprise IT infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "critical",
+    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected.",
+    "source": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+    "sourceName": "Huntress incident research, December 9",
+    "additionalSources": [
+      {
+        "name": "Microsoft security advisory",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      },
+      {
+        "name": "CERT-EU advisory, December 9",
+        "url": "https://www.cert.europa.eu/publications/security-advisories/2026-024/"
+      },
+      {
+        "name": "NHS England cyber alert, December 9",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4911"
+      }
+    ],
+    "confidence": "Researcher-observed exploitation; named victims and actor attribution unknown. Telemetry count does not establish full compromise of every server.",
+    "connection": "Distinct from CVE-2026-145693; no verified link to November outages or Optimizely."
+  },
+  {
     "id": "latitude-sh-2026-12-07",
     "date": "2026-12-07",
     "reportedDate": "2026-12-09",
