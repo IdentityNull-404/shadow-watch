@@ -1,5 +1,26 @@
 [
   {
+    "id": "struvite-water-2026-07-26",
+    "date": "2026-07-26",
+    "reportedDate": "2026-12-09",
+    "title": "Dragos identifies STRUVITE campaign against US water utilities",
+    "organization": "Multiple US water utilities",
+    "sector": "Water and critical infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Reuters reported December 9 that Dragos linked July 26–31 industrial controller intrusions affecting more than 100 utilities to STRUVITE, with more than 2,000 controllers reportedly affected. Automated TURNTAG malware was identified; nation-state attribution remains unresolved. Operators should isolate internet-exposed controllers and review configurations.",
+    "source": "https://www.reuters.com/legal/litigation/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-2026-12-09/",
+    "sourceName": "Reuters, December 9, citing Dragos",
+    "additionalSources": [
+      {
+        "name": "WIRED, December 9",
+        "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded"
+      }
+    ],
+    "confidence": "Researcher-documented campaign; AI authorship and national attribution unconfirmed.",
+    "connection": "No verified connection to November outages; Dragos distinguishes STRUVITE from CyberAv3ngers."
+  },
+  {
     "id": "nemesiis-2026-12-09",
     "date": "2026-12-09",
     "reportedDate": "2026-12-09",
