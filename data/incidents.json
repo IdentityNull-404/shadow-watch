@@ -1,5 +1,20 @@
 [
   {
+    "id": "fortinet-fortimanager-exploitation-2026-12-10",
+    "date": "2026-12-09",
+    "reportedDate": "2026-12-10",
+    "title": "Fortinet confirms active exploitation of FortiManager authentication vulnerability",
+    "organization": "Fortinet",
+    "sector": "Network security infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "critical",
+    "summary": "Fortinet disclosed CVE-2026-147577 on December 9; exploitation against FortiManager is confirmed, with FortiAnalyzer also vulnerable. CISA added the flaw to KEV December 10 with a December 13 federal remediation deadline and forensic triage requirement. Upgrade affected 7.6.8 and 8.0.1–8.0.2 releases to 7.6.9 or 8.0.3 or later, respectively. Attack onset and victim count undisclosed.",
+    "source": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "sourceName": "Fortinet PSIRT FG-IR-26-290; corroborated by NHS England December 10: https://digital.nhs.uk/cyber-alerts/2026/cc-4913",
+    "confidence": "Vendor-confirmed exploitation of FortiManager; ransomware use, attribution and Michigan victims unknown.",
+    "connection": "No verified connection to November infrastructure incidents."
+  },
+  {
     "id": "us-unemployment-systems-2026-12-09",
     "date": "2026-12-09",
     "reportedDate": "2026-12-09",
