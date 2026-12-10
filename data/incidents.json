@@ -1,5 +1,20 @@
 [
   {
+    "id": "us-unemployment-systems-2026-12-09",
+    "date": "2026-12-09",
+    "reportedDate": "2026-12-09",
+    "title": "Suspected cyber incident disrupts unemployment insurance systems across multiple US states",
+    "organization": "State unemployment insurance agencies",
+    "sector": "Government services",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings.",
+    "source": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
+    "sourceName": "Reuters, December 10 UTC, reporting December 9 disruptions",
+    "confidence": "Disruptions and Maryland security-related shutdown confirmed; common intrusion, data theft and attacker attribution unverified.",
+    "connection": "No verified shared vendor, vulnerability or actor linking these outages to November incidents or AI-assisted attacks."
+  },
+  {
     "id": "struvite-water-2026-07-26",
     "date": "2026-07-26",
     "reportedDate": "2026-12-09",
