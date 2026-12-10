@@ -1,5 +1,26 @@
 [
   {
+    "id": "microsoft-iis-cve-2026-105519-2026-12-10",
+    "date": "2026-12-10",
+    "reportedDate": "2026-12-10",
+    "title": "Microsoft releases emergency IIS patch amid active exploitation",
+    "organization": "Microsoft",
+    "sector": "Enterprise IT infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Microsoft released out-of-band Windows updates December 10 for CVE-2026-105519, an IIS vulnerability allowing unauthenticated bypass of application access restrictions. Reuters reports active exploitation. The fix is separate from the December 8 .NET Framework update for CVE-2026-142748; apply both applicable updates. Attack onset and victim count undisclosed.",
+    "source": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+    "sourceName": "Microsoft Support, December 10",
+    "additionalSources": [
+      {
+        "name": "Reuters, December 10",
+        "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"
+      }
+    ],
+    "confidence": "Vendor confirms emergency fix; Reuters reports active exploitation. Attribution and Michigan victims unknown.",
+    "connection": "Distinct from CVE-2026-142748; no verified common attacker or connection to November outages."
+  },
+  {
     "id": "fortinet-fortimanager-exploitation-2026-12-10",
     "date": "2026-12-09",
     "reportedDate": "2026-12-10",
