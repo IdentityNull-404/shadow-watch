@@ -1,5 +1,30 @@
 [
   {
+    "id": "principal-financial-2026-12-02",
+    "date": "2026-12-02",
+    "reportedDate": "2026-12-11",
+    "title": "Principal Financial security disruption triggers employer retirement-plan blackouts",
+    "organization": "Principal Financial Group",
+    "sector": "Financial services / Retirement",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Suspicious activity detected December 2 prompted protective shutdowns. December 11 Reuters reporting describes employer blackout notices at American Express, McCormick, Casey’s and First Community Bank. Account transactions remain restricted; Principal says retirement assets remain invested. No confirmed data theft or malicious intrusion; restoration date unknown.",
+    "source": "https://www.insurancejournal.com/news/national/2026/12/11/895503.htm",
+    "sourceName": "Reuters via Insurance Journal, December 11",
+    "additionalSources": [
+      {
+        "name": "Principal official blackout notice",
+        "url": "https://www.principal.com/notice-rights"
+      },
+      {
+        "name": "MarketWatch, December 11",
+        "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad"
+      }
+    ],
+    "confidence": "Shutdown and retirement restrictions confirmed; cause and data exposure unresolved.",
+    "connection": "Shared retirement recordkeeper explains affected employer plans; no verified link to November infrastructure incidents."
+  },
+  {
     "id": "usaf-platform-one-supply-chain-review-2026-12-10",
     "date": "2026-12-10",
     "reportedDate": "2026-12-10",
