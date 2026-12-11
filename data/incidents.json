@@ -1,5 +1,20 @@
 [
   {
+    "id": "usaf-platform-one-supply-chain-review-2026-12-10",
+    "date": "2026-12-10",
+    "reportedDate": "2026-12-10",
+    "title": "Air Force restricts Platform One amid software supply-chain concerns",
+    "organization": "U.S. Air Force",
+    "sector": "U.S. government / Defense / Software supply chain",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Reuters reported December 10 that access to Platform One was restricted and Iron Bank removed from public internet access. American Intelligence reported 22 container images with dependencies originating from Chinese companies and identified known exploited vulnerabilities in some components. The Defense Department described downtime as planned network upgrades; Reuters could not establish that the findings caused the restrictions. Exact onset is undisclosed; date reflects reporting. No malicious code insertion or exploitation of these dependencies has been established.",
+    "source": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/",
+    "sourceName": "Reuters, December 10, 2026",
+    "confidence": "Credible reporting; cause of restrictions disputed, malicious intrusion not established for this event.",
+    "connection": "Platform One is hosted on Cloud One, previously reported breached. This is an architectural relationship, not evidence of a common attacker or causal link. No verified connection to November infrastructure outages."
+  },
+  {
     "id": "microsoft-iis-cve-2026-105519-2026-12-10",
     "date": "2026-12-10",
     "reportedDate": "2026-12-10",
