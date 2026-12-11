@@ -1,5 +1,20 @@
 [
   {
+    "id": "fbi-shinyhunters-scope-2026-12-10",
+    "date": "2026-12-10",
+    "reportedDate": "2026-12-10",
+    "title": "Congressional disclosure expands reported scope of FBI data breach",
+    "organization": "Federal Bureau of Investigation",
+    "sector": "Federal government / Law enforcement",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 10 disclosure: Representative Jamie Raskin said more than 100,000 people were affected by the previously reported FBI breach attributed to ShinyHunters. Reuters independently authenticated a small sample of stolen medical records. Reported exposure includes security-clearance investigation materials and personnel information. The total scope and claimed volume remain unverified independently. FBI says it proactively informed Congress. Date reflects scope disclosure, not initial intrusion.",
+    "source": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+    "sourceName": "Reuters, December 10, 2026",
+    "confidence": "High for independently authenticated sample; affected count attributed to congressional disclosure.",
+    "connection": "Separate from reported NCIC intrusion; no verified technical link to November infrastructure outages."
+  },
+  {
     "id": "principal-financial-2026-12-02",
     "date": "2026-12-02",
     "reportedDate": "2026-12-11",
