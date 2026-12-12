@@ -1,5 +1,41 @@
 [
   {
+    "id": "github-nx-console-2026-05-18",
+    "date": "2026-05-18",
+    "reportedDate": "2026-12-11",
+    "title": "GitHub final review confirms expanded internal repository theft and limited enterprise customer information exposure",
+    "organization": "GitHub",
+    "sector": "Cloud services / Software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 10 final review of May 18 intrusion revised internal repository theft from approximately 3,800 to 4,300. Malicious Nx Console VS Code extension version 18.95.0 stole an employee CLI OAuth token; unauthorized workflows affected 11 internal repositories. Limited customer-provided administrative information was exposed; affected enterprise customers notified December 10. No evidence of access to customer-hosted repositories. Contained May 23 according to GitHub.",
+    "source": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "sourceName": "GitHub official incident review, December 10, 2026",
+    "confidence": "Vendor-confirmed final forensic review.",
+    "connection": "Confirmed software supply-chain entry; no established connection to November incidents."
+  },
+  {
+    "id": "uscybercom-reported-intrusion-2026-12-10",
+    "date": "2026-12-10",
+    "reportedDate": "2026-12-11",
+    "title": "Reported intrusion into two US Cyber Command internal networks",
+    "organization": "US Cyber Command",
+    "sector": "Federal government / Defense",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "NBC reporting cited by Reuters on December 10 alleges foreign adversary access to two internal networks. Intrusion date, data exposure and operational impact remain unknown. On December 11 the Pentagon said it was investigating the reports and separately said affected unclassified development environments had been restored after authorized upgrades, without impact to classified networks or critical missions.",
+    "source": "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/",
+    "sourceName": "Reuters, December 10, 2026",
+    "confidence": "Anonymous-source reporting; intrusion not officially confirmed.",
+    "connection": "No established link to NSA outage, Cloud One, Platform One or other November incidents.",
+    "additionalSources": [
+      {
+        "name": "Politico, December 11",
+        "url": "https://www.politico.com/news/2026/12/11/pentagon-outages-authorized-upgrades-01208246"
+      }
+    ]
+  },
+  {
     "id": "fbi-shinyhunters-scope-2026-12-10",
     "date": "2026-12-10",
     "reportedDate": "2026-12-10",
