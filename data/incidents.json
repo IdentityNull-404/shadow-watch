@@ -177,11 +177,17 @@
     "sector": "Government services",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time.",
+    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time. December 11 evening AP reporting states Michigan identified and addressed attacks while keeping its unemployment site running. Michigan also reported disruption to payment processing operated by CGI, a separate incident; no Michigan claimant data theft established.",
     "source": "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
     "sourceName": "Associated Press, December 11; earlier Reuters reporting: https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
     "confidence": "Emergency declaration and security-related disruptions reported by AP; common intrusion mechanism and actor attribution unverified.",
-    "connection": "No verified shared vendor, vulnerability or actor linking these outages to November incidents or AI-assisted attacks."
+    "connection": "No verified shared vendor, vulnerability or actor linking these outages to November incidents or AI-assisted attacks.",
+    "additionalSources": [
+      {
+        "name": "Associated Press via Washington Post, December 11, 7:16 p.m. EST",
+        "url": "https://www.washingtonpost.com/business/2026/12/11/unemployment-systems-offline-cyberattacks-ai-states/dd7e5298-f598-11f1-86fa-1c77a3d526b5_story.html"
+      }
+    ]
   },
   {
     "id": "struvite-water-2026-07-26",
