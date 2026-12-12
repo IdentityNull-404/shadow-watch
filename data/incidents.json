@@ -1,5 +1,47 @@
 [
   {
+    "id": "ladwp-portal-2026-12-06",
+    "date": "2026-12-06",
+    "reportedDate": "2026-12-11",
+    "title": "LADWP customer portal offline following reported attempted malicious activity",
+    "organization": "Los Angeles Department of Water and Power",
+    "sector": "Electricity / Water",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Customer reports describe a multiday portal outage and reproduce a utility statement saying attempted malicious activity was detected December 6 and affected servers were removed from service. Successful intrusion, data theft and operational grid or water-control impacts are not established.",
+    "source": "https://ladwpnews.com/ladwp-my-account-customer-self-service-portal-and-online-bill-payment-system-temporarily-unavailable/",
+    "sourceName": "Reported LADWP notice (direct access unavailable during recheck)",
+    "confidence": "Provisional; customer reports corroborate outage and quote notice, but official notice could not be independently reopened.",
+    "connection": "No established link to November incidents.",
+    "additionalSources": [
+      {
+        "name": "Customer reports reproducing notice, December 11",
+        "url": "https://www.reddit.com/r/AskLosAngeles/comments/1yioh45/ladwp_site_hacked/"
+      }
+    ]
+  },
+  {
+    "id": "cisa-cdm-audit-2026-12-11",
+    "date": "2026-12-11",
+    "reportedDate": "2026-12-11",
+    "title": "Federal watchdog identifies inadequate testing of CISA cybersecurity tools",
+    "organization": "CISA / DHS OIG",
+    "sector": "Federal government / Cybersecurity",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "December 11 reporting on a DHS inspector general audit identifies inadequate operational testing of Continuous Diagnostics and Mitigation tools supporting 96 agencies. Independent testing arrangements lapsed in July 2025. This is an audit finding, not a confirmed intrusion or evidence that 96 agencies were compromised.",
+    "source": "https://apnews.com/article/935a0f82c42f3f5ba257548ef330cd5e",
+    "sourceName": "Associated Press, December 11",
+    "confidence": "Corroborated reporting on federal audit; not a cyberattack.",
+    "connection": "No causal connection to November incidents established.",
+    "additionalSources": [
+      {
+        "name": "FedScoop, December 11",
+        "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/"
+      }
+    ]
+  },
+  {
     "id": "github-nx-console-2026-05-18",
     "date": "2026-05-18",
     "reportedDate": "2026-12-11",
