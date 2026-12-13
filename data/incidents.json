@@ -238,13 +238,13 @@
   {
     "id": "nemesiis-2026-12-09",
     "date": "2026-12-09",
-    "reportedDate": "2026-12-12",
+    "reportedDate": "2026-12-13",
     "title": "Active exploitation of critical Microsoft ASP.NET NemesIIS vulnerability",
     "organization": "Microsoft IIS / affected organizations",
     "sector": "Enterprise IT infrastructure",
     "type": "Confirmed cyberattack",
     "severity": "critical",
-    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials.",
+    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials. December 12: Palo Alto Networks Unit 42 directly observed exploitation delivering Sorry ransomware to a vulnerable Exchange server, with encryption of Exchange and IIS files and no observed lateral movement or exfiltration in that activity. Unit 42 also observed a blocked Mallox ransomware attempt and recommends patching the related IIS vulnerabilities CVE-2026-145705 and CVE-2026-105519 and rotating ASP.NET machineKeys.",
     "source": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
     "sourceName": "Huntress incident research, December 9",
     "additionalSources": [
@@ -263,6 +263,10 @@
       {
         "name": "SOCRadar original technical research, December 12",
         "url": "https://socradar.io/blog/global-nemesiis-pandemic/"
+      },
+      {
+        "name": "Palo Alto Networks Unit 42 technical update, December 12",
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
       }
     ],
     "confidence": "Researcher-observed exploitation; named victims and actor attribution unknown. Telemetry count does not establish full compromise of every server. December 12 campaign scope is researcher-assessed from operator records; victim confirmation pending.",
