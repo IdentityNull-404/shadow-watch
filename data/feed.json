@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-13T02:53:23.327589+00:00",
+  "updated_at": "2026-12-13T17:39:53.707319+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-69e168621df9b11b",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-13T06:14:43+00:00",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espiona",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-cbda86b3e5946192",
       "title": "EVE Online data breach exposes players' real-world identities",
@@ -590,16 +600,6 @@
       "publisher": "SecurityWeek",
       "date": "2026-12-09T12:41:11+00:00",
       "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-c7da010ead1f8a49",
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "publisher": "CISA",
-      "date": "2026-12-09T12:00:00+00:00",
-      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Rac",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
