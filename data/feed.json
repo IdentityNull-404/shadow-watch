@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-12T11:04:34.981591+00:00",
+  "updated_at": "2026-12-13T02:53:23.327589+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-cbda86b3e5946192",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-12T17:50:56+00:00",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-f103eedf879afb15",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-12T15:16:54+00:00",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-4e897eff3b0ce097",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-12T10:53:27+00:00",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since ",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-483f937385b5f7fd",
       "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
@@ -570,36 +600,6 @@
       "publisher": "CISA",
       "date": "2026-12-09T12:00:00+00:00",
       "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Rac",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-2f194beb06ec79a1",
-      "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-09T11:41:47+00:00",
-      "summary": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-122ce7b872fbd560",
-      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-      "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-09T11:30:21+00:00",
-      "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-73e283f9ebc99267",
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-09T11:07:42+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accou",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
