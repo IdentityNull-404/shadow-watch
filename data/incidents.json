@@ -1,5 +1,30 @@
 [
   {
+    "id": "vestwell-2026-11-30",
+    "date": "2026-11-30",
+    "reportedDate": "2026-12-11",
+    "title": "Vestwell confirms multistate retirement savings participant data theft",
+    "organization": "Vestwell",
+    "sector": "Financial services / State retirement programs",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Vestwell discovered unauthorized acquisition of participant personal information on November 30. Oregon and Illinois treasuries disclosed impacts December 11; Oregon says no participant funds were taken and state internal systems were not breached. Colorado reporting identifies names, birth dates, addresses and Social Security numbers among exposed fields. Total affected count and attacker unknown.",
+    "source": "https://save.with.vestwell.com/participant-notice",
+    "sourceName": "Vestwell participant notice",
+    "confidence": "Vendor and state treasury confirmed unauthorized access and data acquisition.",
+    "connection": "Shared retirement program administrator explains multistate exposure; no established connection to Principal, CGI or November outages.",
+    "additionalSources": [
+      {
+        "name": "Illinois Treasury December 11",
+        "url": "https://www.illinoistreasurer.gov/news/statement-about-vestwell-multi-state-data-incident/"
+      },
+      {
+        "name": "Oregon Treasury December 11",
+        "url": "https://apps.oregon.gov/oregon-newsroom/OR/OST/Posts/Post/OR-Retirement-Savings-Program-Among-Several-States-Impacted-by-third-party-Cybersecurity-Incident"
+      }
+    ]
+  },
+  {
     "id": "ladwp-portal-2026-12-06",
     "date": "2026-12-06",
     "reportedDate": "2026-12-11",
