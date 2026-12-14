@@ -1,5 +1,30 @@
 [
   {
+    "id": "mdot-cyber-2026-12-13",
+    "date": "2026-12-13",
+    "reportedDate": "2026-12-13",
+    "title": "Mississippi DOT investigates cyber incident and possible data breach",
+    "organization": "Mississippi Department of Transportation",
+    "sector": "State government / Transportation",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "December 13 official disclosure confirms detected attack activity affecting agency systems; all systems operational at disclosure. FBI and state agencies assisting. Data breach and successful unauthorized access not established; exact onset undisclosed, date reflects disclosure. Local reporting describes a Pear ransomware claim, unverified by the agency.",
+    "source": "https://mdot.ms.gov/portal/news_release_view/2909",
+    "sourceName": "MDOT official statement, December 13",
+    "confidence": "Agency-confirmed security incident; intrusion scope and ransomware claim unverified.",
+    "connection": "No verified shared actor, vulnerability or IOC linking to November outages or other state incidents.",
+    "additionalSources": [
+      {
+        "name": "WLBT, December 13",
+        "url": "https://www.wlbt.com/2026/12/13/mdot-investigating-after-cybersecurity-incident-possible-data-breach/"
+      },
+      {
+        "name": "DeSoto County News, December 13 (unverified ransomware claim)",
+        "url": "https://desotocountynews.com/desoto-county-news/mdot-investigating-potential-data-breach-after-cybersecurity-incident/"
+      }
+    ]
+  },
+  {
     "id": "radnet-deephealth-2026-12-11",
     "date": "2026-12-11",
     "reportedDate": "2026-12-13",
@@ -217,13 +242,13 @@
   {
     "id": "us-unemployment-systems-2026-12-09",
     "date": "2026-12-09",
-    "reportedDate": "2026-12-11",
+    "reportedDate": "2026-12-13",
     "title": "Suspected cyber incident disrupts unemployment insurance systems across multiple US states",
     "organization": "State unemployment insurance agencies",
     "sector": "Government services",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time. December 11 evening AP reporting states Michigan identified and addressed attacks while keeping its unemployment site running. Michigan also reported disruption to payment processing operated by CGI, a separate incident; no Michigan claimant data theft established.",
+    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time. December 11 evening AP reporting states Michigan identified and addressed attacks while keeping its unemployment site running. Michigan also reported disruption to payment processing operated by CGI, a separate incident; no Michigan claimant data theft established. December 12: SSA spokesperson confirmed to AP that connections to state unemployment systems were suspended as a precaution; restoration timeline and state-specific effects unknown. New claim identity verification may be delayed; no evidence SSA itself was breached.",
     "source": "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
     "sourceName": "Associated Press, December 11; earlier Reuters reporting: https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
     "confidence": "Emergency declaration and security-related disruptions reported by AP; common intrusion mechanism and actor attribution unverified.",
@@ -232,6 +257,10 @@
       {
         "name": "Associated Press via Washington Post, December 11, 7:16 p.m. EST",
         "url": "https://www.washingtonpost.com/business/2026/12/11/unemployment-systems-offline-cyberattacks-ai-states/dd7e5298-f598-11f1-86fa-1c77a3d526b5_story.html"
+      },
+      {
+        "name": "Associated Press, December 12",
+        "url": "https://apnews.com/article/90ae60c2ee614593815484c1bacf6930"
       }
     ]
   },
@@ -265,7 +294,7 @@
     "sector": "Enterprise IT infrastructure",
     "type": "Confirmed cyberattack",
     "severity": "critical",
-    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials. December 12: Palo Alto Networks Unit 42 directly observed exploitation delivering Sorry ransomware to a vulnerable Exchange server, with encryption of Exchange and IIS files and no observed lateral movement or exfiltration in that activity. Unit 42 also observed a blocked Mallox ransomware attempt and recommends patching the related IIS vulnerabilities CVE-2026-145705 and CVE-2026-105519 and rotating ASP.NET machineKeys.",
+    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials. December 12: Palo Alto Networks Unit 42 directly observed exploitation delivering Sorry ransomware to a vulnerable Exchange server, with encryption of Exchange and IIS files and no observed lateral movement or exfiltration in that activity. Unit 42 also observed a blocked Mallox ransomware attempt and recommends patching the related IIS vulnerabilities CVE-2026-145705 and CVE-2026-105519 and rotating ASP.NET machineKeys. December 13 Unit 42 update documents four additional activity clusters on its unpatched Exchange honeypot, including a second ransomware deployment, unauthorized administrator creation and mining activity. Some attackers disabled the exploit path without patching; failed vulnerability probes do not establish remediation. These observations are research-environment evidence, not four newly identified production victims.",
     "source": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
     "sourceName": "Huntress incident research, December 9",
     "additionalSources": [
