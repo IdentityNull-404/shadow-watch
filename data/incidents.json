@@ -1,5 +1,26 @@
 [
   {
+    "id": "azure-storage-outage-2026-12-13",
+    "date": "2026-12-13",
+    "reportedDate": "2026-12-13",
+    "title": "Microsoft Azure multi-region storage outage disrupts dependent cloud services",
+    "organization": "Microsoft Azure",
+    "sector": "Cloud services / Critical digital infrastructure",
+    "type": "Service outage",
+    "severity": "high",
+    "summary": "Microsoft reports disruption beginning 17:30 UTC December 13. Host Agent (RDAgent) failures left storage servers unhealthy, affecting dependent services including virtual machines, SQL databases, Key Vault and web apps. Preliminary analysis indicates memory corruption and a possible software or configuration change; root cause remains unconfirmed. At 01:31 UTC December 14 approximately 80% of impacted VMs had recovered, with some resources still requiring investigation or manual recovery. Microsoft reports no evidence of a cybersecurity event.",
+    "source": "https://azure.status.microsoft/en-us/status?gsid=08b03462-7002-4ca9-9629-0c3ebc53fa49",
+    "sourceName": "Microsoft Azure official status, December 13–14",
+    "confidence": "Vendor-confirmed service disruption; root cause preliminary.",
+    "connection": "No verified technical connection to November Microsoft 365, FAA, banking, United Airlines, NSA or Optimizely incidents, or to NemesIIS exploitation.",
+    "additionalSources": [
+      {
+        "name": "The Register, December 13",
+        "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+      }
+    ]
+  },
+  {
     "id": "mdot-cyber-2026-12-13",
     "date": "2026-12-13",
     "reportedDate": "2026-12-13",
