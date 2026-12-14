@@ -8,7 +8,7 @@
     "sector": "Cloud services / Critical digital infrastructure",
     "type": "Service outage",
     "severity": "high",
-    "summary": "Microsoft reports disruption beginning 17:30 UTC December 13. Host Agent (RDAgent) failures left storage servers unhealthy, affecting dependent services including virtual machines, SQL databases, Key Vault and web apps. Preliminary analysis indicates memory corruption and a possible software or configuration change; root cause remains unconfirmed. At 01:31 UTC December 14 approximately 80% of impacted VMs had recovered, with some resources still requiring investigation or manual recovery. Microsoft reports no evidence of a cybersecurity event.",
+    "summary": "Microsoft reports disruption beginning 17:30 UTC December 13. Host Agent (RDAgent) failures left storage servers unhealthy, affecting dependent services including virtual machines, SQL databases, Key Vault and web apps. Preliminary analysis indicates memory corruption and a possible software or configuration change; root cause remains unconfirmed. At 01:31 UTC December 14 approximately 80% of impacted VMs had recovered, with some resources still requiring investigation or manual recovery. Microsoft reports no evidence of a cybersecurity event. December 14 mitigation update: Microsoft revised onset to 17:20 UTC December 13 and confirmed recovery at 04:30 UTC December 14 (11 hours 10 minutes). Affected storage resources recovered and failure rates normalized; residual customer-specific issues may receive targeted updates. Root cause remains under investigation.",
     "source": "https://azure.status.microsoft/en-us/status?gsid=08b03462-7002-4ca9-9629-0c3ebc53fa49",
     "sourceName": "Microsoft Azure official status, December 13–14",
     "confidence": "Vendor-confirmed service disruption; root cause preliminary.",
@@ -17,6 +17,10 @@
       {
         "name": "The Register, December 13",
         "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+      },
+      {
+        "name": "Microsoft Azure status history, incident YG6T-SK8, December 14",
+        "url": "https://azure.status.microsoft/en-us/status/history"
       }
     ]
   },
