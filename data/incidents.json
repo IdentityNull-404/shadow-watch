@@ -1,5 +1,42 @@
 [
   {
+    "id": "athene-cyberattack-2026-12-09",
+    "date": "2026-12-09",
+    "reportedDate": "2026-12-14",
+    "title": "Athene confirms unauthorized IT access; substantial personal data exposure suspected",
+    "organization": "Athene Holding Ltd.",
+    "sector": "Financial services / Insurance",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Athene detected unauthorized activity December 9 and disclosed it December 14 in an SEC filing. It believes access is contained and anticipates personal information of a substantial number of individuals was accessed. Scope and data types remain unknown. No evidence of funds lost; payments and other operations largely continue.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm",
+    "sourceName": "Athene SEC Form 8-K, December 14",
+    "confidence": "Company-confirmed unauthorized access; personal data scope preliminary.",
+    "connection": "No verified shared attacker, vendor, vulnerability or IOC with Principal, Vestwell or November outages. AI involvement in this incident not established.",
+    "additionalSources": [
+      {
+        "name": "Reuters, December 14",
+        "url": "https://www.reuters.com/technology/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-2026-12-14/"
+      }
+    ]
+  },
+  {
+    "id": "huntington-social-engineering-2026-12-13",
+    "date": "2026-12-13",
+    "reportedDate": "2026-12-13",
+    "title": "Huntington investigates social engineering incident",
+    "organization": "Huntington Bancshares",
+    "sector": "Banking",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "On December 13 Huntington confirmed an investigation focused on social engineering and said containment measures were taken. It reported no disruption to operations or impacts to customer accounts. Data theft and incident onset remain unverified; date is public disclosure.",
+    "source": "https://ir.huntington.com/news-presentations/press-releases/detail/1037/huntington-issues-statement-regarding-recent-cybersecurity-reports",
+    "sourceName": "Huntington official statement, December 13",
+    "confidence": "Company-confirmed investigation; breach scope unverified.",
+    "connection": "No verified technical connection to Chase or other November incidents.",
+    "additionalSources": []
+  },
+  {
     "id": "azure-storage-outage-2026-12-13",
     "date": "2026-12-13",
     "reportedDate": "2026-12-13",
