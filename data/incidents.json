@@ -1,5 +1,41 @@
 [
   {
+    "id": "hostile-harbor-2026-11-23",
+    "date": "2026-11-23",
+    "reportedDate": "2026-12-16",
+    "title": "Hostile Harbor phishing campaign targets Microsoft 365 identities",
+    "organization": "Microsoft 365 / Huntress",
+    "sector": "Cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Huntress documented more than 2,890 successful logins across 286 identities at 265 partner organizations, not 2,890 distinct compromised accounts. Activity was captured in September, with detections dating to February; a November 15–23 surge involved over 800 logins across more than 90 organizations. Attackers enroll unauthorized authentication methods, allowing access after password resets. Remove rogue authentication methods, revoke sessions, reset passwords and adopt phishing-resistant MFA.",
+    "source": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+    "sourceName": "Huntress original research",
+    "confidence": "Direct researcher telemetry",
+    "connection": "Infrastructure overlaps with RedLogin; no evidence connecting campaign to November Microsoft 365 service outage."
+  },
+  {
+    "id": "edoc-2026-12-09",
+    "date": "2026-12-09",
+    "reportedDate": "2026-12-16",
+    "title": "Unauthorized access disrupts eDOC credit union deposit services",
+    "organization": "eDOC Innovations",
+    "sector": "Financial services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Vendor December 9 update confirmed unauthorized access and phased restoration. Mobile and business remote deposits and document vault were offline; archived records restored December 9. Ocala Community Credit Union reported most services restored December 11 and no impact to its member data. Vendor-wide restoration and data exposure remain unconfirmed as of December 16 reporting. Exact onset unknown; December 9 is the dated vendor update. Vendor serves more than 900 credit unions, not a confirmed affected count.",
+    "source": "https://thecudaily.com/edoc-innovations-reports-restored-access-to-some-functionality-following-cyber-incident/",
+    "sourceName": "Credit Union Daily, December 11, quoting vendor update",
+    "confidence": "Vendor-confirmed unauthorized access; scope unknown",
+    "connection": "Shared credit union software dependency; no established link to November incidents.",
+    "additionalSources": [
+      {
+        "name": "OutageBoard December 16",
+        "url": "https://outageboard.net/analysis/edoc-innovations-2026-12-09/"
+      }
+    ]
+  },
+  {
     "id": "allstate-2026-11-18",
     "date": "2026-11-18",
     "reportedDate": "2026-12-16",
