@@ -1,5 +1,86 @@
 [
   {
+    "id": "vite-credential-theft-2026-12-12",
+    "date": "2026-12-12",
+    "reportedDate": "2026-12-14",
+    "title": "Vite exploitation targets AI coding and cloud credentials",
+    "organization": "Vite / Developer infrastructure",
+    "sector": "Software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Lupovis research reported December 14 describes active exploitation of CVE-2026-140097 against exposed development servers to deploy credential-stealing malware targeting Codex, Claude Code and other developer tools. CISA listed the flaw December 11. Upgrade affected Vite versions, restrict exposure and investigate prior compromise; rotate exposed credentials.",
+    "source": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+    "sourceName": "CSO Online, December 14",
+    "confidence": "Researcher-documented exploitation; victim count unknown.",
+    "connection": "No established forensic connection to the November infrastructure incidents."
+  },
+  {
+    "id": "akira-disruption-2026-12-14",
+    "date": "2026-12-14",
+    "reportedDate": "2026-12-14",
+    "title": "International law enforcement disrupts Akira ransomware operation",
+    "organization": "DOJ / FBI / Akira",
+    "sector": "Law enforcement / Critical infrastructure",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "DOJ announced a confirmed international disruption of Akira infrastructure, including an arrest in Romania and seizure of over $3 million in cryptocurrency. DOJ attributes at least 1,830 US attacks to the group. This is a law enforcement action, not a new intrusion; permanent elimination is not established.",
+    "source": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+    "sourceName": "US Department of Justice, December 14",
+    "confidence": "Officially confirmed law enforcement action; categorized as developing report for existing site taxonomy.",
+    "connection": "No established forensic connection to the November infrastructure incidents."
+  },
+  {
+    "id": "metlife-2026-11-18",
+    "date": "2026-11-18",
+    "reportedDate": "2026-12-15",
+    "title": "MetLife discloses US Group Benefits portal data exposure",
+    "organization": "MetLife",
+    "sector": "Insurance / Financial services",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "December 15 SEC filing confirms data exposure following a November 18 security event. Certain systems were offline for less than a day and are now operational. Data categories, victim count and attack method remain undisclosed; no known fraudulent misuse. Customers will be notified as appropriate.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm",
+    "sourceName": "MetLife SEC Form 8-K, December 15",
+    "confidence": "Company-confirmed exposure; malicious intrusion mechanism not specified.",
+    "connection": "No established forensic connection to the November infrastructure incidents."
+  },
+  {
+    "id": "omaha-douglas-2026-12-13",
+    "date": "2026-12-13",
+    "reportedDate": "2026-12-15",
+    "title": "Cyberattack disrupts Omaha and Douglas County government systems",
+    "organization": "Omaha / Douglas County / DOTComm",
+    "sector": "Local government / Public safety",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Officials confirmed December 15 that a cyberattack caused shared government network outages. Recovery may take days or weeks; emergency services remain operational. Criminal investigation ongoing; data theft and ransomware involvement unconfirmed.",
+    "source": "https://www.1011now.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack/",
+    "sourceName": "10/11 NOW, December 15",
+    "confidence": "Officials confirmed attack at press conference.",
+    "connection": "No established forensic connection to the November infrastructure incidents."
+  },
+  {
+    "id": "cgi-advantage-2026-12-08",
+    "date": "2026-12-08",
+    "reportedDate": "2026-12-12",
+    "title": "CGI security-related shutdown disrupts state payment systems including Michigan",
+    "organization": "CGI",
+    "sector": "Government payment infrastructure",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Illinois Comptroller confirmed CGI shut down hosted accounting servers after a December 8 security concern, affecting Illinois, Michigan and other states. SC Media reports the affected server supported CGI Advantage in Phoenix. Illinois restoration was reported December 11; Michigan restoration status not verified. No evidence of Illinois data leakage reported.",
+    "source": "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway",
+    "sourceName": "Illinois Comptroller official update",
+    "confidence": "Officially corroborated shutdown; successful intrusion not established.",
+    "connection": "No established forensic connection to the November infrastructure incidents.",
+    "additionalSources": [
+      {
+        "name": "SC Media, December 11",
+        "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
+      }
+    ]
+  },
+  {
     "id": "athene-cyberattack-2026-12-09",
     "date": "2026-12-09",
     "reportedDate": "2026-12-14",
@@ -39,13 +120,13 @@
   {
     "id": "azure-storage-outage-2026-12-13",
     "date": "2026-12-13",
-    "reportedDate": "2026-12-13",
+    "reportedDate": "2026-12-15",
     "title": "Microsoft Azure multi-region storage outage disrupts dependent cloud services",
     "organization": "Microsoft Azure",
     "sector": "Cloud services / Critical digital infrastructure",
     "type": "Service outage",
     "severity": "high",
-    "summary": "Microsoft reports disruption beginning 17:30 UTC December 13. Host Agent (RDAgent) failures left storage servers unhealthy, affecting dependent services including virtual machines, SQL databases, Key Vault and web apps. Preliminary analysis indicates memory corruption and a possible software or configuration change; root cause remains unconfirmed. At 01:31 UTC December 14 approximately 80% of impacted VMs had recovered, with some resources still requiring investigation or manual recovery. Microsoft reports no evidence of a cybersecurity event. December 14 mitigation update: Microsoft revised onset to 17:20 UTC December 13 and confirmed recovery at 04:30 UTC December 14 (11 hours 10 minutes). Affected storage resources recovered and failure rates normalized; residual customer-specific issues may receive targeted updates. Root cause remains under investigation.",
+    "summary": "Microsoft reports disruption beginning 17:30 UTC December 13. Host Agent (RDAgent) failures left storage servers unhealthy, affecting dependent services including virtual machines, SQL databases, Key Vault and web apps. Preliminary analysis indicates memory corruption and a possible software or configuration change; root cause remains unconfirmed. At 01:31 UTC December 14 approximately 80% of impacted VMs had recovered, with some resources still requiring investigation or manual recovery. Microsoft reports no evidence of a cybersecurity event. December 14 mitigation update: Microsoft revised onset to 17:20 UTC December 13 and confirmed recovery at 04:30 UTC December 14 (11 hours 10 minutes). Affected storage resources recovered and failure rates normalized; residual customer-specific issues may receive targeted updates. Root cause remains under investigation. December 14: India's Ministry of Civil Aviation confirmed Azure disruption affected IndiGo reservation and check-in systems. Its update reported 287 cancellations and 51,264 affected passengers; systems were restored. This establishes a cloud dependency, not a malicious aviation attack.",
     "source": "https://azure.status.microsoft/en-us/status?gsid=08b03462-7002-4ca9-9629-0c3ebc53fa49",
     "sourceName": "Microsoft Azure official status, December 13–14",
     "confidence": "Vendor-confirmed service disruption; root cause preliminary.",
@@ -58,6 +139,10 @@
       {
         "name": "Microsoft Azure status history, incident YG6T-SK8, December 14",
         "url": "https://azure.status.microsoft/en-us/status/history"
+      },
+      {
+        "name": "India Ministry of Civil Aviation, December 14",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349270&lang=1&reg=48"
       }
     ]
   },
@@ -350,13 +435,13 @@
   {
     "id": "nemesiis-2026-12-09",
     "date": "2026-12-09",
-    "reportedDate": "2026-12-14",
+    "reportedDate": "2026-12-15",
     "title": "Active exploitation of critical Microsoft ASP.NET NemesIIS vulnerability",
     "organization": "Microsoft IIS / affected organizations",
     "sector": "Enterprise IT infrastructure",
     "type": "Confirmed cyberattack",
     "severity": "critical",
-    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials. December 12: Palo Alto Networks Unit 42 directly observed exploitation delivering Sorry ransomware to a vulnerable Exchange server, with encryption of Exchange and IIS files and no observed lateral movement or exfiltration in that activity. Unit 42 also observed a blocked Mallox ransomware attempt and recommends patching the related IIS vulnerabilities CVE-2026-145705 and CVE-2026-105519 and rotating ASP.NET machineKeys. December 13 Unit 42 update documents four additional activity clusters on its unpatched Exchange honeypot, including a second ransomware deployment, unauthorized administrator creation and mining activity. Some attackers disabled the exploit path without patching; failed vulnerability probes do not establish remediation. These observations are research-environment evidence, not four newly identified production victims. December 14: Reuters reviewed exposed attacker records indicating nearly 80 US federal, state and local government agencies were targeted, with reported victims including NASA, Department of Energy, Patent Office, National Park Service, Oak Ridge National Laboratory and Nevada National Security Site. NASA-related records indicated credential and mailbox-file theft; victim-specific scope remains unverified. DOE said it was assessing activity and had secured systems; Kentucky confirmed isolating a server after detecting malicious activity. AI-assisted exploitation is reported from logs, not proof of autonomous attacks. No established operational disruption to nuclear or space systems. December 14 Optimizely advisory confirms hosted DXP and Configured Commerce production environments patched for NemesIIS; recommends explicit ASP.NET machine-key rotation and patching self-hosted IIS deployments. This is a shared software dependency, not evidence linking the November Optimizely incident to December exploitation. December 15: Trend Micro confirmed exploitation of NemesIIS caused a leak from one IIS server affecting partner portal customer information, including login passwords and business contact details. Affected passwords were reset; no misuse detected at disclosure. Products, services and contracts reportedly unaffected. Exact intrusion date and affected customer count undisclosed; more than 50,000 potentially exposed group assets is not a victim count.",
+    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials. December 12: Palo Alto Networks Unit 42 directly observed exploitation delivering Sorry ransomware to a vulnerable Exchange server, with encryption of Exchange and IIS files and no observed lateral movement or exfiltration in that activity. Unit 42 also observed a blocked Mallox ransomware attempt and recommends patching the related IIS vulnerabilities CVE-2026-145705 and CVE-2026-105519 and rotating ASP.NET machineKeys. December 13 Unit 42 update documents four additional activity clusters on its unpatched Exchange honeypot, including a second ransomware deployment, unauthorized administrator creation and mining activity. Some attackers disabled the exploit path without patching; failed vulnerability probes do not establish remediation. These observations are research-environment evidence, not four newly identified production victims. December 14: Reuters reviewed exposed attacker records indicating nearly 80 US federal, state and local government agencies were targeted, with reported victims including NASA, Department of Energy, Patent Office, National Park Service, Oak Ridge National Laboratory and Nevada National Security Site. NASA-related records indicated credential and mailbox-file theft; victim-specific scope remains unverified. DOE said it was assessing activity and had secured systems; Kentucky confirmed isolating a server after detecting malicious activity. AI-assisted exploitation is reported from logs, not proof of autonomous attacks. No established operational disruption to nuclear or space systems. December 14 Optimizely advisory confirms hosted DXP and Configured Commerce production environments patched for NemesIIS; recommends explicit ASP.NET machine-key rotation and patching self-hosted IIS deployments. This is a shared software dependency, not evidence linking the November Optimizely incident to December exploitation. December 15: Trend Micro confirmed exploitation of NemesIIS caused a leak from one IIS server affecting partner portal customer information, including login passwords and business contact details. Affected passwords were reset; no misuse detected at disclosure. Products, services and contracts reportedly unaffected. Exact intrusion date and affected customer count undisclosed; more than 50,000 potentially exposed group assets is not a victim count. December 15: ESET research reported by BleepingComputer identifies self-spreading NemesIIS Autohunt malware targeting systems across 74 countries; this is not a victim count or proof of autonomous AI. Siemens advisory updated December 14 identifies affected SENTRON Powermanager, Desigo CC and Siveillance Video products. Rockwell advisory updated December 15 identifies affected FactoryTalk products. Industrial software exposure is confirmed; operational grid or factory compromise is not established.",
     "source": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
     "sourceName": "Huntress incident research, December 9",
     "additionalSources": [
@@ -395,6 +480,18 @@
       {
         "name": "BleepingComputer, December 15, 2026",
         "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+      },
+      {
+        "name": "BleepingComputer, December 15",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+      },
+      {
+        "name": "Siemens ProductCERT SSA-774070",
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html"
+      },
+      {
+        "name": "Rockwell Automation SD1803",
+        "url": "https://www.rockwellautomation.com/en-ca/trust-center/security-advisories/advisory.SD1803.html"
       }
     ],
     "confidence": "Researcher-observed exploitation; named victims and actor attribution unknown. Telemetry count does not establish full compromise of every server. December 12 campaign scope is researcher-assessed from operator records; victim confirmation pending. December 14 Reuters review names reported victims; DOE and Kentucky responses corroborate security activity but do not confirm every claimed intrusion.",
