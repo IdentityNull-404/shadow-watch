@@ -1,5 +1,35 @@
 [
   {
+    "id": "booking-id-provider-2026-12-17",
+    "date": "2026-12-17",
+    "reportedDate": "2026-12-17",
+    "title": "Booking.com warns of third-party identity verification data breach",
+    "organization": "Booking.com / undisclosed provider",
+    "sector": "Travel / Identity services",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Customer notifications reported December 17 describe a third-party breach potentially exposing identity document information, verification images and results. Booking.com says its own systems were unaffected and provider contained the incident. Actual intrusion date, provider name, affected count and scope remain undisclosed; date shown is reporting date. Monitor for identity fraud and phishing.",
+    "source": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "sourceName": "BleepingComputer, December 17, citing customer notices",
+    "confidence": "Company notification confirms vendor breach; intrusion mechanism and scope undisclosed.",
+    "connection": "No established forensic connection to November incidents."
+  },
+  {
+    "id": "fortiweb-exploitation-2026-12-15",
+    "date": "2026-12-15",
+    "reportedDate": "2026-12-17",
+    "title": "FortiWeb vulnerability exploited against researcher honeypot",
+    "organization": "Fortinet FortiWeb",
+    "sector": "Enterprise network security",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Lava researchers observed malicious exploitation of CVE-2026-142383 on December 15–16 in a honeypot, including persistent administrator access and theft of stored credentials and TLS keys. Fortinet released patches December 9. Production victim count unknown. Upgrade and investigate unauthorized accounts, rotate exposed credentials and reissue affected certificates.",
+    "source": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "sourceName": "SecurityWeek, December 16, updated December 17",
+    "confidence": "Direct researcher observation in honeypot; production compromise not established.",
+    "connection": "No established forensic connection to November incidents."
+  },
+  {
     "id": "redis-development-compromise-2026-12-13",
     "date": "2026-12-13",
     "reportedDate": "2026-12-16",
@@ -169,13 +199,13 @@
   {
     "id": "cgi-advantage-2026-12-08",
     "date": "2026-12-08",
-    "reportedDate": "2026-12-12",
+    "reportedDate": "2026-12-17",
     "title": "CGI security-related shutdown disrupts state payment systems including Michigan",
     "organization": "CGI",
     "sector": "Government payment infrastructure",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Illinois Comptroller confirmed CGI shut down hosted accounting servers after a December 8 security concern, affecting Illinois, Michigan and other states. SC Media reports the affected server supported CGI Advantage in Phoenix. Illinois restoration was reported December 11; Michigan restoration status not verified. No evidence of Illinois data leakage reported.",
+    "summary": "Illinois Comptroller confirmed CGI shut down hosted accounting servers after a December 8 security concern, affecting Illinois, Michigan and other states. SC Media reports the affected server supported CGI Advantage in Phoenix. Illinois restoration was reported December 11; Michigan restoration status not verified. No evidence of Illinois data leakage reported. Michigan MDOT's December 11 notice states the underlying SIGMA issue was resolved and restoration underway, with no indication of state systems or vendor data compromise. Delayed December 10 payments were expected by December 16 and December 17 payments expected on schedule; actual completion not independently verified.",
     "source": "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway",
     "sourceName": "Illinois Comptroller official update",
     "confidence": "Officially corroborated shutdown; successful intrusion not established.",
@@ -184,6 +214,10 @@
       {
         "name": "SC Media, December 11",
         "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems"
+      },
+      {
+        "name": "Michigan MDOT official notice, December 11",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2026-12-11%2Fnotice%2FSIGMA+Payment+Delays+12.11.26.pdf"
       }
     ]
   },
@@ -564,7 +598,7 @@
     "sector": "Enterprise IT infrastructure",
     "type": "Confirmed cyberattack",
     "severity": "critical",
-    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials. December 12: Palo Alto Networks Unit 42 directly observed exploitation delivering Sorry ransomware to a vulnerable Exchange server, with encryption of Exchange and IIS files and no observed lateral movement or exfiltration in that activity. Unit 42 also observed a blocked Mallox ransomware attempt and recommends patching the related IIS vulnerabilities CVE-2026-145705 and CVE-2026-105519 and rotating ASP.NET machineKeys. December 13 Unit 42 update documents four additional activity clusters on its unpatched Exchange honeypot, including a second ransomware deployment, unauthorized administrator creation and mining activity. Some attackers disabled the exploit path without patching; failed vulnerability probes do not establish remediation. These observations are research-environment evidence, not four newly identified production victims. December 14: Reuters reviewed exposed attacker records indicating nearly 80 US federal, state and local government agencies were targeted, with reported victims including NASA, Department of Energy, Patent Office, National Park Service, Oak Ridge National Laboratory and Nevada National Security Site. NASA-related records indicated credential and mailbox-file theft; victim-specific scope remains unverified. DOE said it was assessing activity and had secured systems; Kentucky confirmed isolating a server after detecting malicious activity. AI-assisted exploitation is reported from logs, not proof of autonomous attacks. No established operational disruption to nuclear or space systems. December 14 Optimizely advisory confirms hosted DXP and Configured Commerce production environments patched for NemesIIS; recommends explicit ASP.NET machine-key rotation and patching self-hosted IIS deployments. This is a shared software dependency, not evidence linking the November Optimizely incident to December exploitation. December 15: Trend Micro confirmed exploitation of NemesIIS caused a leak from one IIS server affecting partner portal customer information, including login passwords and business contact details. Affected passwords were reset; no misuse detected at disclosure. Products, services and contracts reportedly unaffected. Exact intrusion date and affected customer count undisclosed; more than 50,000 potentially exposed group assets is not a victim count. December 15: ESET research reported by BleepingComputer identifies self-spreading NemesIIS Autohunt malware targeting systems across 74 countries; this is not a victim count or proof of autonomous AI. Siemens advisory updated December 14 identifies affected SENTRON Powermanager, Desigo CC and Siveillance Video products. Rockwell advisory updated December 15 identifies affected FactoryTalk products. Industrial software exposure is confirmed; operational grid or factory compromise is not established. December 16: DOJ confirmed an attack on a legacy emergency communications system already being decommissioned; it was taken offline with no significant service disruption reported. Gambit Security reported database files copied December 10, potentially including phone numbers and text communications. Reuters linked the system to DOJ and reported exploitation of the Microsoft IIS flaw. Data scope and actor attribution remain under investigation; no established connection to November outages. Huntress update: as of December 15, 2026, 19:21 UTC, at least 3,722 servers across approximately 3,354 organizations and 1,712 partners had been impacted in its telemetry, up from 3,247 servers on December 10. These are vendor-observed impacts, not a global total. Huntress recommends patching, restarting, isolating exploited hosts, preserving evidence and rotating ASP.NET machine keys.",
+    "summary": "Huntress reported exploitation beginning December 9 of CVE-2026-142748 (CVSS 9.8), affecting at least 300 IIS servers across 200 organizations in its telemetry. Researchers observed successful command execution in investigated incidents, but no lateral movement, credential access or data theft in the examined data. Microsoft released .NET Framework fixes December 8; patch and restart affected systems, prioritize internet-facing servers and investigate prior exposure. ASP.NET Core is not affected. December 12: SOCRadar analyzed exposed operator records indicating a separate campaign beginning December 9, with memory-resident malware on 532 servers across 56 countries and deeper intrusions at 23 organizations, including reported US federal victims. Counts and collection claims derive from operator records, not victim confirmations. AI-assisted reconnaissance was observed; hands-on intrusions were separate. Patching alone does not remove resident malware or invalidate stolen credentials. December 12: Palo Alto Networks Unit 42 directly observed exploitation delivering Sorry ransomware to a vulnerable Exchange server, with encryption of Exchange and IIS files and no observed lateral movement or exfiltration in that activity. Unit 42 also observed a blocked Mallox ransomware attempt and recommends patching the related IIS vulnerabilities CVE-2026-145705 and CVE-2026-105519 and rotating ASP.NET machineKeys. December 13 Unit 42 update documents four additional activity clusters on its unpatched Exchange honeypot, including a second ransomware deployment, unauthorized administrator creation and mining activity. Some attackers disabled the exploit path without patching; failed vulnerability probes do not establish remediation. These observations are research-environment evidence, not four newly identified production victims. December 14: Reuters reviewed exposed attacker records indicating nearly 80 US federal, state and local government agencies were targeted, with reported victims including NASA, Department of Energy, Patent Office, National Park Service, Oak Ridge National Laboratory and Nevada National Security Site. NASA-related records indicated credential and mailbox-file theft; victim-specific scope remains unverified. DOE said it was assessing activity and had secured systems; Kentucky confirmed isolating a server after detecting malicious activity. AI-assisted exploitation is reported from logs, not proof of autonomous attacks. No established operational disruption to nuclear or space systems. December 14 Optimizely advisory confirms hosted DXP and Configured Commerce production environments patched for NemesIIS; recommends explicit ASP.NET machine-key rotation and patching self-hosted IIS deployments. This is a shared software dependency, not evidence linking the November Optimizely incident to December exploitation. December 15: Trend Micro confirmed exploitation of NemesIIS caused a leak from one IIS server affecting partner portal customer information, including login passwords and business contact details. Affected passwords were reset; no misuse detected at disclosure. Products, services and contracts reportedly unaffected. Exact intrusion date and affected customer count undisclosed; more than 50,000 potentially exposed group assets is not a victim count. December 15: ESET research reported by BleepingComputer identifies self-spreading NemesIIS Autohunt malware targeting systems across 74 countries; this is not a victim count or proof of autonomous AI. Siemens advisory updated December 14 identifies affected SENTRON Powermanager, Desigo CC and Siveillance Video products. Rockwell advisory updated December 15 identifies affected FactoryTalk products. Industrial software exposure is confirmed; operational grid or factory compromise is not established. December 16: DOJ confirmed an attack on a legacy emergency communications system already being decommissioned; it was taken offline with no significant service disruption reported. Gambit Security reported database files copied December 10, potentially including phone numbers and text communications. Reuters linked the system to DOJ and reported exploitation of the Microsoft IIS flaw. Data scope and actor attribution remain under investigation; no established connection to November outages. Huntress update: as of December 15, 2026, 19:21 UTC, at least 3,722 servers across approximately 3,354 organizations and 1,712 partners had been impacted in its telemetry, up from 3,247 servers on December 10. These are vendor-observed impacts, not a global total. Huntress recommends patching, restarting, isolating exploited hosts, preserving evidence and rotating ASP.NET machine keys. December 16: Microsoft confirmed active exploitation of the distinct IIS2Bleed vulnerability CVE-2026-145705, patched December 8; CISA added it to KEV with a December 19 federal deadline. Memory disclosure can expose secrets; researchers describe possible chaining to code execution. No verified link to November outages.",
     "source": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
     "sourceName": "Huntress incident research, December 9",
     "additionalSources": [
@@ -627,6 +661,10 @@
       {
         "name": "Huntress technical research, December 15 telemetry update",
         "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      },
+      {
+        "name": "SecurityWeek, December 17",
+        "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
       }
     ],
     "confidence": "Researcher-observed exploitation; named victims and actor attribution unknown. Telemetry count does not establish full compromise of every server. December 12 campaign scope is researcher-assessed from operator records; victim confirmation pending. December 14 Reuters review names reported victims; DOE and Kentucky responses corroborate security activity but do not confirm every claimed intrusion.",
