@@ -1,5 +1,41 @@
 [
   {
+    "id": "julia-ci-secrets-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-17",
+    "title": "Julia project confirms CI credential compromise",
+    "organization": "Julia / SciML",
+    "sector": "Software supply chain / Cloud",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Julia maintainers disclosed December 16 that an attacker obtained live CI credentials, including four AWS keys, two PyPI publishing tokens and a Cloudflare R2 key. Malicious use of AWS and GitHub credentials was observed. Secrets were revoked; no tampered artifacts or malicious PyPI releases were identified. Package access log theft cannot be excluded. Maintainers recommend supported point releases if older signatures fail. AI assistance is suspected, not established.",
+    "source": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
+    "sourceName": "Julia project security advisory, December 16",
+    "confidence": "High for credential compromise; downstream impact unconfirmed",
+    "connection": "No verified connection to Redis or November US infrastructure outages."
+  },
+  {
+    "id": "drupal-jsonapi-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-17",
+    "title": "Drupal confirms active exploitation of JSON:API information disclosure flaw",
+    "organization": "Drupal",
+    "sector": "Web infrastructure",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Drupal confirmed active exploitation of CVE-2026-154269 on December 16. Sites using JSON:API may expose restricted data without authentication. Named victims, exploitation onset and stolen data scope are undisclosed. Update to 12.0.1, 11.5.1, 11.4.15 or emergency 10.6.24 and migrate unsupported versions; disable JSON:API if immediate patching is impossible.",
+    "source": "https://www.drupal.org/sa-core-2026-020",
+    "sourceName": "Drupal security team, December 16",
+    "additionalSources": [
+      {
+        "name": "Canadian Centre for Cyber Security, December 17",
+        "url": "https://www.cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276"
+      }
+    ],
+    "confidence": "High for active exploitation; victim-specific intrusion unconfirmed",
+    "connection": "No verified connection to November outages."
+  },
+  {
     "id": "barracuda-esg-151754-2026-12-16",
     "date": "2026-12-16",
     "reportedDate": "2026-12-17",
