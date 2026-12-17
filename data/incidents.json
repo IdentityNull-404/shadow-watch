@@ -1,5 +1,30 @@
 [
   {
+    "id": "cisco-vpn-131524-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-16",
+    "title": "Cisco confirms active exploitation of critical firewall VPN vulnerability",
+    "organization": "Cisco",
+    "sector": "Network security / Critical infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "critical",
+    "summary": "Cisco disclosed CVE-2026-131524 (CVSS 10.0) on December 16 and said it became aware of active exploitation in November 2026; exact attack dates and victims are undisclosed. Affected ASA and FTD devices with vulnerable remote-access VPN configurations may be fully compromised. Fixed releases are available; no workaround. CISA KEV addition December 16, federal deadline December 19; ransomware use unknown. Upgrade promptly and investigate prior exposure.",
+    "source": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+    "sourceName": "Cisco PSIRT, December 16",
+    "confidence": "Vendor-confirmed active exploitation; victim scope unknown.",
+    "connection": "No evidence linking exploitation to November Microsoft, FAA, Chase, United, NSA or Optimizely incidents.",
+    "additionalSources": [
+      {
+        "name": "CISA KEV catalog entry",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524"
+      },
+      {
+        "name": "GCVE CISA KEV mirror",
+        "url": "https://db.gcve.eu/known-exploited-vulnerabilities-catalog/3c978a2b-534d-4c94-a6a1-2e53313b9910"
+      }
+    ]
+  },
+  {
     "id": "hostile-harbor-2026-11-23",
     "date": "2026-11-23",
     "reportedDate": "2026-12-16",
