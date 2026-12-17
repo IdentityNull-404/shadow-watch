@@ -1,5 +1,63 @@
 [
   {
+    "id": "barracuda-esg-151754-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-17",
+    "title": "Barracuda confirms exploitation of critical email gateway vulnerability",
+    "organization": "Barracuda Networks",
+    "sector": "Enterprise email security",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 16 vendor disclosure confirms exploitation of CVE-2026-151754 (CVSS 9.2) on a limited number of ESG appliances, including root access, persistent malicious files and log deletion. Exact attack dates and victims undisclosed. December 17 Canadian Cyber Centre confirms CISA KEV addition. Apply BNSF-40690 or upgrade per vendor guidance; restrict management access and investigate prior compromise. November Barracuda patches do not address this separate flaw.",
+    "source": "https://trust.barracuda.com/security/cve-2026-151754",
+    "sourceName": "Barracuda official advisory, December 16",
+    "confidence": "Vendor-confirmed malicious exploitation.",
+    "connection": "No established forensic connection to the monitored November infrastructure incidents.",
+    "additionalSources": [
+      {
+        "name": "Canadian Cyber Centre, December 17",
+        "url": "https://www.cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275"
+      }
+    ]
+  },
+  {
+    "id": "state-department-potential-incident-2026-12-17",
+    "date": "2026-12-17",
+    "reportedDate": "2026-12-17",
+    "title": "US State Department takes systems offline over potential security incident",
+    "organization": "US Department of State",
+    "sector": "Federal government",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Reuters reported December 17 that an internal memo describes systems deactivated pending investigation and remediation. The department has not confirmed an intrusion, cause or impact. It reports patching and additional protections following the Microsoft IIS disclosure. A causal link to NemesIIS is not established. Date is reporting date; onset undisclosed.",
+    "source": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/",
+    "sourceName": "Reuters, December 17",
+    "confidence": "Internal memo reviewed by Reuters; intrusion unconfirmed.",
+    "connection": "No established forensic connection to the monitored November infrastructure incidents.",
+    "additionalSources": []
+  },
+  {
+    "id": "mercor-2026-11-late",
+    "date": "2026-12-17",
+    "reportedDate": "2026-12-17",
+    "title": "Mercor confirms second cyberattack of 2026; AI customer projects paused",
+    "organization": "Mercor",
+    "sector": "AI supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Reuters reported December 17 that Mercor CEO confirmed unauthorized activity discovered in late November, contained within 24 hours. A small number of customer projects were paused for security review. Anthropic suspended work and said it had no evidence of model or customer data impact; Google pause reported by Forbes. Exact intrusion date, method and downstream compromise remain unknown. No link to March LiteLLM incident established. Date shown is disclosure date.",
+    "source": "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/",
+    "sourceName": "Reuters, December 17",
+    "confidence": "Company-confirmed attack; downstream impact unverified.",
+    "connection": "No established forensic connection to the monitored November infrastructure incidents.",
+    "additionalSources": [
+      {
+        "name": "Reuters, Anthropic statement, December 17",
+        "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
+      }
+    ]
+  },
+  {
     "id": "booking-id-provider-2026-12-17",
     "date": "2026-12-17",
     "reportedDate": "2026-12-17",
