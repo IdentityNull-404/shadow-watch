@@ -479,13 +479,13 @@
   {
     "id": "us-unemployment-systems-2026-12-09",
     "date": "2026-12-09",
-    "reportedDate": "2026-12-13",
+    "reportedDate": "2026-12-16",
     "title": "Suspected cyber incident disrupts unemployment insurance systems across multiple US states",
     "organization": "State unemployment insurance agencies",
     "sector": "Government services",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time. December 11 evening AP reporting states Michigan identified and addressed attacks while keeping its unemployment site running. Michigan also reported disruption to payment processing operated by CGI, a separate incident; no Michigan claimant data theft established. December 12: SSA spokesperson confirmed to AP that connections to state unemployment systems were suspended as a precaution; restoration timeline and state-specific effects unknown. New claim identity verification may be delayed; no evidence SSA itself was breached.",
+    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time. December 11 evening AP reporting states Michigan identified and addressed attacks while keeping its unemployment site running. Michigan also reported disruption to payment processing operated by CGI, a separate incident; no Michigan claimant data theft established. December 12: SSA spokesperson confirmed to AP that connections to state unemployment systems were suspended as a precaution; restoration timeline and state-specific effects unknown. New claim identity verification may be delayed; no evidence SSA itself was breached. December 15–16: Connecticut and Mississippi confirmed attacks and took portals offline. Missouri declared a state of emergency through March; its portal supports continuing claims but not new registrations. Virginia mobilized National Guard cyber specialists; its unemployment attack attempt failed, but a separate intrusion breached eight systems across four agencies and an outside vendor, with no reported personal information compromise or service disruption. MS-ISAC threat brief identifies reported claimant banking/contact changes and fraudulent claims as consistent with account takeover; AI involvement remains suspected. Stateline December 16 reports at least 25 states affected across multiple categories of government systems, not 25 confirmed breaches. No common actor or connection to November outages established.",
     "source": "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
     "sourceName": "Associated Press, December 11; earlier Reuters reporting: https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
     "confidence": "Emergency declaration and security-related disruptions reported by AP; common intrusion mechanism and actor attribution unverified.",
@@ -498,6 +498,18 @@
       {
         "name": "Associated Press, December 12",
         "url": "https://apnews.com/article/90ae60c2ee614593815484c1bacf6930"
+      },
+      {
+        "name": "Associated Press, December 16",
+        "url": "https://apnews.com/article/1256c8fe80d13b0aa2ee2dee36e22d81"
+      },
+      {
+        "name": "StateScoop, December 15",
+        "url": "https://statescoop.com/two-more-states-report-unemployment-system-cyberattacks-as-others-ramp-up-defenses-amid-barrage/"
+      },
+      {
+        "name": "Stateline, December 16",
+        "url": "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/"
       }
     ]
   },
