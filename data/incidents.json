@@ -1,5 +1,26 @@
 [
   {
+    "id": "redis-development-compromise-2026-12-13",
+    "date": "2026-12-13",
+    "reportedDate": "2026-12-16",
+    "title": "Redis confirms development infrastructure compromise and customer backup theft",
+    "organization": "Redis",
+    "sector": "Software supply chain / Cloud infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Redis disclosed December 16 that an attacker accessed a test-results service December 13 and used stolen GitHub credentials December 14 to execute unauthorized workflows. Internal credentials were exposed and backups from 26 entry-level customer databases totaling 8.4 MB were stolen. Redis disabled Actions across 208 repositories in its incident inventory and replaced release credentials and Linux package signing keys. No package or container image tampering has been confirmed; official client libraries were unaffected. Verification of Terraform provider 2.21.0 remains pending. Users of packages.redis.io should replace revoked signing keys per vendor guidance and retain signature verification.",
+    "source": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "sourceName": "Redis official incident disclosure, December 16",
+    "confidence": "Vendor-confirmed intrusion and backup theft; downstream software tampering unconfirmed.",
+    "connection": "No established forensic connection to the monitored November incidents.",
+    "additionalSources": [
+      {
+        "name": "SecurityWeek, December 17",
+        "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+      }
+    ]
+  },
+  {
     "id": "cisco-vpn-131524-2026-12-16",
     "date": "2026-12-16",
     "reportedDate": "2026-12-16",
