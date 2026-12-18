@@ -1,8 +1,108 @@
 {
-  "updated_at": "2026-12-18T06:34:40.300284+00:00",
+  "updated_at": "2026-12-18T13:51:22.977472+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-7640e09d34fae145",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-18T12:53:57+00:00",
+      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-3a7f4d1ef95737ae",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-18T11:41:57+00:00",
+      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-f2b31041d236f9a1",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-18T11:37:38+00:00",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former off",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-b5d062c88caff7d0",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-18T11:24:48+00:00",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-d5f175c4d2b68581",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-18T11:04:15+00:00",
+      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-d105971ecc835274",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-18T10:20:40+00:00",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-fa70bdf55ef2a28b",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-18T09:12:30+00:00",
+      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-c114c2875fad55be",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-18T08:13:51+00:00",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-2bd2e75cb227c591",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-18T06:04:58+00:00",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The compa",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-5a1980c1988ffc52",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-18T06:00:54+00:00",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-c2b894121577beff",
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -502,106 +602,6 @@
       "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": true
-    },
-    {
-      "id": "story-652490d0d416bfdd",
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-15T15:01:11+00:00",
-      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and ",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-3d31a0aed545bf8d",
-      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-15T13:24:51+00:00",
-      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appea",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-3535d02d6051eb08",
-      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-15T13:19:29+00:00",
-      "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-673968be7ec1487d",
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-15T12:54:33+00:00",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-b1149635f405707a",
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-15T12:40:00+00:00",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the fir",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-f856c57d580b5b84",
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-15T12:28:46+00:00",
-      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-1ddcb8073b46085e",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-15T11:37:57+00:00",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-d82e08fe779924c7",
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-15T11:29:22+00:00",
-      "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-a4608ad6e7fb6fc0",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-15T11:14:19+00:00",
-      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-69cb2faea04d6df8",
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-15T09:27:30+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as Nemes",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
     }
   ]
 }
