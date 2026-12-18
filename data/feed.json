@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-18T18:53:37.162629+00:00",
+  "updated_at": "2026-12-18T22:46:36.080455+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-fcd8bf9322510167",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-18T22:41:27+00:00",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-31a2dfeae00ed0c9",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-18T20:12:09+00:00",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-0841f86686a722e7",
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -580,26 +600,6 @@
       "publisher": "The Hacker News",
       "date": "2026-12-16T05:46:48+00:00",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vu",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-73a16a05118eaec8",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-15T20:53:52+00:00",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-bcf8c83f3ddda0cb",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-15T20:00:03+00:00",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
