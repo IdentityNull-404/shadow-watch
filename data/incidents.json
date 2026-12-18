@@ -1538,7 +1538,7 @@
     "sector": "Federal government / Financial services",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "On November 24, The Verge reported that FinCEN disclosed unauthorized access to a limited subset of systems and took some services offline as a precaution. Online bank reporting remains available, although some services may be temporarily unavailable. The intrusion date, data exposure, vector and actor are undisclosed; entry date reflects public reporting. November 25 update: Reuters quoted an agency official confirming unauthorized access; investigators have found no evidence of compromise of the Bank Secrecy Act or beneficial ownership databases so far. Federal banking regulators issued joint reporting relief on November 25.",
+    "summary": "On November 24, The Verge reported that FinCEN disclosed unauthorized access to a limited subset of systems and took some services offline as a precaution. Online bank reporting remains available, although some services may be temporarily unavailable. The intrusion date, data exposure, vector and actor are undisclosed; entry date reflects public reporting. November 25 update: Reuters quoted an agency official confirming unauthorized access; investigators have found no evidence of compromise of the Bank Secrecy Act or beneficial ownership databases so far. Federal banking regulators issued joint reporting relief on November 25. December 17: WSJ reports the threat actor is no longer in FinCEN systems; full restoration and data exposure remain unverified. Separately, bank executives reportedly assess possible state-backed AI-assisted attacks, including reported Artex use in the banking sector. No forensic link to FinCEN or November outages is established. December 11 OCCRP reporting documented continued filing disruption and reported law enforcement access problems.",
     "source": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
     "sourceName": "The Verge, November 24, 2026",
     "confidence": "High for agency-confirmed unauthorized access; scope and attribution unknown.",
@@ -1551,6 +1551,16 @@
       {
         "name": "Joint federal banking regulators statement, November 25",
         "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+        "name": "Wall Street Journal, December 17"
+      },
+      {
+        "url": "https://www.occrp.org/en/news/cybersecurity-incident-continues-to-hamper-key-us-treasury-reporting-portal",
+        "name": "OCCRP, December 11"
       }
     ]
   },
