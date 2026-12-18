@@ -1,5 +1,30 @@
 [
   {
+    "id": "vimo-illinois-2026-12-10",
+    "date": "2026-12-10",
+    "reportedDate": "2026-12-18",
+    "title": "Illinois confirms customer data breach following nine-state health insurance marketplace outage",
+    "organization": "Vimo Inc. / Get Covered Illinois",
+    "sector": "Healthcare / Government services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Illinois confirmed December 16 that an unauthorized party accessed personal information of 63,126 customers on December 10, reversing its December 11 assessment. Vimo's shared enrollment platform issue affected nine state marketplaces; Illinois service restored December 13. Other states' data exposure is not established. Affected Illinois customers are offered free credit monitoring. December 10 enrollment changes must be repeated by December 31 for January coverage.",
+    "source": "https://getcovered.illinois.gov/latest-news/release-1216202611",
+    "sourceName": "Get Covered Illinois official disclosure, December 16",
+    "confidence": "Officially confirmed unauthorized access; actor, method and data categories undisclosed.",
+    "connection": "Shared Vimo vendor links nine marketplace disruptions; no established connection to November infrastructure incidents.",
+    "additionalSources": [
+      {
+        "name": "Get Covered Illinois consumer guidance, December 17",
+        "url": "https://getcovered.illinois.gov/get-help/help-center/protecting-personal-information"
+      },
+      {
+        "name": "Becker's Payer Issues, December 17",
+        "url": "https://www.beckerspayer.com/payer/aca/illinois-hit-with-data-breach-during-multistate-aca-exchange-outage/"
+      }
+    ]
+  },
+  {
     "id": "julia-ci-secrets-2026-12-16",
     "date": "2026-12-16",
     "reportedDate": "2026-12-17",
