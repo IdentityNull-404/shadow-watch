@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-19T02:09:01.663639+00:00",
+  "updated_at": "2026-12-19T07:53:50.852215+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-712f9ddd456c9f3f",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-19T06:49:06+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, f",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-fcd8bf9322510167",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -590,16 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-16T07:19:18+00:00",
       "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-60487b18e1191178",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-16T05:46:48+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vu",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
