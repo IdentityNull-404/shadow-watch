@@ -1,5 +1,51 @@
 [
   {
+    "id": "csg-forte-security-incident-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-18",
+    "title": "CSG Forte security incident disrupts payment and billing services",
+    "organization": "CSG Forte",
+    "sector": "Payments / telecommunications",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Vendor status page records degradation beginning December 16 Pacific time and confirms security incident response December 17. As of December 18 3:50 PM PST recovery remained underway. Payment portals, card authorization, ACH, settlement and APIs affected. CSG serves major cable and satellite providers; individual downstream impact is not fully verified. Check payment status before retrying and use official provider channels.",
+    "source": "https://status.forte.net/incidents/wzjdg4q11kvh",
+    "sourceName": "CSG Forte official incident status",
+    "confidence": "Confirmed security incident and service degradation; malicious intrusion, data theft and attribution unverified.",
+    "connection": "No verified connection to November outages.",
+    "additionalSources": [
+      {
+        "name": "Cord Cutters News, December 18",
+        "url": "https://cordcuttersnews.com/a-massive-hack-impacts-services-at-comcast-spectrum-dish-directv-more-after-a-3rd-party-payment-vendor-is-targeted/"
+      }
+    ]
+  },
+  {
+    "id": "au10tix-identity-breach-2026-11-25",
+    "date": "2026-11-25",
+    "reportedDate": "2026-12-18",
+    "title": "Coinbase confirms customer exposure in AU10TIX identity verification breach",
+    "organization": "AU10TIX / Coinbase",
+    "sector": "Financial services / identity verification",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "AU10TIX detected unauthorized access November 25 and disclosed December 5 that an attacker exploited a platform vulnerability affecting multiple clients; vendor says it fixed the flaw within hours. On December 18 Coinbase confirmed some customer data was affected and ended data sharing with the vendor. Coinbase says funds, login credentials, SSNs and banking/payment information were not affected. Exact data categories and count undisclosed. Watch for targeted phishing.",
+    "source": "https://www.au10tix.com/blog/security-incident-update/",
+    "sourceName": "AU10TIX official disclosure, December 5",
+    "confidence": "Vendor confirms intrusion; Coinbase confirms customer impact.",
+    "connection": "AU10TIX offers Microsoft Entra integration, but no evidence links this breach to Microsoft 365 outages. Booking.com vendor identity remains unconfirmed.",
+    "additionalSources": [
+      {
+        "name": "Decrypt, December 18, quoting Coinbase",
+        "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+      },
+      {
+        "name": "AU10TIX Entra integration guide",
+        "url": "https://www.au10tix.com/blog/identity-verification-by-au10tix-deployment-guide/"
+      }
+    ]
+  },
+  {
     "id": "vimo-illinois-2026-12-10",
     "date": "2026-12-10",
     "reportedDate": "2026-12-18",
