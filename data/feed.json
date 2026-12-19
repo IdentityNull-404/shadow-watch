@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-19T07:53:50.852215+00:00",
+  "updated_at": "2026-12-19T14:09:50.747790+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-bd6002d7340a091a",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-19T12:58:06+00:00",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-712f9ddd456c9f3f",
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
@@ -590,16 +600,6 @@
       "publisher": "SecurityWeek",
       "date": "2026-12-16T08:18:44+00:00",
       "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-9c67d80e58381750",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T07:19:18+00:00",
-      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
