@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:24:51.386721+00:00",
+  "updated_at": "2026-12-19T22:07:37.493930+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
@@ -19,7 +19,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
       "publisher": "BleepingComputer",
       "date": "2026-12-19T15:17:34+00:00",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     },
