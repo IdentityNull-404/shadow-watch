@@ -1,5 +1,26 @@
 [
   {
+    "id": "freshbooks-security-2026-12-17",
+    "date": "2026-12-17",
+    "reportedDate": "2026-12-18",
+    "title": "FreshBooks isolates accounting and payment platform after security threat",
+    "organization": "FreshBooks",
+    "sector": "Cloud services / Financial services",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "FreshBooks isolated systems December 17 after detecting a security threat. Accounting, payments and payroll were disrupted; December 19 vendor update said restoration was underway and no indication of customer account information impact had been found. Successful intrusion and ransomware remain unconfirmed.",
+    "source": "https://status.freshbooks.com/",
+    "sourceName": "FreshBooks official status, December 19",
+    "confidence": "Vendor-confirmed precautionary shutdown; compromise unverified.",
+    "connection": "No verified link to monitored November outages.",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, December 18",
+        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+      }
+    ]
+  },
+  {
     "id": "michigan-mde-security-incident-2026-12-08",
     "date": "2026-12-08",
     "reportedDate": "2026-12-17",
