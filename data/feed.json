@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-20T06:18:22.044595+00:00",
+  "updated_at": "2026-12-20T13:17:47.011369+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-89edf21446b2052b",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-20T11:00:00+00:00",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-50a4a3512d266476",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -590,16 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-16T09:34:00+00:00",
       "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-ae296b3534318fac",
-      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-16T09:30:43+00:00",
-      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
