@@ -1,5 +1,20 @@
 [
   {
+    "id": "michigan-mde-security-incident-2026-12-08",
+    "date": "2026-12-08",
+    "reportedDate": "2026-12-17",
+    "title": "Michigan education systems remain disrupted after suspicious activity",
+    "organization": "Michigan Department of Education",
+    "sector": "Government / education",
+    "type": "Developing report",
+    "severity": "medium",
+    "summary": "MDE took some IT systems offline December 8 as a precaution following suspicious activity. Its December 17 update identifies disruptions to WIDA registration, test exceptions, early literacy and mathematics assessments and writing field test administration. GEMS/MARS relaunch anticipated in early January; other systems expected sooner. No confirmed malicious intrusion or student data theft disclosed.",
+    "source": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/OEAA/Spotlight-Newsletter/2026-12-17-Spotlight.pdf#page=3",
+    "sourceName": "Michigan Department of Education, December 17 assessment newsletter",
+    "confidence": "Official confirmation of precautionary shutdown and operational impacts; intrusion and attribution unverified.",
+    "connection": "No verified link to other November or December incidents."
+  },
+  {
     "id": "csg-forte-security-incident-2026-12-16",
     "date": "2026-12-16",
     "reportedDate": "2026-12-18",
