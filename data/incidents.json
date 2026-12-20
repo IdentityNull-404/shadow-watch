@@ -1,5 +1,20 @@
 [
   {
+    "id": "wyoming-state-web-servers-2026-12-20",
+    "date": "2026-12-20",
+    "reportedDate": "2026-12-20",
+    "title": "Wyoming state web servers taken offline after unauthorized activity",
+    "organization": "State of Wyoming",
+    "sector": "Government",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Governor's office confirmed unauthorized activity on state web servers early December 20. The governor's website and several secretary of state online services were unavailable following precautionary isolation. No indication of personal information theft at disclosure; investigation ongoing.",
+    "source": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/",
+    "sourceName": "Cowboy State Daily, December 20, quoting governor's office",
+    "confidence": "State-confirmed unauthorized activity and shutdown; attack vector and attribution undisclosed.",
+    "connection": "State auditor distinguished this incident from the earlier CGI payroll vendor incident. No verified forensic link to monitored November outages."
+  },
+  {
     "id": "freshbooks-security-2026-12-17",
     "date": "2026-12-17",
     "reportedDate": "2026-12-18",
