@@ -42,17 +42,25 @@
     "title": "CSG Forte security incident disrupts payment and billing services",
     "organization": "CSG Forte",
     "sector": "Payments / telecommunications",
-    "type": "Developing report",
+    "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Vendor status page records degradation beginning December 16 Pacific time and confirms security incident response December 17. As of December 18 3:50 PM PST recovery remained underway. Payment portals, card authorization, ACH, settlement and APIs affected. CSG serves major cable and satellite providers; individual downstream impact is not fully verified. Check payment status before retrying and use official provider channels.",
+    "summary": "Vendor status page records degradation beginning December 16 Pacific time and confirms security incident response December 17. As of December 18 3:50 PM PST recovery remained underway. Payment portals, card authorization, ACH, settlement and APIs affected. CSG serves major cable and satellite providers; individual downstream impact is not fully verified. Check payment status before retrying and use official provider channels. December 19 official customer update confirms CSG is working with the FBI and other federal authorities in response to the cyberattack. Recovery continues; no restoration ETA or data exposure determination. December 18 company assessment of AI assistance is not independently verified.",
     "source": "https://status.forte.net/incidents/wzjdg4q11kvh",
     "sourceName": "CSG Forte official incident status",
-    "confidence": "Confirmed security incident and service degradation; malicious intrusion, data theft and attribution unverified.",
+    "confidence": "Company-confirmed cyberattack and service degradation; intrusion mechanism, data theft, ransomware and attribution unverified.",
     "connection": "No verified connection to November outages.",
     "additionalSources": [
       {
         "name": "Cord Cutters News, December 18",
         "url": "https://cordcuttersnews.com/a-massive-hack-impacts-services-at-comcast-spectrum-dish-directv-more-after-a-3rd-party-payment-vendor-is-targeted/"
+      },
+      {
+        "name": "CSG official customer update, December 19",
+        "url": "https://www.csgi.com/csg-service-update"
+      },
+      {
+        "name": "Valley News, December 19 update",
+        "url": "https://myvalleynews.com/blog/2026/12/18/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/"
       }
     ]
   },
