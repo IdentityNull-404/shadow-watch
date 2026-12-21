@@ -1,5 +1,47 @@
 [
   {
+    "id": "duke-university-2026-12-19",
+    "date": "2026-12-19",
+    "reportedDate": "2026-12-21",
+    "title": "Duke University restricts online services following cybersecurity incident",
+    "organization": "Duke University",
+    "sector": "Education / Research",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Duke disclosed December 20 that a weekend security incident disrupted Duke Stores and Fuqua School of Business websites. Fuqua access restricted to campus network or VPN, with some services still unavailable. Exact intrusion onset, malicious access, data exposure and restoration date are unverified; December 19 reflects initial reported disruption.",
+    "source": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident",
+    "sourceName": "Duke Today, December 20",
+    "confidence": "University-confirmed disruption; intrusion details unconfirmed.",
+    "connection": "No verified connection to Carnegie Mellon or monitored November incidents.",
+    "additionalSources": [
+      {
+        "name": "NBC reporting via AOL, December 21",
+        "url": "https://www.aol.com/articles/cyberattacks-disrupt-online-services-duke-152300000.html"
+      }
+    ]
+  },
+  {
+    "id": "carnegie-mellon-2026-12-19",
+    "date": "2026-12-19",
+    "reportedDate": "2026-12-21",
+    "title": "Carnegie Mellon network shutdown following reported cyberattack",
+    "organization": "Carnegie Mellon University",
+    "sector": "Education / Research",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "WPXI reported a university email describing compromise spreading overnight December 18–19 and suspected AI assistance based on speed and persistence. Several networks were taken offline, affecting VPN and departmental services. December 21 reporting indicates critical remote access restored, with full recovery unclear. Exact onset, data theft, initial access and actor unknown; AI involvement not independently verified.",
+    "source": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+    "sourceName": "WPXI, December 20",
+    "confidence": "Reported university email and operational disruption; public forensic confirmation unavailable.",
+    "connection": "No verified shared exploit or actor with Duke or monitored November incidents.",
+    "additionalSources": [
+      {
+        "name": "DysruptionHub, December 21",
+        "url": "https://dysruptionhub.com/carnegie-mellon-university-cyberattack/"
+      }
+    ]
+  },
+  {
     "id": "orlando-health-2026-12-21",
     "date": "2026-12-21",
     "reportedDate": "2026-12-21",
