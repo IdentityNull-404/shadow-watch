@@ -1,8 +1,108 @@
 {
-  "updated_at": "2026-12-21T08:52:21.980310+00:00",
+  "updated_at": "2026-12-21T18:56:01.273691+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-85dc807b1507051d",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-21T16:01:21+00:00",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-2c1d5b6d8ab82ca3",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-21T15:26:55+00:00",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-a45c3cc11fd9b248",
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-21T14:00:00+00:00",
+      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed ap",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-5f75eb27a6e9eab3",
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-21T13:45:35+00:00",
+      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-ca0ea7108b07230b",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-21T12:56:24+00:00",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-2d8286c6ac5c37eb",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-21T12:29:54+00:00",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the ",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-0847c63b026d795d",
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-21T11:38:02+00:00",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-295a25a62ac8a259",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-21T11:30:25+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBro",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-d05dd1d110c7de2a",
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-21T10:40:10+00:00",
+      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-3d86aedc72a399e1",
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-21T09:50:31+00:00",
+      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-42018f616361b511",
       "title": "Konami Data Breach May Affect 2.2 Million Records",
@@ -500,106 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-16T20:42:34+00:00",
       "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-c9aff83086926d77",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T19:04:36+00:00",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-18a8f2f67d7b8ddc",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-16T18:49:03+00:00",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the dev",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-180b05c26334947e",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T18:15:05+00:00",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-af2ba41796a23379",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-16T16:56:17+00:00",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mit",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-3940484c32f59d8c",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T15:28:51+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-676c4dac6b0e6010",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T15:00:10+00:00",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help team",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-f007d5da2a05e429",
-      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-16T14:22:28+00:00",
-      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": true
-    },
-    {
-      "id": "story-5fe4421c6e14349e",
-      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-16T12:30:20+00:00",
-      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-fe58e5470bc03202",
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-16T11:31:30+00:00",
-      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": true
-    },
-    {
-      "id": "story-b990871493d30b90",
-      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-16T11:18:31+00:00",
-      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
