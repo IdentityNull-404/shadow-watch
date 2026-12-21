@@ -1,5 +1,26 @@
 [
   {
+    "id": "edenred-pay-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-17",
+    "title": "Edenred Pay confirms unauthorized access and payment platform shutdown",
+    "organization": "Edenred Pay",
+    "sector": "Financial services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Production disruption began December 16; on December 17 the provider confirmed unauthorized access to invoice, payment processing and partner integration systems. Personal and payment card data impact remains under review. December 20 at 10 p.m. EST the company reported recovery progress and expected payment processing to begin resuming early in the week, but affected services remained unavailable. Customers should reconcile transactions before retrying and independently verify changed payment instructions.",
+    "source": "https://status.edenredpay.com/",
+    "sourceName": "Edenred Pay official status, December 17–20",
+    "additionalSources": [
+      {
+        "name": "IPCRIME, December 20",
+        "url": "https://www.ipcrime.com/2026/12/20/edenred-pay-invoice-payment-systems-security-incident-december-2026/"
+      }
+    ],
+    "confidence": "Vendor-confirmed unauthorized access; data theft, initial access method and attribution unknown.",
+    "connection": "No verified link to CSG, FreshBooks or monitored November incidents."
+  },
+  {
     "id": "quest-diagnostics-2026-10-21",
     "date": "2026-10-21",
     "reportedDate": "2026-12-18",
@@ -789,7 +810,7 @@
     "sector": "Government services",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time. December 11 evening AP reporting states Michigan identified and addressed attacks while keeping its unemployment site running. Michigan also reported disruption to payment processing operated by CGI, a separate incident; no Michigan claimant data theft established. December 12: SSA spokesperson confirmed to AP that connections to state unemployment systems were suspended as a precaution; restoration timeline and state-specific effects unknown. New claim identity verification may be delayed; no evidence SSA itself was breached. December 15–16: Connecticut and Mississippi confirmed attacks and took portals offline. Missouri declared a state of emergency through March; its portal supports continuing claims but not new registrations. Virginia mobilized National Guard cyber specialists; its unemployment attack attempt failed, but a separate intrusion breached eight systems across four agencies and an outside vendor, with no reported personal information compromise or service disruption. MS-ISAC threat brief identifies reported claimant banking/contact changes and fraudulent claims as consistent with account takeover; AI involvement remains suspected. Stateline December 16 reports at least 25 states affected across multiple categories of government systems, not 25 confirmed breaches. No common actor or connection to November outages established.",
+    "summary": "Reuters reported that unemployment insurance systems were unavailable in at least eight states on December 9: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. Maryland confirmed a cybersecurity incident prompted its BEACON shutdown to protect data. The Washington Post reported at least 17 states affected, citing a federal Labor Department call. Michigan was not among the eight named by Reuters. Claimants should use official state portals and retain records of attempted filings. December 11: AP reported Maryland declared a state of emergency enabling mobilization of National Guard cybersecurity specialists. Federal criminal investigation continues; suspicious claims and changes to claimant banking and contact details were reported. Maryland expects most payments on time. December 11 evening AP reporting states Michigan identified and addressed attacks while keeping its unemployment site running. Michigan also reported disruption to payment processing operated by CGI, a separate incident; no Michigan claimant data theft established. December 12: SSA spokesperson confirmed to AP that connections to state unemployment systems were suspended as a precaution; restoration timeline and state-specific effects unknown. New claim identity verification may be delayed; no evidence SSA itself was breached. December 15–16: Connecticut and Mississippi confirmed attacks and took portals offline. Missouri declared a state of emergency through March; its portal supports continuing claims but not new registrations. Virginia mobilized National Guard cyber specialists; its unemployment attack attempt failed, but a separate intrusion breached eight systems across four agencies and an outside vendor, with no reported personal information compromise or service disruption. MS-ISAC threat brief identifies reported claimant banking/contact changes and fraudulent claims as consistent with account takeover; AI involvement remains suspected. Stateline December 16 reports at least 25 states affected across multiple categories of government systems, not 25 confirmed breaches. No common actor or connection to November outages established. December 20: Connecticut confirmed submission of 9,700 delayed payments totaling $5.1 million, with deposits starting December 21. Existing claims portal expected to reopen December 22 with mandatory password changes and restricted personal-data self-service; new claims verification remains unresolved due to SSA verification unavailability.",
     "source": "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
     "sourceName": "Associated Press, December 11; earlier Reuters reporting: https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
     "confidence": "Emergency declaration and security-related disruptions reported by AP; common intrusion mechanism and actor attribution unverified.",
@@ -814,6 +835,10 @@
       {
         "name": "Stateline, December 16",
         "url": "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/"
+      },
+      {
+        "name": "Connecticut Department of Labor, December 20",
+        "url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update-claimant-payment-date"
       }
     ]
   },
