@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:22:25.656011+00:00",
+  "updated_at": "2026-12-21T02:01:43.014584+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
@@ -71,7 +71,7 @@
       "date": "2026-12-18T22:41:27+00:00",
       "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-31a2dfeae00ed0c9",
