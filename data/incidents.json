@@ -1,5 +1,26 @@
 [
   {
+    "id": "ivanti-cloud-itsm-2026-12-20",
+    "date": "2026-12-20",
+    "reportedDate": "2026-12-21",
+    "title": "Ivanti suspends cloud ITSM after customer credential compromise",
+    "organization": "Ivanti",
+    "sector": "Enterprise cloud services / IT management",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 21 reporting citing an Ivanti customer advisory says attackers accessed a database of customer-provided credentials and used harvested credentials against a limited number of customer environments. Security partner Nomios UK observed sign-ins to customer Microsoft 365 environments. Ivanti suspended cloud ITSM as a containment measure; the precise intrusion onset, scope and actor remain unverified. December 20 is the reported suspension date, with another report dating the suspension December 21.",
+    "source": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "sourceName": "The Hacker News, December 21, citing Ivanti advisory",
+    "confidence": "Vendor-confirmed intrusion as reported by security press; customer scope and attribution unknown.",
+    "connection": "Downstream Microsoft 365 credential abuse is reported, but no evidence links it to the November Microsoft 365 outage or other monitored November incidents.",
+    "additionalSources": [
+      {
+        "name": "Cybersecurity News, December 21",
+        "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/"
+      }
+    ]
+  },
+  {
     "id": "duke-university-2026-12-19",
     "date": "2026-12-19",
     "reportedDate": "2026-12-21",
