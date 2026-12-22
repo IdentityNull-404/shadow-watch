@@ -1,5 +1,30 @@
 [
   {
+    "id": "advancedmd-2026-12-17",
+    "date": "2026-12-17",
+    "reportedDate": "2026-12-22",
+    "title": "AdvancedMD healthcare platform remains offline following unauthorized activity",
+    "organization": "AdvancedMD",
+    "sector": "Healthcare / cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "AdvancedMD took its platform offline December 17 following unauthorized activity, disrupting medical records, scheduling, prescribing and billing. December 22 vendor update at 12:53 MST says phased restoration is being prepared but platform remains offline with no restoration time. Vendor currently does not believe patient or customer PHI or PII was involved. Platform serves over 65,000 practitioners; actual affected count unknown. Temporary prescribing option available for eligible practices.",
+    "source": "https://info.advancedmd.com/security-incident-response-resource-center.html",
+    "sourceName": "AdvancedMD official security incident update",
+    "additionalSources": [
+      {
+        "name": "SecurityWeek, December 22",
+        "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
+      },
+      {
+        "name": "TechCrunch, December 18",
+        "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+      }
+    ],
+    "confidence": "Unauthorized activity reported by vendor via SecurityWeek; outage confirmed directly by vendor. Data theft and attribution not established.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
     "id": "pymilvus-2026-12-22",
     "date": "2026-12-22",
     "reportedDate": "2026-12-22",
@@ -280,11 +305,21 @@
     "sector": "Government / postal logistics",
     "type": "Developing report",
     "severity": "high",
-    "summary": "On December 21 Reuters reported that USPS confirmed investigation, containment and remediation of a cybersecurity incident. USPS reported no evidence of a widespread attack and services remained operational. A group calling itself The Cabal claimed theft of business-service records, payment records and credentials, including at least 5,700 plaintext passwords, but supplied no samples and Reuters could not verify the claims. Actual intrusion onset and data theft remain unconfirmed; December 21 is the disclosure date.",
+    "summary": "On December 21 Reuters reported that USPS confirmed investigation, containment and remediation of a cybersecurity incident. USPS reported no evidence of a widespread attack and services remained operational. A group calling itself The Cabal claimed theft of business-service records, payment records and credentials, including at least 5,700 plaintext passwords, but supplied no samples and Reuters could not verify the claims. Actual intrusion onset and data theft remain unconfirmed; December 21 is the disclosure date. December 22: USPS explicitly confirmed containment and implementation of remediation measures to BleepingComputer; The Record reported an alleged sample posted online, not independently authenticated.",
     "source": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
     "sourceName": "Reuters, December 21, 2026, quoting USPS",
     "confidence": "High for USPS incident response; theft and actor claims unverified",
-    "connection": "No verified connection to the Microsoft IIS exploitation campaign or monitored November incidents."
+    "connection": "No verified connection to the Microsoft IIS exploitation campaign or monitored November incidents.",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, December 22",
+        "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+      },
+      {
+        "name": "The Record, December 22",
+        "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+      }
+    ]
   },
   {
     "id": "ivanti-cloud-itsm-2026-12-20",
