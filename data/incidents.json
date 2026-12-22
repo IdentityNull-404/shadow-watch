@@ -1,5 +1,41 @@
 [
   {
+    "id": "voya-financial-portals-2026-10-29",
+    "date": "2026-10-29",
+    "reportedDate": "2026-12-21",
+    "title": "Voya Financial discloses financial advisor data theft",
+    "organization": "Voya Financial",
+    "sector": "Financial services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 21 SEC filing confirms unauthorized access to two portals discovered October 29 and acquisition of personal information of numerous financial advisors. A California breach notice identifies VPro access October 26–27 and names and Social Security numbers for recipients of that notice. Total affected unknown. Voya reports containment, secure customer funds and no regular-business-hours operational disruption. Investigation continues.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm",
+    "sourceName": "Voya SEC Form 8-K, December 21",
+    "additionalSources": [
+      {
+        "name": "California Attorney General sample breach notice",
+        "url": "https://oag.ca.gov/system/files/Sample%20Notice%20Letter_9.pdf#page=1"
+      }
+    ],
+    "confidence": "Company-confirmed unauthorized third-party access and data acquisition; attribution and initial access method unknown.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
+    "id": "akamai-guardicore-2026-12-20",
+    "date": "2026-12-20",
+    "reportedDate": "2026-12-20",
+    "title": "Akamai investigates unauthorized access to Guardicore environment",
+    "organization": "Akamai",
+    "sector": "Network security / cloud infrastructure",
+    "type": "Developing report",
+    "severity": "medium",
+    "summary": "Akamai disclosed limited unauthorized access to its Guardicore environment December 20 at 14:16 UTC. Customers have been contacted. Vendor reports no evidence of customer environment access or involvement of other Akamai services. Scope, cause, actor, data exposure and intrusion date remain unknown.",
+    "source": "https://www.akamaistatus.com/history",
+    "sourceName": "Akamai official status, December 20",
+    "confidence": "Vendor-confirmed unauthorized access; malicious mechanism and downstream impact not established.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
     "id": "abbott-cancer-diagnostics-2026-06-19",
     "date": "2026-06-19",
     "reportedDate": "2026-12-17",
