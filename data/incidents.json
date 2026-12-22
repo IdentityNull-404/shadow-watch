@@ -1,5 +1,34 @@
 [
   {
+    "id": "glens-falls-wastewater-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-22",
+    "title": "Glens Falls wastewater transformer failure linked by mayor to cybersecurity incident",
+    "organization": "City of Glens Falls",
+    "sector": "Water / wastewater",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "City confirms one of two main transformers failed December 16, prompting local emergency and $365,000 emergency repair aid. Mayor attributed failure to cybersecurity incident according to WNYT reporting summarized by DysruptionHub. Treatment continued and city says no untreated sewage reached Hudson River. Technical causation, malicious intrusion and restoration of redundancy remain unverified. Preexisting electrical reliability problems documented December 14.",
+    "source": "https://poststar.com/news/community/article_b10bbbf1-5fd9-553d-8be9-46a09be2ced1.html",
+    "sourceName": "City of Glens Falls statement, December 17",
+    "additionalSources": [
+      {
+        "name": "DysruptionHub, December 22, citing WNYT",
+        "url": "https://dysruptionhub.com/glens-falls-wastewater-cyber-incident/"
+      },
+      {
+        "name": "City repair funding statement, December 18",
+        "url": "https://poststar.com/news/community/article_4241e632-6db9-5200-89d4-39f7ff86aa7c.html"
+      },
+      {
+        "name": "Senator Schumer, December 14",
+        "url": "https://www.schumer.senate.gov/newsroom/press-releases/after-delivering-1-million-federal-investment-to-upgrade-wastewater-treatment-plant-schumer-visits-city-of-glens-falls-vows-to-fight-for-more-funding-in-new-congress-to-support-infrastructure-projects-across-upstate-new-york"
+      }
+    ],
+    "confidence": "Physical equipment failure confirmed; cyber attribution reported by mayor; malicious mechanism not established.",
+    "connection": "No verified shared actor, vulnerability or IOC with monitored November incidents."
+  },
+  {
     "id": "advancedmd-2026-12-17",
     "date": "2026-12-17",
     "reportedDate": "2026-12-22",
