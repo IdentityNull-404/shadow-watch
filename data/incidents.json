@@ -1,5 +1,41 @@
 [
   {
+    "id": "att-snowflake-2024-fcc-2026-12-21",
+    "date": "2024-07-12",
+    "reportedDate": "2026-12-21",
+    "title": "FCC resolves investigation into AT&T 2024 Snowflake data breach",
+    "organization": "AT&T",
+    "sector": "Telecommunications",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "July 2024 public disclosure of theft of call and text metadata affecting approximately 109 million wireless customers. On December 21, 2026 Reuters reported FCC settlement requiring at least $75 million in security investment and a $15 million Treasury contribution. This is a regulatory milestone, not a new intrusion.",
+    "source": "https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/",
+    "sourceName": "Reuters, December 21, 2026",
+    "additionalSources": [
+      {
+        "name": "FCC release reproduced by Publicnow",
+        "url": "https://www.publicnow.com/view/9D331071CF5124B3436BA7E561656C865C239EF6"
+      }
+    ],
+    "confidence": "Confirmed breach and regulatory settlement.",
+    "connection": "Stolen credentials used against AT&T workspace on Snowflake; no established connection to November 2026 outages."
+  },
+  {
+    "id": "shinyhunters-indictment-2026-12-21",
+    "date": "2026-12-21",
+    "reportedDate": "2026-12-21",
+    "title": "DOJ unseals ShinyHunters and BreachForums indictment",
+    "organization": "US DOJ / FBI",
+    "sector": "Cross-sector / Telecommunications",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "DOJ unsealed charges alleging two defendants participated in theft from over 60 companies in 2020–2021 and operated BreachForums in 2023–2025. One defendant allegedly extorted at least 30 victims and received over $6.9 million. Both have been in French custody since 2025. Date is unsealing, not a new attack. Charges are allegations.",
+    "source": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+    "sourceName": "US Department of Justice, December 21, 2026",
+    "confidence": "Indictment confirmed; underlying charges are allegations.",
+    "connection": "DOJ alleges shared access to the ShinyHunters alias; no attribution of November 2026 incidents to these defendants."
+  },
+  {
     "id": "okta-o-unc-103-2026-12-17",
     "date": "2026-12-17",
     "reportedDate": "2026-12-21",
