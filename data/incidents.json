@@ -1,5 +1,26 @@
 [
   {
+    "id": "okta-o-unc-103-2026-12-17",
+    "date": "2026-12-17",
+    "reportedDate": "2026-12-21",
+    "title": "Okta identifies AI-assisted intrusion campaign targeting US chipmakers and federal regulators",
+    "organization": "Okta Threat Intelligence / O-UNC-103",
+    "sector": "Semiconductors / Government / Telecommunications",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Okta disclosed observed compromises in an active campaign using agentic offensive frameworks including ARTEX. Targeted sectors include US semiconductor supply chains, federal regulators, telecommunications and media. Activity began in early November, with activity reported through December 11. Individual victims and data theft are not disclosed. Date reflects research disclosure.",
+    "source": "https://www.okta.com/en-nl/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+    "sourceName": "Okta Threat Intelligence, December 17",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, December 21",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+      }
+    ],
+    "confidence": "Observed compromises confirmed by Okta; likely alignment with PRC interests is an assessment, not definitive attribution.",
+    "connection": "ARTEX tooling also reported in Ivanti incident; shared tooling does not establish shared operators or a connection to November outages."
+  },
+  {
     "id": "voya-financial-portals-2026-10-29",
     "date": "2026-10-29",
     "reportedDate": "2026-12-21",
@@ -83,15 +104,19 @@
     "sector": "Enterprise cloud services / IT management",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "December 21 reporting citing an Ivanti customer advisory says attackers accessed a database of customer-provided credentials and used harvested credentials against a limited number of customer environments. Security partner Nomios UK observed sign-ins to customer Microsoft 365 environments. Ivanti suspended cloud ITSM as a containment measure; the precise intrusion onset, scope and actor remain unverified. December 20 is the reported suspension date, with another report dating the suspension December 21.",
+    "summary": "December 21 reporting citing an Ivanti customer advisory says attackers accessed a database of customer-provided credentials and used harvested credentials against a limited number of customer environments. Security partner Nomios UK observed sign-ins to customer Microsoft 365 environments. Ivanti suspended cloud ITSM as a containment measure; the precise intrusion onset, scope and actor remain unverified. December 20 is the reported suspension date, with another report dating the suspension December 21. December 21 Microsoft disclosure, reported December 22: Storm-3429 activity observed since December 19 used compromised application credentials to access Microsoft Graph, search mailboxes and establish persistence. Microsoft assesses AI-enabled automation; Ivanti corroborates automation including ARTEX and reports no evidence of a zero-day.",
     "source": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
     "sourceName": "The Hacker News, December 21, citing Ivanti advisory",
-    "confidence": "Vendor-confirmed intrusion as reported by security press; customer scope and attribution unknown.",
+    "confidence": "Vendor-confirmed intrusion; Microsoft tracks activity as Storm-3429. AI-assisted automation assessed by Microsoft and corroborated by Ivanti; ultimate actor identity and full scope unknown.",
     "connection": "Downstream Microsoft 365 credential abuse is reported, but no evidence links it to the November Microsoft 365 outage or other monitored November incidents.",
     "additionalSources": [
       {
         "name": "Cybersecurity News, December 21",
         "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/"
+      },
+      {
+        "name": "The Hacker News, December 22, citing Microsoft and Ivanti",
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
       }
     ]
   },
