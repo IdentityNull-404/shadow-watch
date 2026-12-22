@@ -1,5 +1,25 @@
 [
   {
+    "id": "apple-mobilebackup-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Apple patches MobileBackup zero-day with suspected targeted exploitation",
+    "organization": "Apple",
+    "sector": "Mobile devices / enterprise security",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Apple released iOS and iPadOS 27.3.1 on December 21 to address CVE-2026-145459, a MobileBackup code execution flaw reportedly possibly exploited against specific individuals on versions before iOS 27.3. Actual attack dates, victims and attribution are undisclosed. Update supported devices promptly. The same release fixes certificate validation and Private Relay privacy flaws.",
+    "source": "https://support.apple.com/en-us/150281",
+    "sourceName": "Apple security advisory, December 21, 2026",
+    "additionalSources": [
+      {
+        "name": "Bitdefender, December 22",
+        "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/apple-iphone-zero-day-targeted-attacks-ios-27-3-1"
+      }
+    ],
+    "confidence": "Vendor-confirmed vulnerability and patch; exploitation suspected, not independently verified.",
+    "connection": "No verified connection to monitored November infrastructure incidents."
+  },
+  {
     "id": "thread-production-2026-12-20",
     "date": "2026-12-20",
     "title": "Thread MSP service desk taken offline after unauthorized production activity",
