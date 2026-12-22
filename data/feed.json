@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-22T16:44:36.190378+00:00",
+  "updated_at": "2026-12-22T21:56:51.470860+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-cc9af313d444f745",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-22T21:25:12+00:00",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-103d800d193f97bd",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-22T17:42:41+00:00",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. ",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-4ec7d1bac5d1045a",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-22T17:31:20+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discover",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-6a245be20beacede",
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
@@ -31,7 +61,7 @@
       "date": "2026-12-22T15:36:47+00:00",
       "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-cff8b466aade372b",
@@ -71,7 +101,7 @@
       "date": "2026-12-22T12:18:55+00:00",
       "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-c4088cbd07545eef",
@@ -572,36 +602,6 @@
       "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": true
-    },
-    {
-      "id": "story-236cdd73317bb9d9",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-17T19:24:00+00:00",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-78819e1498b8cdbc",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-17T17:32:37+00:00",
-      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-78ce317c73808e29",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-17T15:01:11+00:00",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the i",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
     }
   ]
 }
