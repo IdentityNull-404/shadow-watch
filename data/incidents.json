@@ -1,5 +1,29 @@
 [
   {
+    "id": "clickdimensions-app-secret-abuse-2026-12-18",
+    "date": "2026-12-18",
+    "title": "ClickDimensions shuts down platform after observed customer application credential abuse",
+    "organization": "Click (ClickDimensions) / customer cloud tenants",
+    "sector": "Enterprise cloud services / software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Huntress reported unauthorized application credential use beginning December 18 across 18 monitored tenants, including access tokens for Dataverse, Azure Resource Manager and Microsoft Graph. In one tenant an application owner account was compromised and six additional secrets were added across three applications. Click took its platform offline December 21 and advised online customers to remove affected client secrets without replacing them until cleared, and on-premises customers to change service account passwords. The vendor's own intrusion, credential acquisition method, total victim count and data theft scope remain unconfirmed. December 22 reporting corroborates the observed customer-side attacks.",
+    "source": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4",
+    "sourceName": "Click official status advisory, December 21, 2026",
+    "confidence": "High for observed customer-side credential abuse and vendor shutdown; vendor-side compromise and attribution unconfirmed",
+    "connection": "Similar application identity abuse and Microsoft Graph access to the December Ivanti campaign; no verified shared actor, matching IOCs or common vulnerability, and no established connection to November Microsoft 365, FAA, Chase, United Airlines, NSA Net or Optimizely incidents.",
+    "additionalSources": [
+      {
+        "name": "The Hacker News, December 22, citing Huntress",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+      },
+      {
+        "name": "SecurityOnline, December 22, citing eSentire and Huntress",
+        "url": "https://securityonline.info/clickdimensions-client-secrets-abused/"
+      }
+    ]
+  },
+  {
     "id": "yodeck-2026-12-19",
     "date": "2026-12-19",
     "reportedDate": "2026-12-22",
