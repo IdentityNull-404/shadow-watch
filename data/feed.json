@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-21T18:56:01.273691+00:00",
+  "updated_at": "2026-12-22T01:24:01.206660+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-f417b2d1305f6fab",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-21T23:00:16+00:00",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-337447373090f897",
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-21T18:33:29+00:00",
+      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the su",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-21c67fe30bd2029d",
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-21T17:56:57+00:00",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, invo",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-85dc807b1507051d",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -17,6 +47,16 @@
       "id": "story-2c1d5b6d8ab82ca3",
       "title": "Coinbase data breach exposes customer KYC verification information",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-21T15:26:55+00:00",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-4ad3fbec0effd55e",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
       "publisher": "BleepingComputer",
       "date": "2026-12-21T15:26:55+00:00",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
@@ -560,46 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-17T01:34:34+00:00",
       "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-f9e24827a471ee74",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T22:32:21+00:00",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-11522edfc52e6435",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T21:37:40+00:00",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-e32369d608d7d4b2",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T20:46:03+00:00",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-cb98bfd5adad041d",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-16T20:42:34+00:00",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
