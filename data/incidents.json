@@ -1,5 +1,19 @@
 [
   {
+    "id": "usps-cyber-incident-2026-12-21",
+    "date": "2026-12-21",
+    "title": "US Postal Service investigates cybersecurity incident following database theft claims",
+    "organization": "U.S. Postal Service",
+    "sector": "Government / postal logistics",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "On December 21 Reuters reported that USPS confirmed investigation, containment and remediation of a cybersecurity incident. USPS reported no evidence of a widespread attack and services remained operational. A group calling itself The Cabal claimed theft of business-service records, payment records and credentials, including at least 5,700 plaintext passwords, but supplied no samples and Reuters could not verify the claims. Actual intrusion onset and data theft remain unconfirmed; December 21 is the disclosure date.",
+    "source": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+    "sourceName": "Reuters, December 21, 2026, quoting USPS",
+    "confidence": "High for USPS incident response; theft and actor claims unverified",
+    "connection": "No verified connection to the Microsoft IIS exploitation campaign or monitored November incidents."
+  },
+  {
     "id": "ivanti-cloud-itsm-2026-12-20",
     "date": "2026-12-20",
     "reportedDate": "2026-12-21",
