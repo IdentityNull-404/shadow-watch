@@ -1,5 +1,30 @@
 [
   {
+    "id": "abbott-cancer-diagnostics-2026-06-19",
+    "date": "2026-06-19",
+    "reportedDate": "2026-12-17",
+    "title": "Abbott cancer diagnostics breach reportedly affects nearly 14.5 million",
+    "organization": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+    "sector": "Healthcare",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Unauthorized access began around June 19 and was detected July 8. Abbott confirmed a voice phishing attack and announced notifications December 11. December 17 reporting based on regulatory data puts affected individuals at 14,458,982; Abbott has not confirmed the aggregate. Personal and health information varies by individual. No operational or product disruption reported.",
+    "source": "https://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business",
+    "sourceName": "Abbott official statement, updated December 11",
+    "additionalSources": [
+      {
+        "name": "SecurityWeek, December 17",
+        "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+      },
+      {
+        "name": "McAfee, December 21",
+        "url": "https://www.mcafee.com/blogs/security-news/abbott-exact-sciences-data-breach/"
+      }
+    ],
+    "confidence": "Vendor-confirmed intrusion; aggregate victim count reported from regulatory data, not confirmed by Abbott.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
     "id": "usps-cyber-incident-2026-12-21",
     "date": "2026-12-21",
     "title": "US Postal Service investigates cybersecurity incident following database theft claims",
@@ -207,7 +232,7 @@
     "sector": "Payments / telecommunications",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Vendor status page records degradation beginning December 16 Pacific time and confirms security incident response December 17. As of December 18 3:50 PM PST recovery remained underway. Payment portals, card authorization, ACH, settlement and APIs affected. CSG serves major cable and satellite providers; individual downstream impact is not fully verified. Check payment status before retrying and use official provider channels. December 19 official customer update confirms CSG is working with the FBI and other federal authorities in response to the cyberattack. Recovery continues; no restoration ETA or data exposure determination. December 18 company assessment of AI assistance is not independently verified.",
+    "summary": "Vendor status page records degradation beginning December 16 Pacific time and confirms security incident response December 17. As of December 18 3:50 PM PST recovery remained underway. Payment portals, card authorization, ACH, settlement and APIs affected. CSG serves major cable and satellite providers; individual downstream impact is not fully verified. Check payment status before retrying and use official provider channels. December 19 official customer update confirms CSG is working with the FBI and other federal authorities in response to the cyberattack. Recovery continues; no restoration ETA or data exposure determination. December 18 company assessment of AI assistance is not independently verified. December 20 at 10 PM EST CSG confirmed staged restoration began that afternoon; timing varies by customer and platform. Full recovery and data impact remain undetermined.",
     "source": "https://status.forte.net/incidents/wzjdg4q11kvh",
     "sourceName": "CSG Forte official incident status",
     "confidence": "Company-confirmed cyberattack and service degradation; intrusion mechanism, data theft, ransomware and attribution unverified.",
@@ -224,6 +249,10 @@
       {
         "name": "Valley News, December 19 update",
         "url": "https://myvalleynews.com/blog/2026/12/18/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/"
+      },
+      {
+        "name": "ForeThreat, December 21 recovery update",
+        "url": "https://forethreat.com/news/csg-forte-security-outage-dec-2026/"
       }
     ]
   },
