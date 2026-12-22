@@ -1,5 +1,45 @@
 [
   {
+    "id": "thread-production-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Thread MSP service desk taken offline after unauthorized production activity",
+    "organization": "Thread",
+    "sector": "Managed IT services / software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Thread identified unauthorized production activity December 20 and suspended its platform. Core services returned December 21, with inbound voice and PSA functionality still limited. Vendor advises rotation of connected integration credentials and audit of downstream systems; downstream compromise and data theft remain unconfirmed.",
+    "source": "https://trust.getthread.com/updates",
+    "sourceName": "Thread Trust Center December 20–21",
+    "confidence": "High for unauthorized activity and outage; downstream impact unknown",
+    "connection": "Vendor treats this as separate from its November AI gateway incident. No verified link to other monitored incidents.",
+    "additionalSources": [
+      {
+        "name": "Thread official service status",
+        "url": "https://status.getthread.com/"
+      }
+    ]
+  },
+  {
+    "id": "scylla-cloud-2026-12-16",
+    "date": "2026-12-16",
+    "title": "Scylla Cloud credential compromise exposes customer databases",
+    "organization": "ScyllaDB",
+    "sector": "Cloud services / database infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Vendor reports stolen credentials enabled access to development and production cloud systems December 16–18. Eleven customers were notified of data breaches. Some clusters showed data egress; no evidence of data alteration. Cloud portal and API restored and status incident closed December 21; forensic investigation continues. Customers should rotate database passwords and audit network rules and cloud roles.",
+    "source": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+    "sourceName": "ScyllaDB CEO disclosure December 19, updated December 20–21",
+    "confidence": "High for vendor-confirmed intrusion and customer data access; actor unknown",
+    "connection": "Credential abuse resembles other December cloud incidents at a general technique level only; no verified shared actor or link to November outages.",
+    "additionalSources": [
+      {
+        "name": "Scylla Cloud status, December 21",
+        "url": "https://status.cloud.scylladb.com/"
+      }
+    ]
+  },
+  {
     "id": "clickdimensions-app-secret-abuse-2026-12-18",
     "date": "2026-12-18",
     "title": "ClickDimensions shuts down platform after observed customer application credential abuse",
