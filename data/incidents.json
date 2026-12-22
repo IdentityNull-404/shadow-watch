@@ -1,5 +1,51 @@
 [
   {
+    "id": "pymilvus-2026-12-22",
+    "date": "2026-12-22",
+    "reportedDate": "2026-12-22",
+    "title": "PyMilvus trusted release pipeline distributes credential-stealing code",
+    "organization": "Milvus / Zilliz",
+    "sector": "Software supply chain / AI infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Malicious PyMilvus 3.0.6 and TestPyPI 3.1.0rc122 releases targeted cloud, Git and AI developer credentials. Releases were removed. Researchers found defects preventing exfiltration in tested samples; successful theft is not established. Check dependencies, rebuild with verified clean versions and rotate exposed credentials as a precaution.",
+    "source": "https://www.socket.dev/blog/pymilvus-compromise",
+    "sourceName": "Socket Research, December 22",
+    "additionalSources": [
+      {
+        "name": "Snyk Security Research",
+        "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/"
+      },
+      {
+        "name": "OX Security",
+        "url": "https://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/"
+      }
+    ],
+    "confidence": "Malicious release independently verified; successful exfiltration and attribution unconfirmed.",
+    "connection": "No verified forensic connection to monitored November incidents."
+  },
+  {
+    "id": "erie-indemnity-2026-12-16",
+    "date": "2026-12-16",
+    "reportedDate": "2026-12-21",
+    "title": "Erie Indemnity reports cyber intrusion and suspected policy and claims data theft",
+    "organization": "Erie Indemnity / Erie Insurance",
+    "sector": "Insurance",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "SEC filing identifies December 16 as earliest reported event, not necessarily initial intrusion. Company reports unauthorized activity and believes information was exfiltrated, potentially including confidential policy and claims data. Online services disrupted; scope and victim count unknown.",
+    "source": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm",
+    "sourceName": "Erie Indemnity SEC filing",
+    "additionalSources": [
+      {
+        "name": "Insurance Journal, December 22",
+        "url": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm"
+      }
+    ],
+    "confidence": "Company-confirmed unauthorized activity; exfiltration assessed by company, scope unknown.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
     "id": "apple-mobilebackup-2026-12-21",
     "date": "2026-12-21",
     "title": "Apple patches MobileBackup zero-day with suspected targeted exploitation",
