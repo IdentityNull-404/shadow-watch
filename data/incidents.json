@@ -645,7 +645,7 @@
     "sector": "Payments / telecommunications",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Vendor status page records degradation beginning December 16 Pacific time and confirms security incident response December 17. As of December 18 3:50 PM PST recovery remained underway. Payment portals, card authorization, ACH, settlement and APIs affected. CSG serves major cable and satellite providers; individual downstream impact is not fully verified. Check payment status before retrying and use official provider channels. December 19 official customer update confirms CSG is working with the FBI and other federal authorities in response to the cyberattack. Recovery continues; no restoration ETA or data exposure determination. December 18 company assessment of AI assistance is not independently verified. December 20 at 10 PM EST CSG confirmed staged restoration began that afternoon; timing varies by customer and platform. Full recovery and data impact remain undetermined.",
+    "summary": "Vendor status page records degradation beginning December 16 Pacific time and confirms security incident response December 17. As of December 18 3:50 PM PST recovery remained underway. Payment portals, card authorization, ACH, settlement and APIs affected. CSG serves major cable and satellite providers; individual downstream impact is not fully verified. Check payment status before retrying and use official provider channels. December 19 official customer update confirms CSG is working with the FBI and other federal authorities in response to the cyberattack. Recovery continues; no restoration ETA or data exposure determination. December 18 company assessment of AI assistance is not independently verified. December 20 at 10 PM EST CSG confirmed staged restoration began that afternoon; timing varies by customer and platform. Full recovery and data impact remain undetermined. December 22: Omaha Metropolitan Utilities District confirmed downstream billing disruption beginning December 17 due to CSG attack. Water and gas delivery unaffected; utility reports no indication of customer data compromise and no late fees for affected customers.",
     "source": "https://status.forte.net/incidents/wzjdg4q11kvh",
     "sourceName": "CSG Forte official incident status",
     "confidence": "Company-confirmed cyberattack and service degradation; intrusion mechanism, data theft, ransomware and attribution unverified.",
@@ -666,6 +666,10 @@
       {
         "name": "ForeThreat, December 21 recovery update",
         "url": "https://forethreat.com/news/csg-forte-security-outage-dec-2026/"
+      },
+      {
+        "name": "WOWT, December 22, quoting M.U.D.",
+        "url": "https://www.wowt.com/2026/12/22/mud-says-billing-problems-caused-by-cyberattack-vendor/"
       }
     ]
   },
@@ -1008,11 +1012,17 @@
     "sector": "Local government / Public safety",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Officials confirmed December 15 that a cyberattack caused shared government network outages. Recovery may take days or weeks; emergency services remain operational. Criminal investigation ongoing; data theft and ransomware involvement unconfirmed.",
+    "summary": "Officials confirmed December 15 that a cyberattack caused shared government network outages. Recovery may take days or weeks; emergency services remain operational. Criminal investigation ongoing; data theft and ransomware involvement unconfirmed. December 22 joint statement from city and county leaders confirmed ransomware and data theft; data categories and victim counts remain unknown. FBI investigation continues and public services are being restored in stages.",
     "source": "https://www.1011now.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack/",
     "sourceName": "10/11 NOW, December 15",
-    "confidence": "Officials confirmed attack at press conference.",
-    "connection": "No established forensic connection to the November infrastructure incidents."
+    "confidence": "Officials confirmed ransomware and data theft; scope and attribution not established.",
+    "connection": "No established forensic connection to the November infrastructure incidents.",
+    "additionalSources": [
+      {
+        "name": "KMTV, December 23, reproducing joint official statement",
+        "url": "https://www.3newsnow.com/central-omaha/data-stolen-in-ransomware-cyberattack-on-omaha-and-douglas-county"
+      }
+    ]
   },
   {
     "id": "cgi-advantage-2026-12-08",
