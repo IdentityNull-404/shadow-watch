@@ -1,5 +1,30 @@
 [
   {
+    "id": "trellix-hx-2026-12-05",
+    "date": "2026-12-05",
+    "reportedDate": "2026-12-14",
+    "title": "Trellix confirms zero-day exploitation of HX security appliances",
+    "organization": "Trellix",
+    "sector": "Cybersecurity infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Vendor confirmed exploitation on December 5 following reports from a small number of customers. Initial fix December 7; automatic updates began December 12. Canadian Cyber Centre issued advisory December 22. Three related CVEs: CVE-2026-13403, CVE-2026-107105, CVE-2026-107101. Exact exploited CVE and victim identities not disclosed. Administrators should apply vendor updates and investigate exposure.",
+    "source": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a",
+    "sourceName": "Trellix official security advisory",
+    "additionalSources": [
+      {
+        "name": "Canadian Centre for Cyber Security, December 22",
+        "url": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293"
+      },
+      {
+        "name": "SecurityWeek, December 23",
+        "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+      }
+    ],
+    "confidence": "Vendor-confirmed exploitation; scope and attribution unknown.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
     "id": "w3c-2026-12-19",
     "date": "2026-12-19",
     "reportedDate": "2026-12-21",
@@ -299,13 +324,17 @@
     "sector": "Financial services",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "December 21 SEC filing confirms unauthorized access to two portals discovered October 29 and acquisition of personal information of numerous financial advisors. A California breach notice identifies VPro access October 26–27 and names and Social Security numbers for recipients of that notice. Total affected unknown. Voya reports containment, secure customer funds and no regular-business-hours operational disruption. Investigation continues.",
+    "summary": "December 21 SEC filing confirms unauthorized access to two portals discovered October 29 and acquisition of personal information of numerous financial advisors. A California breach notice identifies VPro access October 26–27 and names and Social Security numbers for recipients of that notice. Total affected unknown. Voya reports containment, secure customer funds and no regular-business-hours operational disruption. Investigation continues. December 23 reporting citing state regulatory filings identifies more than 8,400 affected advisors; nationwide total remains unknown.",
     "source": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm",
     "sourceName": "Voya SEC Form 8-K, December 21",
     "additionalSources": [
       {
         "name": "California Attorney General sample breach notice",
         "url": "https://oag.ca.gov/system/files/Sample%20Notice%20Letter_9.pdf#page=1"
+      },
+      {
+        "name": "BleepingComputer, December 23",
+        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
       }
     ],
     "confidence": "Company-confirmed unauthorized third-party access and data acquisition; attribution and initial access method unknown.",
