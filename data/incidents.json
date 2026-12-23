@@ -1,5 +1,26 @@
 [
   {
+    "id": "quickfetch-digicert-2026-12-22",
+    "date": "2026-12-22",
+    "reportedDate": "2026-12-23",
+    "title": "QuickFetch supply-chain card skimmer found on DigiCert checkout",
+    "organization": "DigiCert / Barnes & Noble",
+    "sector": "Cybersecurity infrastructure / retail / telecommunications",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Sansec found malicious payment skimming code on DigiCert checkout on December 22 via TransPerfect OneLink. On December 21 compromised Clarip scripts affected Barnes & Noble and other sites and were cleaned that day. Actual victim counts and payment theft at other named targets remain unverified. No evidence of certificate issuance compromise. Researchers link the campaign to earlier targets including Spectrum, Gap, Lowe's and Fandango through shared cryptographic key and infrastructure.",
+    "source": "https://t.co/wWMS5xffzc",
+    "sourceName": "Sansec Forensics Team, December 22",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, December 23",
+        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+      }
+    ],
+    "confidence": "Malicious code verified by researchers; victim counts and actor identity unknown.",
+    "connection": "Shared key and infrastructure within QuickFetch campaign; no verified link to monitored November incidents."
+  },
+  {
     "id": "trellix-hx-2026-12-05",
     "date": "2026-12-05",
     "reportedDate": "2026-12-14",
