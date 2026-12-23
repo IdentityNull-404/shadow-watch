@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-22T21:56:51.470860+00:00",
+  "updated_at": "2026-12-23T02:18:54.818740+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-cdadae4a364e7026",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-22T22:32:06+00:00",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-cc9af313d444f745",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -592,16 +602,6 @@
       "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been descri",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
-    },
-    {
-      "id": "story-6e210f6f67ae35f7",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-17T20:19:23+00:00",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": true
     }
   ]
 }
