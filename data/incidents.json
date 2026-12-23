@@ -32,12 +32,12 @@
     "id": "advancedmd-2026-12-17",
     "date": "2026-12-17",
     "reportedDate": "2026-12-22",
-    "title": "AdvancedMD healthcare platform remains offline following unauthorized activity",
+    "title": "AdvancedMD begins limited restoration after security incident",
     "organization": "AdvancedMD",
     "sector": "Healthcare / cloud services",
-    "type": "Confirmed cyberattack",
+    "type": "Developing report",
     "severity": "high",
-    "summary": "AdvancedMD took its platform offline December 17 following unauthorized activity, disrupting medical records, scheduling, prescribing and billing. December 22 vendor update at 12:53 MST says phased restoration is being prepared but platform remains offline with no restoration time. Vendor currently does not believe patient or customer PHI or PII was involved. Platform serves over 65,000 practitioners; actual affected count unknown. Temporary prescribing option available for eligible practices.",
+    "summary": "AdvancedMD took services offline December 17 over a security concern. Vendor update December 22 at 16:37 MST confirms limited Practice Manager and EHR functionality has returned; full restoration timeline remains unavailable. Vendor says it does not currently believe patient or customer PHI or PII was involved. Healthcare IT News quotes vendor distinguishing restoration delays from an intrusion. Malicious intrusion is not independently established. Temporary prescribing remains available for eligible practices.",
     "source": "https://info.advancedmd.com/security-incident-response-resource-center.html",
     "sourceName": "AdvancedMD official security incident update",
     "additionalSources": [
@@ -48,9 +48,13 @@
       {
         "name": "TechCrunch, December 18",
         "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+      },
+      {
+        "name": "Healthcare IT News, December 22",
+        "url": "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks"
       }
     ],
-    "confidence": "Unauthorized activity reported by vendor via SecurityWeek; outage confirmed directly by vendor. Data theft and attribution not established.",
+    "confidence": "Security incident and partial restoration confirmed by vendor; malicious intrusion and data theft not established.",
     "connection": "No verified connection to monitored November incidents."
   },
   {
@@ -426,7 +430,7 @@
     "sector": "Healthcare",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Orlando Health disclosed an overnight cyber event on December 21 affecting electronic systems and telephone lines. Restoration is underway; affected facilities, clinical impact, data exposure and recovery timeline remain unclear. Patients should consult official updates for appointments and call 911 in emergencies.",
+    "summary": "Orlando Health disclosed an overnight cyber event on December 21 affecting electronic systems and telephone lines. Restoration is underway; affected facilities, clinical impact, data exposure and recovery timeline remain unclear. Patients should consult official updates for appointments and call 911 in emergencies. December 22 reporting documents manual record keeping, postponed surgeries and some rescheduled appointments; emergency services reported unaffected. Cause and data exposure remain unconfirmed.",
     "source": "https://www.wftv.com/news/local/cyber-event-orlando-health-disrupted-electronic-systems-phones/5NFQGOAD4ZDGJCN25DBYTBBIAY/",
     "sourceName": "WFTV, December 21, quoting Orlando Health",
     "additionalSources": [
@@ -437,6 +441,14 @@
       {
         "name": "WBRC, December 21",
         "url": "https://www.wbrc.com/2026/12/21/owner-6-alabama-hospitals-recovering-after-cyber-event/"
+      },
+      {
+        "name": "Healthcare IT News, December 22",
+        "url": "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks"
+      },
+      {
+        "name": "WFTV, December 22",
+        "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
       }
     ],
     "confidence": "Provider-confirmed disruption; malicious intrusion, ransomware, data theft and attribution unconfirmed.",
