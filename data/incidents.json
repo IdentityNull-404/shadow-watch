@@ -509,11 +509,21 @@
     "sector": "Government",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Governor's office confirmed unauthorized activity on state web servers early December 20. The governor's website and several secretary of state online services were unavailable following precautionary isolation. No indication of personal information theft at disclosure; investigation ongoing.",
+    "summary": "Governor's office confirmed unauthorized activity on state web servers early December 20. The governor's website and several secretary of state online services were unavailable following precautionary isolation. No indication of personal information theft at disclosure; investigation ongoing. December 22: Wyoming Enterprise Technology Services said preliminary forensics indicate automated AI-assisted tools identified and exploited web application and server weaknesses. Environmental reporting and certification services also disrupted. No indication of citizen data theft; restoration phased with no ETA.",
     "source": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/",
     "sourceName": "Cowboy State Daily, December 20, quoting governor's office",
-    "confidence": "State-confirmed unauthorized activity and shutdown; attack vector and attribution undisclosed.",
-    "connection": "State auditor distinguished this incident from the earlier CGI payroll vendor incident. No verified forensic link to monitored November outages."
+    "confidence": "State-confirmed intrusion; AI assistance is a preliminary state forensic assessment, specific tools and actor undisclosed.",
+    "connection": "State auditor distinguished this incident from the earlier CGI payroll vendor incident. No verified forensic link to monitored November outages. No identified connection to unemployment-system attacks.",
+    "additionalSources": [
+      {
+        "name": "StateScoop, December 22, quoting Wyoming ETS",
+        "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/"
+      },
+      {
+        "name": "Wyoming DEQ release, December 21",
+        "url": "https://county10.com/deq-online-services-impacted-by-statewide-cybersecurity-incident/"
+      }
+    ]
   },
   {
     "id": "freshbooks-security-2026-12-17",
