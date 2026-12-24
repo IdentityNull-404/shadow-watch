@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-24T02:37:40.382044+00:00",
+  "updated_at": "2026-12-24T10:20:34.638744+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-345cdcb168dd43d0",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-24T05:48:28+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-b6b1573ad6973412",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -141,7 +151,7 @@
       "date": "2026-12-23T09:34:17+00:00",
       "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-ba9bff641160d184",
@@ -590,16 +600,6 @@
       "publisher": "SecurityWeek",
       "date": "2026-12-19T12:58:06+00:00",
       "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-712f9ddd456c9f3f",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-19T06:49:06+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, f",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
