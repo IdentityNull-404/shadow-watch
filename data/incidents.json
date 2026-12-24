@@ -1,5 +1,30 @@
 [
   {
+    "id": "papercut-ng-mf-zero-day-2026-12-24",
+    "date": "2026-12-24",
+    "reportedDate": "2026-12-24",
+    "title": "PaperCut warns of active AI-assisted zero-day exploitation of NG/MF servers",
+    "organization": "PaperCut",
+    "sector": "Enterprise IT / education / government",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "On December 24 PaperCut confirmed targeted exploitation of internet-accessible NG/MF servers involving AI-assisted multi-step attacks. Exact onset, CVEs, victim count and attribution are not disclosed. Versions 26.0.7 and 25.0.14 remain vulnerable; fixes 26.0.8 and 25.0.15 are scheduled for December 28 at 23:00 UTC. Block internet access, investigate signs of compromise and prepare to patch. Anthropic helped reproduce potential exploits for coordinated disclosure.",
+    "source": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "sourceName": "PaperCut advance security notice, December 24",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, December 24",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+      },
+      {
+        "name": "Field Effect, December 24",
+        "url": "https://fieldeffect.com/blog/active-exploitation-of-zero-day-vulnerabilities-in-ngmf-servers"
+      }
+    ],
+    "confidence": "Vendor-confirmed targeted exploitation; individual victim identities and data theft unknown.",
+    "connection": "Second AI-assisted wave targeting PaperCut in recent months; no verified shared actor or link to monitored November incidents."
+  },
+  {
     "id": "russellville-epb-vendor-2026-12-24",
     "date": "2026-12-24",
     "reportedDate": "2026-12-24",
