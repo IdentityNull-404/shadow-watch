@@ -1,5 +1,30 @@
 [
   {
+    "id": "hunt-defense-ai-campaign-2026-12-21",
+    "date": "2026-12-21",
+    "reportedDate": "2026-12-23",
+    "title": "AI-assisted campaign targets US and European defense supply chains",
+    "organization": "US and European aerospace and defense suppliers",
+    "sector": "Defense / aerospace / software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Hunt.io disclosed December 21 evidence from four attacker workspaces discovered October–November, including a July 30–31 Artifactory sweep with reported administrative access to 138 servers and raw command output on dozens, including a European aerospace manufacturer. A separate defense target list contained 130 organizations; targeting does not establish compromise. Human operators directed AI-assisted activity. Named targets are not confirmed victims. December 21 is disclosure date; campaign activity predates it.",
+    "source": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+    "sourceName": "Hunt.io primary research, December 21",
+    "additionalSources": [
+      {
+        "name": "SecurityWeek, December 23",
+        "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
+      },
+      {
+        "name": "The Record, December 22",
+        "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+      }
+    ],
+    "confidence": "Researchers verified some unauthorized access; overall victim count, actor nationality and state sponsorship unconfirmed.",
+    "connection": "ARTEX is shared tooling with other reported campaigns, not proof of shared operator. No verified link to monitored November incidents."
+  },
+  {
     "id": "cuanswers-digital-banking-2026-12-18",
     "date": "2026-12-18",
     "reportedDate": "2026-12-23",
