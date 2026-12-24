@@ -1,5 +1,20 @@
 [
   {
+    "id": "navient-redwire-claim-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Navient investigates Redwire claim of 1.1 million student loan records",
+    "organization": "Navient",
+    "sector": "Financial services / student loans",
+    "type": "Ransomware claim",
+    "severity": "high",
+    "summary": "Reuters reported December 24 that Navient is investigating an extortion claim involving approximately 1.1 million loan records. Redwire alleges exposure of credit scores and loan financial details. Reuters could not authenticate the sample; Navient's preliminary review indicated publicly available information and found no evidence of consumer personally identifiable information or confidential company material in the claimed data. Law enforcement was notified. Intrusion, encryption, theft and victim count are not verified; actual event date unknown, December 24 is reporting date.",
+    "source": "https://www.reuters.com/legal/government/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-2026-12-24/",
+    "sourceName": "Reuters, December 24, 2026",
+    "confidence": "High for investigation and extortion claim; low for alleged theft and scope",
+    "connection": "No verified shared vendor, vulnerability, indicators or actor connection to monitored November incidents.",
+    "additionalSources": []
+  },
+  {
     "id": "papercut-ng-mf-zero-day-2026-12-24",
     "date": "2026-12-24",
     "reportedDate": "2026-12-24",
