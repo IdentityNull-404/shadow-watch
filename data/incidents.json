@@ -1012,15 +1012,19 @@
     "sector": "Local government / Public safety",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Officials confirmed December 15 that a cyberattack caused shared government network outages. Recovery may take days or weeks; emergency services remain operational. Criminal investigation ongoing; data theft and ransomware involvement unconfirmed. December 22 joint statement from city and county leaders confirmed ransomware and data theft; data categories and victim counts remain unknown. FBI investigation continues and public services are being restored in stages.",
+    "summary": "Officials confirmed December 15 that a cyberattack caused shared government network outages. Recovery may take days or weeks; emergency services remain operational. Criminal investigation ongoing; data theft and ransomware involvement unconfirmed. December 22 joint statement from city and county leaders confirmed ransomware and data theft; data categories and victim counts remain unknown. FBI investigation continues and public services are being restored in stages. December 23: WOWT reports that DOTComm CIO Derek Kruse confirmed the NemesIIS vulnerability was used to gain access. Nebraska Public Media reports INC Ransom claimed responsibility; city officials declined to confirm attribution. Online property tax payments resumed December 23.",
     "source": "https://www.1011now.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack/",
     "sourceName": "10/11 NOW, December 15",
     "confidence": "Officials confirmed ransomware and data theft; scope and attribution not established.",
-    "connection": "No established forensic connection to the November infrastructure incidents.",
+    "connection": "No established forensic connection to the November infrastructure incidents. Shared NemesIIS vulnerability with the wider government exploitation wave; no evidence of common operator or connection to November outages.",
     "additionalSources": [
       {
         "name": "KMTV, December 23, reproducing joint official statement",
         "url": "https://www.3newsnow.com/central-omaha/data-stolen-in-ransomware-cyberattack-on-omaha-and-douglas-county"
+      },
+      {
+        "name": "WOWT, December 23, citing DOTComm CIO and Nebraska Public Media",
+        "url": "https://www.1011now.com/2026/12/23/report-sources-omaha-douglas-county-ransomware-attack-dark-web-site/"
       }
     ]
   },
