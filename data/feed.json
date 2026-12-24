@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-24T17:43:32.504709+00:00",
+  "updated_at": "2026-12-24T22:52:41.041434+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-a6fe285158f80e59",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-24T20:35:45+00:00",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-d99f24c7d7d13030",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-24T16:02:30+00:00",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The so",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-355e25057fd518ae",
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -31,7 +51,7 @@
       "date": "2026-12-24T13:02:50+00:00",
       "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
       "status": "Developing / unverified lead",
-      "potential_duplicate": false
+      "potential_duplicate": true
     },
     {
       "id": "story-02d1d1242688b5b2",
@@ -580,26 +600,6 @@
       "publisher": "SecurityWeek",
       "date": "2026-12-21T10:40:10+00:00",
       "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-3d86aedc72a399e1",
-      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-21T09:50:31+00:00",
-      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-42018f616361b511",
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-21T08:26:35+00:00",
-      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
