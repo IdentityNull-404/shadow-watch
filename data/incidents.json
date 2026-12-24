@@ -1,5 +1,20 @@
 [
   {
+    "id": "russellville-epb-vendor-2026-12-24",
+    "date": "2026-12-24",
+    "reportedDate": "2026-12-24",
+    "title": "Kentucky electric utility reports cyberattack on bill printing vendor",
+    "organization": "Electric Plant Board of Russellville",
+    "sector": "Electric utilities / third-party services",
+    "type": "Developing report",
+    "severity": "medium",
+    "summary": "On December 24 the utility disclosed that an unnamed third-party bill printing vendor suffered a cyberattack disrupting printing. Bills for the week of December 21 due January 12 are being printed in-house; online payments remain available but PDF bills are unavailable. Actual attack date, intrusion method and data exposure are unknown. No electrical supply disruption was reported.",
+    "source": "https://www.wbko.com/2026/12/24/electric-plant-board-russellvilles-printing-vendor-experiences-cyberattack/",
+    "sourceName": "WBKO, December 24, quoting utility notice",
+    "confidence": "Utility confirms vendor attack and billing disruption; malicious intrusion details not independently established.",
+    "connection": "No verified link to CSG or monitored November incidents; vendor unnamed."
+  },
+  {
     "id": "servicenow-ai-platform-2026-12-17",
     "date": "2026-12-17",
     "reportedDate": "2026-12-24",
