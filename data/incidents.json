@@ -1,5 +1,30 @@
 [
   {
+    "id": "servicenow-ai-platform-2026-12-17",
+    "date": "2026-12-17",
+    "reportedDate": "2026-12-24",
+    "title": "ServiceNow confirms limited zero-day exploitation; federal patch deadline December 25",
+    "organization": "ServiceNow",
+    "sector": "Enterprise cloud / government IT",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "ServiceNow disclosed CVE-2026-138442 on December 17 and confirmed limited exploitation before remediation. Actual attack dates and affected customers are undisclosed. Hosted instances received updates; self-hosted customers should verify patched releases. CISA added the flaw to KEV December 22; December 23 reporting identifies a December 25 federal remediation deadline.",
+    "source": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+    "sourceName": "ServiceNow official advisory",
+    "additionalSources": [
+      {
+        "name": "Canadian Centre for Cyber Security, December 22",
+        "url": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+      },
+      {
+        "name": "BleepingComputer, December 23",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+      }
+    ],
+    "confidence": "Vendor confirms limited exploitation; victim count, data theft and attribution unknown.",
+    "connection": "No verified link to November incidents; AI platform targeting does not establish AI-assisted exploitation."
+  },
+  {
     "id": "hunt-defense-ai-campaign-2026-12-21",
     "date": "2026-12-21",
     "reportedDate": "2026-12-23",
