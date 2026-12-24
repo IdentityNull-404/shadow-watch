@@ -1,5 +1,26 @@
 [
   {
+    "id": "cuanswers-digital-banking-2026-12-18",
+    "date": "2026-12-18",
+    "reportedDate": "2026-12-23",
+    "title": "CU*Answers security incident disrupts credit union digital banking",
+    "organization": "CU*Answers / affected credit unions",
+    "sector": "Financial services",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "December 23 reporting identifies digital banking disruptions at credit unions in Iowa, Michigan, Ohio and Indiana following a December 18 security incident. MEMBERS1st identifies CU*Answers as its provider and says access was restricted as a precaution. TruNorth in Michigan reported partial restoration December 21, with mobile banking and bill pay among remaining disruptions. Intrusion and data theft are not established for this event; total affected count unknown.",
+    "source": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/",
+    "sourceName": "DysruptionHub, December 23, citing credit union notices",
+    "additionalSources": [
+      {
+        "name": "CU*Answers December 21 advisory distinguishing separate incidents",
+        "url": "https://www.cuanswers.com/2026/12/edoc-security-incident-questions-and-answers-for-credit-unions/"
+      }
+    ],
+    "confidence": "Service disruptions and security response reported by affected credit unions; malicious intrusion not independently established.",
+    "connection": "Shared banking provider; CU*Answers reports no evidence linking December 18 event to earlier eDOC intrusion. No verified link to monitored November incidents."
+  },
+  {
     "id": "quickfetch-digicert-2026-12-22",
     "date": "2026-12-22",
     "reportedDate": "2026-12-23",
