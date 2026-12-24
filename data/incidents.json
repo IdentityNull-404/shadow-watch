@@ -289,7 +289,7 @@
     "sector": "Cloud services / database infrastructure",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Vendor reports stolen credentials enabled access to development and production cloud systems December 16–18. Eleven customers were notified of data breaches. Some clusters showed data egress; no evidence of data alteration. Cloud portal and API restored and status incident closed December 21; forensic investigation continues. Customers should rotate database passwords and audit network rules and cloud roles.",
+    "summary": "Vendor reports stolen credentials enabled access to development and production cloud systems December 16–18. Eleven customers were notified of data breaches. Some clusters showed data egress; no evidence of data alteration. Cloud portal and API restored and status incident closed December 21; forensic investigation continues. Customers should rotate database passwords and audit network rules and cloud roles. December 22 independent forensic report, covered December 24 by SecurityWeek, identifies a previously unknown SSRF flaw in an internal build-monitoring service as the initial access vector, with Jenkins credentials subsequently compromised. The attacker returned December 19 using credentials deleted from Jenkins but not revoked at their issuers. Private source code and CI secrets were accessed; vendor found no altered published release files. Only Scylla Cloud was affected.",
     "source": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
     "sourceName": "ScyllaDB CEO disclosure December 19, updated December 20–21",
     "confidence": "High for vendor-confirmed intrusion and customer data access; actor unknown",
@@ -298,6 +298,10 @@
       {
         "name": "Scylla Cloud status, December 21",
         "url": "https://status.cloud.scylladb.com/"
+      },
+      {
+        "name": "SecurityWeek, December 24, citing NebuSec forensic report",
+        "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
       }
     ]
   },
