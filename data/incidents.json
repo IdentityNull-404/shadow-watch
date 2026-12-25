@@ -635,7 +635,7 @@
     "sector": "Healthcare",
     "type": "Developing report",
     "severity": "high",
-    "summary": "Orlando Health disclosed an overnight cyber event on December 21 affecting electronic systems and telephone lines. Restoration is underway; affected facilities, clinical impact, data exposure and recovery timeline remain unclear. Patients should consult official updates for appointments and call 911 in emergencies. December 22 reporting documents manual record keeping, postponed surgeries and some rescheduled appointments; emergency services reported unaffected. Cause and data exposure remain unconfirmed.",
+    "summary": "Orlando Health disclosed an overnight cyber event on December 21 affecting electronic systems and telephone lines. Restoration is underway; affected facilities, clinical impact, data exposure and recovery timeline remain unclear. Patients should consult official updates for appointments and call 911 in emergencies. December 22 reporting documents manual record keeping, postponed surgeries and some rescheduled appointments; emergency services reported unaffected. Cause and data exposure remain unconfirmed. December 24 update: FOX 35 reports the hospital says it is defending against the AI-enabled Artex tool. WFTV reported at 7:08 p.m. EST that MyChart access returned, although patients still report scheduling and information-access problems. Lawsuits allege Vortex stole data; the hospital has not confirmed theft or linked Vortex to the current disruption.",
     "source": "https://www.wftv.com/news/local/cyber-event-orlando-health-disrupted-electronic-systems-phones/5NFQGOAD4ZDGJCN25DBYTBBIAY/",
     "sourceName": "WFTV, December 21, quoting Orlando Health",
     "additionalSources": [
@@ -654,10 +654,18 @@
       {
         "name": "WFTV, December 22",
         "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
+      },
+      {
+        "name": "WFTV, December 24, 7:08 p.m. EST — MyChart restoration",
+        "url": "https://cmg-cmg-tv-10070-prod.cdn.arcpublishing.com/news/local/orlando-health-mychart-portal-back-online-patients-say-problems-persist/RN3YIEHWH5BILMFELW7ZB5EKUM/"
+      },
+      {
+        "name": "FOX 35 Orlando, December 24 — Artex and unverified data theft allegations",
+        "url": "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
       }
     ],
-    "confidence": "Provider-confirmed disruption; malicious intrusion, ransomware, data theft and attribution unconfirmed.",
-    "connection": "No verified link to monitored November incidents or other December healthcare incidents."
+    "confidence": "Provider-confirmed cyber event and disruption; reported defensive response to Artex; successful intrusion, data theft and attribution remain unverified.",
+    "connection": "Artex is also reported in other campaigns, but shared tooling does not establish a common actor or a link to the monitored November incidents."
   },
   {
     "id": "edenred-pay-2026-12-16",
