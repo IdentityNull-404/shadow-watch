@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-25T17:44:23.668572+00:00",
+  "updated_at": "2026-12-25T22:53:24.853846+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-29356c40f4d45a35",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-25T17:19:21+00:00",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its system",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": true
+    },
     {
       "id": "story-d8d54d19e3c4c636",
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -590,16 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-21T11:38:02+00:00",
       "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-295a25a62ac8a259",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-21T11:30:25+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBro",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
