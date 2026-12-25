@@ -1,5 +1,30 @@
 [
   {
+    "id": "eclipse-adoptium-ci-2026-12-24",
+    "date": "2026-12-24",
+    "reportedDate": "2026-12-25",
+    "title": "Eclipse Adoptium release infrastructure security incident exposes signing key",
+    "organization": "Eclipse Adoptium",
+    "sector": "Software supply chain / enterprise IT",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "On December 24 researchers documented two automation accounts exposing CI credentials and a marketplace metadata signing key. A Linux x64 Temurin 17 listing was redirected to an external host and validly re-signed for just over four minutes; its checksum remained unchanged. Researchers found no modified JDK binaries. Adoptium confirmed a security incident, rotated affected secrets and took its download API offline. Whether activity was authorized, whether clients received the altered listing, and downstream compromise remain unverified.",
+    "source": "https://safedep.io/blog/adoptium-ci-secrets",
+    "sourceName": "SafeDep, December 24, 2026",
+    "additionalSources": [
+      {
+        "name": "StepSecurity",
+        "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
+      },
+      {
+        "name": "The Hacker News, December 25",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+      }
+    ],
+    "confidence": "High for observed credential exposure and metadata alteration; authorization and downstream impact unknown.",
+    "connection": "No verified link to monitored November incidents. Shared CI and cloud technologies alone do not establish attribution."
+  },
+  {
     "id": "navient-redwire-claim-2026-12-24",
     "date": "2026-12-24",
     "title": "Navient investigates Redwire claim of 1.1 million student loan records",
