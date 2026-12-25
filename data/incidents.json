@@ -1,5 +1,50 @@
 [
   {
+    "id": "anacron-backdoor-2025-12-18",
+    "date": "2025-12-18",
+    "reportedDate": "2026-12-24",
+    "title": "Google discovers year-old malicious Anacron package backdoor",
+    "organization": "Debian / Ubuntu / Kali Linux",
+    "sector": "Software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Google Security disclosed on December 24, 2026 that malicious code introduced into Debian Anacron in December 2025 can execute a specific attacker payload with root privileges. Versions 2.3-46 through 2.3-53 are affected, including Ubuntu 26.10 packages. Debian stable releases 12 and 13 are unaffected; Debian fixed the code in 2.3-53.1. Actual exploitation and downstream victim compromise are not established. CVE-2026-159651.",
+    "source": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "sourceName": "Google Security, oss-security, December 24, 2026",
+    "additionalSources": [
+      {
+        "name": "Debian security tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+      },
+      {
+        "name": "BleepingComputer, December 25",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      }
+    ],
+    "confidence": "Confirmed malicious package modification; exploitation and attribution unknown.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
+    "id": "coinbase-deposit-exploit-2026-12-25",
+    "date": "2026-12-25",
+    "title": "Coinbase confirms exploitation of deposit processing flaw",
+    "organization": "Coinbase",
+    "sector": "Financial services / cryptocurrency",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Coinbase confirmed malicious exploitation of a deposit processing flaw resulting in theft of corporate funds on December 25. The flaw was patched; Coinbase says customer funds and operations were unaffected and no systems or accounts were accessed. Third-party estimates of $80–86 million are unconfirmed by Coinbase. This is separate from the AU10TIX breach.",
+    "source": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "sourceName": "The Hacker News, December 25, quoting Coinbase",
+    "additionalSources": [
+      {
+        "name": "CoinDesk, December 25",
+        "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+      }
+    ],
+    "confidence": "Confirmed malicious exploitation; loss amount and attribution unverified.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
     "id": "eclipse-adoptium-ci-2026-12-24",
     "date": "2026-12-24",
     "reportedDate": "2026-12-25",
