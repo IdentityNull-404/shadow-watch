@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-26T16:23:45.301923+00:00",
+  "updated_at": "2026-12-26T20:52:52.417952+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-4eab40438d6eb0ba",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-26T16:49:38+00:00",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": true
+    },
     {
       "id": "story-7139de57a9bedc75",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -590,16 +600,6 @@
       "publisher": "SecurityWeek",
       "date": "2026-12-21T13:45:35+00:00",
       "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-ca0ea7108b07230b",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-21T12:56:24+00:00",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
