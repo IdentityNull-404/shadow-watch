@@ -1,5 +1,33 @@
 [
   {
+    "id": "smb-cve-2026-126983-active-exploitation-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Italian CSIRT reports active exploitation of SMB signing vulnerability",
+    "organization": "Microsoft Windows / Samba",
+    "sector": "Enterprise IT / file sharing / critical infrastructure",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "On December 26 Italian CSIRT reporting identified active exploitation of CVE-2026-126983 (CVSS 7.4), an SMB 3.1.1 AES-GMAC signing nonce-reuse flaw. A network attacker able to intercept affected traffic may forge signed messages and access or alter files within the affected user's permissions. Samba fixed releases are 4.23.14, 4.24.10 and 4.25.3; Windows patches were listed as pending in the December 26 alert. Follow vendor mitigations, restrict SMB exposure and install applicable updates. No specific US victim identified.",
+    "source": "https://csirt.regione.toscana.it/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb-al01-261226-csirt-ita/",
+    "sourceName": "CSIRT Toscana / CSIRT Italia, December 26, 2026",
+    "confidence": "High for vulnerability and official report of active exploitation; victim scope and attribution unknown",
+    "connection": "No verified connection to monitored November incidents or evidence of AI-assisted exploitation.",
+    "additionalSources": [
+      {
+        "name": "Samba security advisory",
+        "url": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      },
+      {
+        "name": "Microsoft mitigation advisory ADV260003",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+      },
+      {
+        "name": "NHS England cyber alert, December 24",
+        "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+      }
+    ]
+  },
+  {
     "id": "pointclickcare-2026-12-25",
     "date": "2026-12-25",
     "reportedDate": "2026-12-26",
