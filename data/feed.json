@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-26T02:59:07.681393+00:00",
+  "updated_at": "2026-12-26T09:56:37.783943+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-e2f7fc1710f01712",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-26T08:47:44+00:00",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allo",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-29356c40f4d45a35",
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -590,16 +600,6 @@
       "publisher": "The Hacker News",
       "date": "2026-12-21T12:29:54+00:00",
       "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the ",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-0847c63b026d795d",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-21T11:38:02+00:00",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
