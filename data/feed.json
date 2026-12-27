@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-27T14:35:30.451641+00:00",
+  "updated_at": "2026-12-27T19:45:36.902270+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-2d4b25cc824eeaca",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-27T16:40:59+00:00",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-5eefcfe0036f2622",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-27T15:37:46+00:00",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-4eab40438d6eb0ba",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -580,26 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-21T15:26:55+00:00",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-a45c3cc11fd9b248",
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-21T14:00:00+00:00",
-      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed ap",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-5f75eb27a6e9eab3",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people",
-      "publisher": "SecurityWeek",
-      "date": "2026-12-21T13:45:35+00:00",
-      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
