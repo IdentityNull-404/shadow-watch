@@ -1,5 +1,26 @@
 [
   {
+    "id": "university-arizona-2026-12-24",
+    "date": "2026-12-24",
+    "reportedDate": "2026-12-28",
+    "title": "University of Arizona delays winter classes following cybersecurity incident",
+    "organization": "University of Arizona",
+    "sector": "Public education / research",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "University confirmed a December 24 cybersecurity incident and precautionary restrictions on NetID-protected services including Microsoft 365, campus Wi-Fi, Brightspace, Zoom and Box. Winter classes delayed per December 27 update. December 28 reporting corroborates disruption. Initial access, data exposure, attribution and recovery timeline unknown.",
+    "source": "https://it.arizona.edu/incident",
+    "sourceName": "University of Arizona official incident updates, December 26–27",
+    "additionalSources": [
+      {
+        "name": "The Record, December 28",
+        "url": "https://therecord.media/arizona-cyberattack-university-ai"
+      }
+    ],
+    "confidence": "High for incident and operational disruption; malicious intrusion mechanism not publicly verified.",
+    "connection": "Microsoft 365 is an affected campus dependency, not evidence of compromise at Microsoft or a link to November incidents."
+  },
+  {
     "id": "rhode-island-judiciary-2026-12-27",
     "date": "2026-12-27",
     "reportedDate": "2026-12-28",
