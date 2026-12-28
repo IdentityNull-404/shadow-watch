@@ -1,5 +1,30 @@
 [
   {
+    "id": "stacksync-salesforce-2026-12-25",
+    "date": "2026-12-25",
+    "reportedDate": "2026-12-28",
+    "title": "Salesforce suspends Stacksync integration following unauthorized access",
+    "organization": "Stacksync / Salesforce",
+    "sector": "Cloud services / third-party integrations",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Stacksync disclosed a December 25 security incident and blocked its platform. December 28 reporting cites Salesforce's security advisory confirming unauthorized access to an environment associated with Stacksync and precautionary suspension of the integration. Customer data theft, credential exposure, intrusion method and attribution remain unknown. Review connected-system logs and rotate potentially exposed integration credentials in coordination with incident response.",
+    "source": "https://status.stacksync.com/",
+    "sourceName": "Stacksync official status",
+    "additionalSources": [
+      {
+        "name": "Salesforce security advisory, December 28",
+        "url": "https://status.salesforce.com/generalmessages/20000304"
+      },
+      {
+        "name": "CyberSIXT, December 28",
+        "url": "https://cybersixt.com/originals/stacksync-breach-salesforce"
+      }
+    ],
+    "confidence": "Vendor confirms security incident; Salesforce unauthorized access confirmation reported by CyberSIXT; scope unknown.",
+    "connection": "Third-party integration risk; no verified link to November incidents."
+  },
+  {
     "id": "blackboard-lms-2026-12-26",
     "date": "2026-12-26",
     "reportedDate": "2026-12-27",
@@ -8,7 +33,7 @@
     "sector": "Education / cloud services",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Global LMS shutdown began December 26. On December 27 Blackboard confirmed unauthorized access to a limited subset of customer environments. Its CEO identified a single sign-on configuration issue, as reported by ForeThreat. Restoration began December 27; most services expected within 24–36 hours, with some customers requiring configuration changes. SAML signed assertion update included. Data theft and attribution remain unconfirmed.",
+    "summary": "Global LMS shutdown began December 26. On December 27 Blackboard confirmed unauthorized access to a limited subset of customer environments. Its CEO identified a single sign-on configuration issue, as reported by ForeThreat. Restoration began December 27; most services expected within 24–36 hours, with some customers requiring configuration changes. SAML signed assertion update included. Data theft and attribution remain unconfirmed. December 28 SecurityWeek reporting identifies the US government cloud among affected services; this establishes outage scope, not government data compromise.",
     "source": "https://blackboardinc.statuspage.io/",
     "sourceName": "Blackboard official status",
     "additionalSources": [
@@ -19,6 +44,10 @@
       {
         "name": "North Dakota University System status, December 27",
         "url": "https://status.ndus.edu/notices/btihdloopaffzivc-blackboard-lms-service-interruption-global-incident-report-for-blackboard-inc"
+      },
+      {
+        "name": "SecurityWeek, December 28",
+        "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
       }
     ],
     "confidence": "Vendor confirms unauthorized access; SSO detail reported from CEO letter; no confirmed data theft.",
