@@ -1,5 +1,30 @@
 [
   {
+    "id": "blackboard-lms-2026-12-26",
+    "date": "2026-12-26",
+    "reportedDate": "2026-12-27",
+    "title": "Blackboard confirms unauthorized access via single sign-on configuration issue",
+    "organization": "Blackboard",
+    "sector": "Education / cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Global LMS shutdown began December 26. On December 27 Blackboard confirmed unauthorized access to a limited subset of customer environments. Its CEO identified a single sign-on configuration issue, as reported by ForeThreat. Restoration began December 27; most services expected within 24–36 hours, with some customers requiring configuration changes. SAML signed assertion update included. Data theft and attribution remain unconfirmed.",
+    "source": "https://blackboardinc.statuspage.io/",
+    "sourceName": "Blackboard official status",
+    "additionalSources": [
+      {
+        "name": "ForeThreat, December 28 technical update",
+        "url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
+      },
+      {
+        "name": "North Dakota University System status, December 27",
+        "url": "https://status.ndus.edu/notices/btihdloopaffzivc-blackboard-lms-service-interruption-global-incident-report-for-blackboard-inc"
+      }
+    ],
+    "confidence": "Vendor confirms unauthorized access; SSO detail reported from CEO letter; no confirmed data theft.",
+    "connection": "No verified connection to monitored November incidents."
+  },
+  {
     "id": "lyondellbasell-whitearmor-claim-2026-12-26",
     "date": "2026-12-26",
     "reportedDate": "2026-12-27",
