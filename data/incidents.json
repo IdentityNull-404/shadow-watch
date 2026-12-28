@@ -1,5 +1,30 @@
 [
   {
+    "id": "adalflow-pypi-2026-12-24",
+    "date": "2026-12-24",
+    "reportedDate": "2026-12-28",
+    "title": "AdalFlow PyPI releases contain credential-stealing backdoor",
+    "organization": "SylphAI / AdalFlow",
+    "sector": "Software supply chain / cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Researchers verified malicious distributions of AdalFlow versions 1.1.5 through 1.1.13. Importing affected releases can expose developer and cloud credentials; persistence may survive uninstall. PyPI quarantined the project. Review package inventories without executing suspect Python, isolate affected environments, rotate credentials from a clean host and rebuild. Victim count and publishing access mechanism unknown.",
+    "source": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+    "sourceName": "StepSecurity disclosure in project repository",
+    "additionalSources": [
+      {
+        "name": "The Hacker News, December 28",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      },
+      {
+        "name": "OSV malicious package advisory",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22343"
+      }
+    ],
+    "confidence": "Malicious package artifacts verified; downstream victim scope unknown.",
+    "connection": "No verified link to November infrastructure incidents."
+  },
+  {
     "id": "stacksync-salesforce-2026-12-25",
     "date": "2026-12-25",
     "reportedDate": "2026-12-28",
@@ -945,7 +970,7 @@
     "sector": "Government",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Governor's office confirmed unauthorized activity on state web servers early December 20. The governor's website and several secretary of state online services were unavailable following precautionary isolation. No indication of personal information theft at disclosure; investigation ongoing. December 22: Wyoming Enterprise Technology Services said preliminary forensics indicate automated AI-assisted tools identified and exploited web application and server weaknesses. Environmental reporting and certification services also disrupted. No indication of citizen data theft; restoration phased with no ETA.",
+    "summary": "Governor's office confirmed unauthorized activity on state web servers early December 20. The governor's website and several secretary of state online services were unavailable following precautionary isolation. No indication of personal information theft at disclosure; investigation ongoing. December 22: Wyoming Enterprise Technology Services said preliminary forensics indicate automated AI-assisted tools identified and exploited web application and server weaknesses. Environmental reporting and certification services also disrupted. No indication of citizen data theft; restoration phased with no ETA. December 28: Governor declared a state of emergency following incidents on December 8 (CGI vendor suspicious activity), December 9 (CrowdStrike alert), December 20 and December 25 (web server/application exploitation). Multiple state sites remained unavailable; National Guard may be activated. Common actor not established.",
     "source": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/",
     "sourceName": "Cowboy State Daily, December 20, quoting governor's office",
     "confidence": "State-confirmed intrusion; AI assistance is a preliminary state forensic assessment, specific tools and actor undisclosed.",
@@ -958,6 +983,10 @@
       {
         "name": "Wyoming DEQ release, December 21",
         "url": "https://county10.com/deq-online-services-impacted-by-statewide-cybersecurity-incident/"
+      },
+      {
+        "name": "Cowboy State Daily, December 28, quoting executive order",
+        "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
       }
     ]
   },
