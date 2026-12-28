@@ -1,5 +1,20 @@
 [
   {
+    "id": "halopsa-halo2shell-2026-12-28",
+    "date": "2026-12-28",
+    "reportedDate": "2026-12-28",
+    "title": "Huntress observes exploitation of HaloPSA vulnerability",
+    "organization": "HaloPSA",
+    "sector": "Managed IT services / supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Huntress observed limited exploitation targeting one organization on December 28 following public disclosure on December 27. Halo reported patching hosted instances and restoring them on December 28; fixes are available for self-hosted customers. Integrations may expose downstream client credentials if compromised. Review vendor fixes, isolate unpatched self-hosted servers and investigate suspicious access. Downstream compromise and attribution are not established.",
+    "source": "https://www.huntress.com/blog/halo2shell-halopsa",
+    "sourceName": "Huntress original technical research, December 28",
+    "confidence": "Exploitation observed by Huntress; scope limited to one observed target, downstream impact unknown.",
+    "connection": "Microsoft 365 integrations represent potential downstream exposure, not evidence of a connection to November outages."
+  },
+  {
     "id": "adalflow-pypi-2026-12-24",
     "date": "2026-12-24",
     "reportedDate": "2026-12-28",
