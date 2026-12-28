@@ -1,5 +1,26 @@
 [
   {
+    "id": "rhode-island-judiciary-2026-12-27",
+    "date": "2026-12-27",
+    "reportedDate": "2026-12-28",
+    "title": "Cyberattack disrupts Rhode Island statewide court systems",
+    "organization": "Rhode Island Judiciary",
+    "sector": "State government / judicial services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Judiciary officials confirmed a cyberattack identified December 27 disrupted court websites, email, electronic filing and public case access. State police are investigating with FBI assistance. State IT officials disconnected links to court servers as a precaution. Courts remain open and urgent business can be handled by telephone or in person. Data exposure, entry method and restoration timeline remain unknown.",
+    "source": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/",
+    "sourceName": "Rhode Island Current, December 28, citing Judiciary and state officials",
+    "confidence": "High for official confirmation of cyberattack and disruption; attribution and data exposure unknown.",
+    "connection": "Judiciary spokesperson says earlier email interruptions are not believed related. No verified connection to tracked November US incidents.",
+    "additionalSources": [
+      {
+        "name": "Boston Globe, December 28",
+        "url": "https://www.bostonglobe.com/2026/12/28/metro/rhode-island-judiciary-technology-outage-cyber-incident/"
+      }
+    ]
+  },
+  {
     "id": "halopsa-halo2shell-2026-12-28",
     "date": "2026-12-28",
     "reportedDate": "2026-12-28",
