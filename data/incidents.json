@@ -1,5 +1,47 @@
 [
   {
+    "id": "lyondellbasell-whitearmor-claim-2026-12-26",
+    "date": "2026-12-26",
+    "reportedDate": "2026-12-27",
+    "title": "WhiteArmor claims data theft at LyondellBasell",
+    "organization": "LyondellBasell",
+    "sector": "Chemical manufacturing / critical infrastructure",
+    "type": "Ransomware claim",
+    "severity": "high",
+    "summary": "Leak-site monitors recorded a WhiteArmor claim on December 26 alleging theft of approximately 150 GB of HR documents. December 27 reporting found no company confirmation. Actual intrusion date, data theft, encryption and operational impact are unverified. No evidence of industrial control system disruption.",
+    "source": "https://ransomware.socradar.io/victims/lyondellbasell-whitearmor-d80dff42",
+    "sourceName": "SOCRadar ransomware claim tracker",
+    "additionalSources": [
+      {
+        "name": "CEO Economy, December 27",
+        "url": "https://ceoeconomy.com/article/ransomware-group-whitearmor-claims-attack-on-chemical-giant-lyondellba"
+      }
+    ],
+    "confidence": "Multiple monitors corroborate the existence of the claim, not the alleged breach.",
+    "connection": "Same claimant as CSX listing; no verified shared intrusion method or link to November incidents."
+  },
+  {
+    "id": "csx-whitearmor-claim-2026-12-25",
+    "date": "2026-12-25",
+    "reportedDate": "2026-12-27",
+    "title": "WhiteArmor claims data theft at CSX freight railroad",
+    "organization": "CSX",
+    "sector": "Freight rail / transportation",
+    "type": "Ransomware claim",
+    "severity": "high",
+    "summary": "WhiteArmor listed CSX on December 25, alleging theft of employee and operational business records. No company confirmation or verified rail service disruption identified. Actual intrusion date and scope unknown.",
+    "source": "https://ra9.io/news/recent-breaches/",
+    "sourceName": "RA9 reporting citing RansomLook and Ransomware.live",
+    "additionalSources": [
+      {
+        "name": "CEO Economy, December 27",
+        "url": "https://ceoeconomy.com/article/ransomware-group-whitearmor-claims-attack-on-chemical-giant-lyondellba"
+      }
+    ],
+    "confidence": "Claim recorded by monitors; alleged compromise unverified.",
+    "connection": "Same claimant as LyondellBasell; no verified technical connection to November incidents."
+  },
+  {
     "id": "smb-cve-2026-126983-active-exploitation-2026-12-26",
     "date": "2026-12-26",
     "title": "Italian CSIRT reports active exploitation of SMB signing vulnerability",
