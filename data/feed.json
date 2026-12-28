@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-27T23:51:35.665419+00:00",
+  "updated_at": "2026-12-28T06:29:00.974927+00:00",
   "sources_available": 3,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-e5ddf76ec7b093b0",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+      "publisher": "SecurityWeek",
+      "date": "2026-12-28T05:41:08+00:00",
+      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-c9236509423e6aa4",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "publisher": "The Hacker News",
+      "date": "2026-12-28T04:34:56+00:00",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office ta",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-2d4b25cc824eeaca",
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -580,26 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-21T16:01:21+00:00",
       "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-2c1d5b6d8ab82ca3",
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-21T15:26:55+00:00",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-4ad3fbec0effd55e",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-21T15:26:55+00:00",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
