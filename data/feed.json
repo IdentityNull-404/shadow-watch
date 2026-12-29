@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-29T17:59:28.728878+00:00",
+  "updated_at": "2026-12-29T23:36:54.849059+00:00",
   "sources_available": 4,
   "sources_total": 4,
   "items": [
+    {
+      "id": "story-b4a47073b45a46f0",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-29T20:36:45+00:00",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-50ff8fd4110b2937",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+      "publisher": "BleepingComputer",
+      "date": "2026-12-29T19:17:32+00:00",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
     {
       "id": "story-3e397fcd70b21968",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -60,6 +80,16 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-29T12:28:42+00:00",
       "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "status": "Developing / unverified lead",
+      "potential_duplicate": false
+    },
+    {
+      "id": "story-9a277e787e171c8d",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "publisher": "CISA",
+      "date": "2026-12-29T12:00:00+00:00",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI Gen",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     },
@@ -570,36 +600,6 @@
       "publisher": "BleepingComputer",
       "date": "2026-12-23T15:00:10+00:00",
       "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-afe66a280596cf9f",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users",
-      "publisher": "BleepingComputer",
-      "date": "2026-12-23T13:54:39+00:00",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-d8c3119d64c6f2b4",
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "publisher": "The Hacker News",
-      "date": "2026-12-23T12:09:21+00:00",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified ",
-      "status": "Developing / unverified lead",
-      "potential_duplicate": false
-    },
-    {
-      "id": "story-c231f62fa3408ae2",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "publisher": "CISA",
-      "date": "2026-12-23T12:00:00+00:00",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable",
       "status": "Developing / unverified lead",
       "potential_duplicate": false
     }
