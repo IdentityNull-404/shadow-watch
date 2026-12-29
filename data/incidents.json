@@ -1,5 +1,55 @@
 [
   {
+    "id": "go-outdoors-vendor-2026-12-28",
+    "date": "2026-12-28",
+    "reportedDate": "2026-12-29",
+    "title": "Shared licensing vendor breach affects multiple state wildlife agencies",
+    "organization": "Go Outdoors state licensing platforms",
+    "sector": "State government / third-party services",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Florida, Tennessee and South Carolina agencies disclosed compromised customer information involving a shared licensing vendor. Unauthorized access reportedly mitigated; exact intrusion date, data categories, victim count and attacker unknown. December 28 is disclosure date.",
+    "source": "https://www.wftv.com/news/local/third-party-vendor-breach-compromises-customer-data-used-by-fwc/7E6KNP7TAND53KOVV5UWQCXANU/",
+    "sourceName": "WFTV, December 29, citing Florida FWC",
+    "additionalSources": [
+      {
+        "name": "WSMV, Tennessee agency statement",
+        "url": "https://www.wsmv.com/2026/12/29/tennessee-wildlife-resources-agency-says-customer-information-compromised-vendor-security-breach/"
+      },
+      {
+        "name": "WIS, South Carolina agency statement",
+        "url": "https://www.wistv.com/2026/12/28/scdnr-says-state-app-faced-compromise-some-customer-information-security-incident/"
+      }
+    ],
+    "confidence": "High for agency-reported exposure; attack mechanism and scope unknown.",
+    "connection": "Shared licensing vendor links these state incidents; no verified Michigan impact or connection to November incidents."
+  },
+  {
+    "id": "cisa-kev-2026-12-28-sonicwall-rocket-movable-type",
+    "date": "2026-12-28",
+    "reportedDate": "2026-12-29",
+    "title": "CISA adds three exploited enterprise vulnerabilities with December 31 deadline",
+    "organization": "SonicWall / Six Apart / Rocket Software",
+    "sector": "Enterprise infrastructure / federal cybersecurity",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "CISA reportedly added CVE-2026-152654, CVE-2026-139968 and CVE-2026-155261 to KEV on December 28, with federal remediation due December 31. Exploitation evidence reported; specific US victims and common actor not established. Date refers to catalog addition.",
+    "source": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "sourceName": "The Hacker News, December 29",
+    "additionalSources": [
+      {
+        "name": "Security Affairs, December 29",
+        "url": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+      },
+      {
+        "name": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "confidence": "Corroborated reporting of KEV additions; no specific victim attribution.",
+    "connection": "No verified link to tracked November incidents."
+  },
+  {
     "id": "university-arizona-2026-12-24",
     "date": "2026-12-24",
     "reportedDate": "2026-12-28",
