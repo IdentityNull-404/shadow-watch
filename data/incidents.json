@@ -1,5 +1,30 @@
 [
   {
+    "id": "minnesota-revenue-website-2026-12-15",
+    "date": "2026-12-15",
+    "reportedDate": "2026-12-28",
+    "title": "Minnesota Revenue website incident potentially exposes taxpayer identifiers",
+    "organization": "Minnesota Department of Revenue",
+    "sector": "Government / taxation",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "The department disclosed December 28 that potential unauthorized administrative access to its public website was identified December 15. Online form submissions may have been accessed; approximately 20,000 submissions contained names and email addresses, around 1,200 contained tax IDs and around 300 contained Social Security numbers. These are submission counts, not confirmed theft or unique victim counts. Minnesota IT Services found no other state systems compromised. Notifications are planned. Affected people should monitor credit and consider a credit freeze.",
+    "source": "https://www.einpresswire.com/article/965345622/minnesota-department-of-revenue-discovers-unauthorized-access-to-public-website-taxpayer-information-potentially-accessed",
+    "sourceName": "Minnesota Department of Revenue press release, December 28",
+    "confidence": "High for official disclosure; actual data access and exfiltration scope uncertain",
+    "connection": "Hosting vendor assisted response; no evidence vendor was compromised or that incident shares attacker, vulnerability or indicators with November incidents.",
+    "additionalSources": [
+      {
+        "name": "Bring Me The News, December 29",
+        "url": "https://bringmethenews.com/minnesota-news/social-security-numbers-among-data-exposed-in-minnesota-department-of-revenue-breach"
+      },
+      {
+        "name": "CBS Minnesota, December 28",
+        "url": "https://www.cbsnews.com/minnesota/news/minnesota-department-of-revenue-website-hack/"
+      }
+    ]
+  },
+  {
     "id": "ohiohealth-2026-07-20",
     "date": "2026-07-20",
     "reportedDate": "2026-12-18",
