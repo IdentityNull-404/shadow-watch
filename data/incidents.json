@@ -1027,7 +1027,7 @@
     "sector": "Government",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Governor's office confirmed unauthorized activity on state web servers early December 20. The governor's website and several secretary of state online services were unavailable following precautionary isolation. No indication of personal information theft at disclosure; investigation ongoing. December 22: Wyoming Enterprise Technology Services said preliminary forensics indicate automated AI-assisted tools identified and exploited web application and server weaknesses. Environmental reporting and certification services also disrupted. No indication of citizen data theft; restoration phased with no ETA. December 28: Governor declared a state of emergency following incidents on December 8 (CGI vendor suspicious activity), December 9 (CrowdStrike alert), December 20 and December 25 (web server/application exploitation). Multiple state sites remained unavailable; National Guard may be activated. Common actor not established.",
+    "summary": "Governor's office confirmed unauthorized activity on state web servers early December 20. The governor's website and several secretary of state online services were unavailable following precautionary isolation. No indication of personal information theft at disclosure; investigation ongoing. December 22: Wyoming Enterprise Technology Services said preliminary forensics indicate automated AI-assisted tools identified and exploited web application and server weaknesses. Environmental reporting and certification services also disrupted. No indication of citizen data theft; restoration phased with no ETA. December 28: Governor declared a state of emergency following incidents on December 8 (CGI vendor suspicious activity), December 9 (CrowdStrike alert), December 20 and December 25 (web server/application exploitation). Multiple state sites remained unavailable; National Guard may be activated. Common actor not established. December 28 press conference: Governor confirmed personal information was stolen, affecting state employees and members of the public; scope unknown. Officials report the December 25 attack was AI-assisted and targeted web infrastructure, including attempted theft of machine keys. Five National Guard personnel and CISA threat hunters are assisting. State ETS reports containment and phased restoration, and assesses activity as part of a nationwide campaign targeting state web applications; common actor and specific shared IOCs remain unverified.",
     "source": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/",
     "sourceName": "Cowboy State Daily, December 20, quoting governor's office",
     "confidence": "State-confirmed intrusion; AI assistance is a preliminary state forensic assessment, specific tools and actor undisclosed.",
@@ -1044,6 +1044,18 @@
       {
         "name": "Cowboy State Daily, December 28, quoting executive order",
         "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+      },
+      {
+        "name": "Wyoming ETS official incident updates, December 28",
+        "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+      },
+      {
+        "name": "WyoFile, December 28 press conference",
+        "url": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/"
+      },
+      {
+        "name": "Wyoming Public Media, December 28",
+        "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
       }
     ]
   },
