@@ -1,5 +1,30 @@
 [
   {
+    "id": "google-gemini-2026-12-24",
+    "date": "2026-12-24",
+    "reportedDate": "2026-12-29",
+    "title": "Google confirms theft of Gemini model code from cloud testing environment",
+    "organization": "Google / Alphabet",
+    "sector": "Cloud services / AI infrastructure",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Alphabet SEC filing confirms intrusion December 24–25 exploiting a vulnerability involving an employee credential. Code from Gemini 4 Hydrogen and Carbon copied; access blocked. Google reports no indications of model tampering, insider involvement, customer or training data access, or access to other models. Operations normal; law enforcement investigating.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+    "sourceName": "Alphabet Form 8-K, December 29",
+    "additionalSources": [
+      {
+        "name": "BleepingComputer, December 29",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+      },
+      {
+        "name": "Reuters, December 29",
+        "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+      }
+    ],
+    "confidence": "High; primary SEC filing. Exact vulnerability, actor and AI involvement unknown.",
+    "connection": "No verified link to November incidents or other recent attacks."
+  },
+  {
     "id": "go-outdoors-vendor-2026-12-28",
     "date": "2026-12-28",
     "reportedDate": "2026-12-29",
@@ -58,13 +83,17 @@
     "sector": "Public education / research",
     "type": "Developing report",
     "severity": "high",
-    "summary": "University confirmed a December 24 cybersecurity incident and precautionary restrictions on NetID-protected services including Microsoft 365, campus Wi-Fi, Brightspace, Zoom and Box. Winter classes delayed per December 27 update. December 28 reporting corroborates disruption. Initial access, data exposure, attribution and recovery timeline unknown.",
+    "summary": "University confirmed a December 24 cybersecurity incident and precautionary restrictions on NetID-protected services including Microsoft 365, campus Wi-Fi, Brightspace, Zoom and Box. Winter classes delayed per December 27 update. December 28 reporting corroborates disruption. Initial access, data exposure, attribution and recovery timeline unknown. December 28 official update confirms Campus Health temporarily closed, research impacts under assessment and payroll continuity efforts; personal financial data theft not confirmed. Banner Health and medical facilities operating normally.",
     "source": "https://it.arizona.edu/incident",
     "sourceName": "University of Arizona official incident updates, December 26–27",
     "additionalSources": [
       {
         "name": "The Record, December 28",
         "url": "https://therecord.media/arizona-cyberattack-university-ai"
+      },
+      {
+        "name": "Arizona Daily Star, December 29",
+        "url": "https://tucson.com/news/local/education/college/article_f6b7236c-c7d9-4db0-a454-e848e8c9def2.html"
       }
     ],
     "confidence": "High for incident and operational disruption; malicious intrusion mechanism not publicly verified.",
