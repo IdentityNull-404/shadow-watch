@@ -1,5 +1,41 @@
 [
   {
+    "id": "highmark-2026-12-29",
+    "date": "2026-12-29",
+    "reportedDate": "2026-12-29",
+    "title": "Highmark confirms unauthorized cloud software access",
+    "organization": "Highmark Inc.",
+    "sector": "Healthcare / insurance",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "December 29 disclosure: unauthorized access to employee cloud productivity software following social engineering. Separately, suspicious activity prompted precautionary shutdown of several systems. Intrusion date, personal data exposure and affected services unknown.",
+    "source": "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident",
+    "sourceName": "Highmark official statement",
+    "confidence": "High for unauthorized access; scope under investigation. Date is disclosure date.",
+    "connection": "No verified link to November incidents; relationship between the two Highmark investigations not established."
+  },
+  {
+    "id": "csg-forte-2026-12-29",
+    "date": "2026-12-29",
+    "reportedDate": "2026-12-29",
+    "title": "CSG cybersecurity incident disrupts telecom payment services",
+    "organization": "CSG Systems",
+    "sector": "Telecommunications / payment processing",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "CSG confirms cybersecurity-related service disruption and ongoing restoration on December 29. The Desk reports mid-December onset and impact on CSG Forte bill payments; Comcast, Charter, AT&T and Dish are named as vendor customers, not independently confirmed intrusion victims. AI involvement reported but not technically substantiated. Exact onset and data exposure unknown.",
+    "source": "https://www.csgi.com/csg-service-update",
+    "sourceName": "CSG official service update",
+    "additionalSources": [
+      {
+        "name": "The Desk, December 29",
+        "url": "https://thedesk.net/2026/12/csg-systems-ai-cyberattack-comcast-dish/"
+      }
+    ],
+    "confidence": "High for service disruption; downstream scope and AI claims based on reporting. Date is latest report date.",
+    "connection": "Shared payment vendor dependency; no verified connection to November incidents."
+  },
+  {
     "id": "google-gemini-2026-12-24",
     "date": "2026-12-24",
     "reportedDate": "2026-12-29",
