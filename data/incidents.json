@@ -1,5 +1,49 @@
 [
   {
+    "id": "phoenix-contact-cyberattack-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Industrial automation supplier Phoenix Contact confirms data theft and IT shutdown",
+    "organization": "Phoenix Contact",
+    "sector": "Industrial automation / critical infrastructure supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Phoenix Contact confirmed a December 26 cyberattack in a December 28 statement, including data theft and precautionary IT shutdown affecting business operations. The pattern suggests ransomware preparation; encryption, industrial product compromise and downstream customer intrusions are not established. Restrictions expected through the week. SecurityWeek reported December 29 that the company employs more than 1,000 people in the US.",
+    "source": "https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact",
+    "sourceName": "Phoenix Contact official statement, December 28",
+    "confidence": "Confirmed intrusion and theft; scope and attribution unknown",
+    "connection": "No verified link to November outages or downstream industrial control compromise.",
+    "additionalSources": [
+      {
+        "name": "SecurityWeek, December 29",
+        "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+      }
+    ]
+  },
+  {
+    "id": "united-bay-credit-union-nitrogen-claim-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Nitrogen claims data theft at Michigan United Bay Community Credit Union",
+    "organization": "United Bay Community Credit Union",
+    "sector": "Banking / Michigan",
+    "type": "Ransomware claim",
+    "severity": "high",
+    "summary": "Threat monitoring services reported a Nitrogen leak-site claim December 26–27; Credit Union Daily reported December 29 that the credit union, with approximately 19,100 members, had not publicly confirmed a breach. Data authenticity, scope, intrusion date and operational impact remain unverified. Members should monitor transactions and contact the credit union directly about suspicious activity.",
+    "source": "https://thecudaily.com/wyoming-becomes-4rth-state-to-declare-state-of-emergency-following-cyberattacks/",
+    "sourceName": "Credit Union Daily, December 29, 2026",
+    "confidence": "Claim reported by multiple monitors; breach unverified",
+    "connection": "No verified connection to November outages.",
+    "additionalSources": [
+      {
+        "name": "HIFY Radar, December 26",
+        "url": "https://hify.ai/radar/en/nitrogen-ransomware-lists-michigan-credit-union-united-bay"
+      },
+      {
+        "name": "Credit union official contact",
+        "url": "https://www.ubccu.org/services/contact-us"
+      }
+    ]
+  },
+  {
     "id": "minnesota-revenue-website-2026-12-15",
     "date": "2026-12-15",
     "reportedDate": "2026-12-28",
@@ -2918,7 +2962,7 @@
     "sector": "Federal government / Financial services",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "On November 24, The Verge reported that FinCEN disclosed unauthorized access to a limited subset of systems and took some services offline as a precaution. Online bank reporting remains available, although some services may be temporarily unavailable. The intrusion date, data exposure, vector and actor are undisclosed; entry date reflects public reporting. November 25 update: Reuters quoted an agency official confirming unauthorized access; investigators have found no evidence of compromise of the Bank Secrecy Act or beneficial ownership databases so far. Federal banking regulators issued joint reporting relief on November 25. December 17: WSJ reports the threat actor is no longer in FinCEN systems; full restoration and data exposure remain unverified. Separately, bank executives reportedly assess possible state-backed AI-assisted attacks, including reported Artex use in the banking sector. No forensic link to FinCEN or November outages is established. December 11 OCCRP reporting documented continued filing disruption and reported law enforcement access problems.",
+    "summary": "On November 24, The Verge reported that FinCEN disclosed unauthorized access to a limited subset of systems and took some services offline as a precaution. Online bank reporting remains available, although some services may be temporarily unavailable. The intrusion date, data exposure, vector and actor are undisclosed; entry date reflects public reporting. November 25 update: Reuters quoted an agency official confirming unauthorized access; investigators have found no evidence of compromise of the Bank Secrecy Act or beneficial ownership databases so far. Federal banking regulators issued joint reporting relief on November 25. December 17: WSJ reports the threat actor is no longer in FinCEN systems; full restoration and data exposure remain unverified. Separately, bank executives reportedly assess possible state-backed AI-assisted attacks, including reported Artex use in the banking sector. No forensic link to FinCEN or November outages is established. December 11 OCCRP reporting documented continued filing disruption and reported law enforcement access problems. December 28 FAQ: Treasury was notified of unusual activity November 18 and FinCEN took systems offline that day. Treasury says the actor is no longer in its systems and no residual or persistent threat has been identified.",
     "source": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
     "sourceName": "The Verge, November 24, 2026",
     "confidence": "High for agency-confirmed unauthorized access; scope and attribution unknown.",
@@ -2931,6 +2975,10 @@
       {
         "name": "Joint federal banking regulators statement, November 25",
         "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf"
+      },
+      {
+        "name": "FinCEN official FAQ, December 28",
+        "url": "https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf"
       }
     ],
     "sources": [
