@@ -1,5 +1,26 @@
 [
   {
+    "id": "apache-foundation-2026-12-08",
+    "date": "2026-12-08",
+    "reportedDate": "2026-12-30",
+    "title": "Apache Software Foundation discloses internal infrastructure breach",
+    "organization": "Apache Software Foundation",
+    "sector": "Open-source software supply chain",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "ASF detected unauthorized access on December 8 traced to a public Syncope demo and CVE-2026-149407. Internal systems, backups and stored credentials were accessed. ASF replaced potentially exposed credentials and closed access paths. No evidence of affected project source code or releases was reported.",
+    "source": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "sourceName": "BleepingComputer, December 30, quoting ASF",
+    "confidence": "Foundation-confirmed unauthorized access; theft and downstream compromise not established",
+    "connection": "No verified link to November incidents.",
+    "additionalSources": [
+      {
+        "name": "The Hacker News, December 30",
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      }
+    ]
+  },
+  {
     "id": "virginia-cyber-emergency-2026-12-31",
     "date": "2026-12-31",
     "title": "Virginia declares cybersecurity emergency after Christmas-period attacks",
@@ -25,12 +46,12 @@
     "title": "Datadog reportedly suffers unauthorized access affecting partner credentials",
     "organization": "Datadog",
     "sector": "Cloud monitoring / software supply chain",
-    "type": "Developing report",
+    "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Reuters reported December 31 that The Information cited a partner security notice describing unauthorized access earlier in the week using a stored application key. Partner API keys, organization settings and contact information were reportedly accessed. Exact intrusion date and downstream impact unknown; Datadog had not immediately responded to Reuters.",
+    "summary": "Reuters reported December 31 that The Information cited a partner security notice describing unauthorized access earlier in the week using a stored application key. Partner API keys, organization settings and contact information were reportedly accessed. Exact intrusion date and downstream impact unknown; Datadog had not immediately responded to Reuters. Datadog subsequently told Reuters on December 31 that a leaked employee credential affected a small number of partner network accounts, that the issue was remediated and that other systems and customers were unaffected.",
     "source": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
     "sourceName": "Reuters, December 31",
-    "confidence": "Reported partner notice; direct public confirmation pending",
+    "confidence": "Company confirmed limited partner security incident; detailed access mechanism reported by The Information.",
     "connection": "No verified link to November incidents."
   },
   {
@@ -1171,7 +1192,7 @@
     "sector": "Healthcare",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Orlando Health disclosed an overnight cyber event on December 21 affecting electronic systems and telephone lines. Restoration is underway; affected facilities, clinical impact, data exposure and recovery timeline remain unclear. Patients should consult official updates for appointments and call 911 in emergencies. December 22 reporting documents manual record keeping, postponed surgeries and some rescheduled appointments; emergency services reported unaffected. Cause and data exposure remain unconfirmed. December 24 update: FOX 35 reports the hospital says it is defending against the AI-enabled Artex tool. WFTV reported at 7:08 p.m. EST that MyChart access returned, although patients still report scheduling and information-access problems. Lawsuits allege Vortex stole data; the hospital has not confirmed theft or linked Vortex to the current disruption. December 26 update: provider explicitly confirms cyberattack and ARTEX defensive response; BleepingComputer reports provider believes incident contained, pending security verification before restoration. Entry vector and data theft unknown.",
+    "summary": "Orlando Health disclosed an overnight cyber event on December 21 affecting electronic systems and telephone lines. Restoration is underway; affected facilities, clinical impact, data exposure and recovery timeline remain unclear. Patients should consult official updates for appointments and call 911 in emergencies. December 22 reporting documents manual record keeping, postponed surgeries and some rescheduled appointments; emergency services reported unaffected. Cause and data exposure remain unconfirmed. December 24 update: FOX 35 reports the hospital says it is defending against the AI-enabled Artex tool. WFTV reported at 7:08 p.m. EST that MyChart access returned, although patients still report scheduling and information-access problems. Lawsuits allege Vortex stole data; the hospital has not confirmed theft or linked Vortex to the current disruption. December 26 update: provider explicitly confirms cyberattack and ARTEX defensive response; BleepingComputer reports provider believes incident contained, pending security verification before restoration. Entry vector and data theft unknown. December 31 update: Orlando Health confirmed systemwide access to core Epic systems restored that morning; some MyChart functions including scheduling, payments and refill requests remained unavailable.",
     "source": "https://www.wftv.com/news/local/cyber-event-orlando-health-disrupted-electronic-systems-phones/5NFQGOAD4ZDGJCN25DBYTBBIAY/",
     "sourceName": "WFTV, December 21, quoting Orlando Health",
     "additionalSources": [
