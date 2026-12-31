@@ -1,5 +1,39 @@
 [
   {
+    "id": "virginia-cyber-emergency-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Virginia declares cybersecurity emergency after Christmas-period attacks",
+    "organization": "Commonwealth of Virginia",
+    "sector": "State government / public services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Governor Abigail Spanberger declared a 45-day emergency December 31 following Christmas-period attacks affecting social services including CommonHelp and a vendor hosting Go Outdoors Virginia. Executive Order 27 authorizes up to $12 million and National Guard cybersecurity support. Data theft and attribution remain unknown.",
+    "source": "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks",
+    "sourceName": "FOX 5 DC, December 31",
+    "confidence": "Emergency and attacks reported; technical details unconfirmed",
+    "connection": "No verified common attacker or link to November incidents.",
+    "additionalSources": [
+      {
+        "name": "Washington Post, December 31",
+        "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-of-emergency-deploys-national-guard-over-cyberattacks/"
+      }
+    ]
+  },
+  {
+    "id": "datadog-partner-access-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Datadog reportedly suffers unauthorized access affecting partner credentials",
+    "organization": "Datadog",
+    "sector": "Cloud monitoring / software supply chain",
+    "type": "Developing report",
+    "severity": "high",
+    "summary": "Reuters reported December 31 that The Information cited a partner security notice describing unauthorized access earlier in the week using a stored application key. Partner API keys, organization settings and contact information were reportedly accessed. Exact intrusion date and downstream impact unknown; Datadog had not immediately responded to Reuters.",
+    "source": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+    "sourceName": "Reuters, December 31",
+    "confidence": "Reported partner notice; direct public confirmation pending",
+    "connection": "No verified link to November incidents."
+  },
+  {
     "id": "phoenix-contact-cyberattack-2026-12-26",
     "date": "2026-12-26",
     "title": "Industrial automation supplier Phoenix Contact confirms data theft and IT shutdown",
