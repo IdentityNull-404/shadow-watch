@@ -1,5 +1,19 @@
 [
   {
+    "id": "trihealth-intrusion-2026-12-28",
+    "date": "2026-12-28",
+    "title": "TriHealth confirms intrusion and file theft",
+    "organization": "TriHealth",
+    "sector": "Healthcare / Ohio",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "TriHealth detected unauthorized access December 28 and publicly confirmed file theft December 31. January 1 reporting reiterates that patient and staff data exposure remains undetermined. The provider reports containment and uninterrupted clinical operations. Wasp attribution and ransomware deployment remain unverified. Patients should verify unsolicited communications independently.",
+    "source": "https://www.trihealth.com/notices/cybersecurity-notice",
+    "sourceName": "TriHealth official notice; FOX19 https://www.fox19.com/2026/12/31/trihealth-hit-with-cybersecurity-breach-patient-care-operations-unaffected/",
+    "confidence": "Provider-confirmed intrusion and file removal; actor and data scope unknown",
+    "connection": "No verified technical link to November incidents."
+  },
+  {
     "id": "cloudradial-compromise-2026-12-24",
     "date": "2026-12-24",
     "title": "CloudRadial intrusion prompts Kaseya integration suspension",
