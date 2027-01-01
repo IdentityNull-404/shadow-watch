@@ -1,5 +1,35 @@
 [
   {
+    "id": "zapier-2026-03-30",
+    "date": "2026-03-30",
+    "reportedDate": "2026-12-31",
+    "title": "Zapier confirms unauthorized access to internal analytics and workflow configurations",
+    "organization": "Zapier",
+    "sector": "Cloud services / automation",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Zapier disclosed unauthorized queries through a compromised staff account in Looker from March 30 through July 27. Customer records and workflow configurations were queried; plaintext credentials in workflow steps should be treated as exposed, including deleted or paused workflows. No evidence of exposure of standard App Connections credentials or execution payloads. Rotate and revoke plaintext credentials at issuing services and audit logs.",
+    "source": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+    "sourceName": "Zapier official security bulletin, December 31",
+    "confidence": "Vendor-confirmed unauthorized access; downstream misuse and exact scope unknown",
+    "connection": "No verified link to November incidents."
+  },
+  {
+    "id": "tsd-2026-12-27",
+    "date": "2026-12-27",
+    "reportedDate": "2027-01-01",
+    "title": "TSD rental software cyber incident disrupts airport rental operators",
+    "organization": "TSD",
+    "sector": "Transportation / rental software",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "TSD confirmed unauthorized activity and precautionary system shutdowns on December 27. Auto Rental News reported January 1 that airport rental operators in Florida experienced payment processing disruptions, delays and cancellations. Consumer data scope and number of affected operators remain unknown.",
+    "source": "https://www.autorentalnews.com/news/tsd-rental-operators-respond-to-cyberattack",
+    "sourceName": "Auto Rental News, January 1, quoting TSD",
+    "confidence": "Vendor-confirmed unauthorized activity; data theft and actor unknown",
+    "connection": "No verified link to November incidents."
+  },
+  {
     "id": "apache-foundation-2026-12-08",
     "date": "2026-12-08",
     "reportedDate": "2026-12-30",
