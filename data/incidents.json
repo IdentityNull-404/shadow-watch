@@ -1,5 +1,19 @@
 [
   {
+    "id": "cloudradial-compromise-2026-12-24",
+    "date": "2026-12-24",
+    "title": "CloudRadial intrusion prompts Kaseya integration suspension",
+    "organization": "CloudRadial",
+    "sector": "Managed IT / cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "CloudRadial detected unauthorized development and billing system access December 24 and unauthorized portal sign-ins December 27. December 31 update confirmed activity on some partner portals. Kaseya suspended its integration as a precaution December 31 at 18:05 EST; it reports no evidence of compromise of its own systems or downstream customers. Rotate integration credentials and verify invoice changes independently.",
+    "source": "https://status.cloudradial.com/incident/1167797",
+    "sourceName": "CloudRadial security notice; Kaseya advisory https://status.kaseya.com/incidents/s00kc9qcksgx",
+    "confidence": "Vendor-confirmed unauthorized access; downstream scope and attribution unknown",
+    "connection": "Kaseya integration is documented; no verified link to November incidents or common attacker."
+  },
+  {
     "id": "stryker-ransomware-claim-2026-12-31",
     "date": "2026-12-31",
     "title": "Whitearmor claims access to Stryker data",
