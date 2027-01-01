@@ -1,5 +1,33 @@
 [
   {
+    "id": "zerotier-intrusion-2026-12-21",
+    "date": "2026-12-21",
+    "title": "ZeroTier confirms intrusion and potential hosted controller key exposure",
+    "organization": "ZeroTier",
+    "sector": "Networking / Cloud",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Unauthorized access December 18–22, detected December 21 and disclosed December 24. Internal network, databases and limited billing data accessed; hosted controller keys potentially exposed, not confirmed. Preliminary cause is a patched suspected zero-day in Legacy Central. Vendor recommends recreating hosted networks, migrating devices and resetting MFA. Self-hosted controllers and software distributions unaffected according to vendor.",
+    "source": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "sourceName": "ZeroTier official incident notice; The Hacker News December 31",
+    "confidence": "Vendor-confirmed intrusion; controller key access unverified",
+    "connection": "No verified technical link to November incidents."
+  },
+  {
+    "id": "zoho-intrusion-disclosed-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Zoho confirms theft of internal customer records",
+    "organization": "Zoho",
+    "sector": "Cloud / Business software",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Disclosed December 30, updated December 31; intrusion date undisclosed. Two US employees were socially engineered and customer interaction records copied. Potential exposure includes contact, subscription, invoice and support information. Customer application data, credentials and bank/card numbers unaffected according to vendor. Verify payment requests independently.",
+    "source": "https://www.zoho.com/blog/general/security-notice.html",
+    "sourceName": "Zoho official security notice",
+    "confidence": "Vendor-confirmed theft; affected customer count undisclosed",
+    "connection": "No verified technical link to November incidents."
+  },
+  {
     "id": "trihealth-intrusion-2026-12-28",
     "date": "2026-12-28",
     "title": "TriHealth confirms intrusion and file theft",
