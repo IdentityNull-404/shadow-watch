@@ -1,5 +1,30 @@
 [
   {
+    "id": "auvik-network-monitoring-2026-12-28",
+    "date": "2026-12-28",
+    "reportedDate": "2027-01-02",
+    "title": "Auvik confirms expanded exposure of user contact details and support tickets",
+    "organization": "Auvik",
+    "sector": "Cloud services / network management",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Suspicious activity detected December 28; API keys revoked December 29 after unauthorized access to hashed keys. January 1 vendor update confirmed contact information for existing users and read-only access to comments on about 4,000 support tickets across 1,100 customer accounts. No evidence of customer collector access or access to device credentials, configurations or remote management through the exposed information. TrafficInsights maintenance may leave gaps in flow data through January 3. Review support tickets and rotate any exposed secrets.",
+    "source": "https://hacked.com/news/auvik-breach-support-tickets-user-data/",
+    "sourceName": "Hacked.com January 2 reporting",
+    "confidence": "Vendor-confirmed unauthorized access as reported by multiple sources; actor and initial access method unknown",
+    "connection": "No verified connection to monitored November incidents.",
+    "additionalSources": [
+      {
+        "name": "MSP Incidents vendor notice mirror",
+        "url": "https://mspincidents.com/alerts/a559e8091f44e7d04df288f9"
+      },
+      {
+        "name": "Oware Labs technical analysis",
+        "url": "https://oware.ai/labs/auvik-trafficinsights-evidence-gap/"
+      }
+    ]
+  },
+  {
     "id": "37signals-billing-2026-12-30",
     "date": "2026-12-30",
     "reportedDate": "2026-12-30",
