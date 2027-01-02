@@ -1,5 +1,30 @@
 [
   {
+    "id": "foxit-admin-console-2026-12-29",
+    "date": "2026-12-29",
+    "reportedDate": "2026-12-31",
+    "title": "Foxit confirms cross-tenant intrusion and expands affected services",
+    "organization": "Foxit",
+    "sector": "Cloud services / enterprise identity",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "Foxit detected malicious activity December 29 linked to reconnaissance November 24. A cross-tenant authorization flaw exposed integration settings and credentials including SAML and Microsoft Entra client secrets. Unauthorized Entra application sign-ins were observed. Emergency fix December 30. January 1 evening update identifies unauthorized activity involving Foxit eSign, Foxit Account and internal systems; containment remains incomplete. Administrators should revoke affected secrets and preserve logs.",
+    "source": "https://www.foxit.com/support/security-advisories/",
+    "sourceName": "Foxit security advisories",
+    "confidence": "Vendor-confirmed intrusion; full scope and attribution unknown",
+    "connection": "Microsoft Entra is a downstream affected integration; no verified link to November Microsoft 365 outage or other monitored incidents.",
+    "additionalSources": [
+      {
+        "name": "Foxit December 31 disclosure via Business Wire",
+        "url": "https://via.ritzau.dk/pressemeddelelse/15376706/foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems?lang=en&publisherId=90456"
+      },
+      {
+        "name": "Foxit January 1 evening update via Business Wire",
+        "url": "https://via.ritzau.dk/pressemeddelelse/15378145/foxit-provides-update-on-cybersecurity-incident-investigation-identifies-additional-affected-services?lang=en&publisherId=90456"
+      }
+    ]
+  },
+  {
     "id": "zerotier-intrusion-2026-12-21",
     "date": "2026-12-21",
     "title": "ZeroTier confirms intrusion and potential hosted controller key exposure",
