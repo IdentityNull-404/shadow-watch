@@ -1,5 +1,26 @@
 [
   {
+    "id": "37signals-billing-2026-12-30",
+    "date": "2026-12-30",
+    "reportedDate": "2026-12-30",
+    "title": "37signals confirms unauthorized access to 75,868 customer accounts",
+    "organization": "37signals",
+    "sector": "Cloud services",
+    "type": "Confirmed cyberattack",
+    "severity": "high",
+    "summary": "January 1 postmortem confirms unauthorized billing-record access using a production key accidentally published in public code in December 2025. Names, email addresses and account details were accessed; some records included billing details and two included bank account numbers. No passwords, full card numbers or customer product content were accessed according to the vendor. Key revoked December 30; earlier misuse cannot be ruled out because detailed logs cover only about a month. FBI notified January 1. Beware targeted invoice phishing.",
+    "source": "https://37signals.com/notice/2026-12-30",
+    "sourceName": "37signals customer notice",
+    "confidence": "Vendor-confirmed unauthorized access; actor unknown",
+    "connection": "No verified connection to monitored November incidents.",
+    "additionalSources": [
+      {
+        "name": "37signals January 1 technical postmortem",
+        "url": "https://37signals.com/notice/2026-12-30/post-mortem"
+      }
+    ]
+  },
+  {
     "id": "foxit-admin-console-2026-12-29",
     "date": "2026-12-29",
     "reportedDate": "2026-12-31",
