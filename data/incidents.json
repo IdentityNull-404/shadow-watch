@@ -439,11 +439,21 @@
     "sector": "Managed IT services / supply chain",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Huntress observed limited exploitation targeting one organization on December 28 following public disclosure on December 27. Halo reported patching hosted instances and restoring them on December 28; fixes are available for self-hosted customers. Integrations may expose downstream client credentials if compromised. Review vendor fixes, isolate unpatched self-hosted servers and investigate suspicious access. Downstream compromise and attribution are not established.",
+    "summary": "Huntress observed limited exploitation targeting one organization on December 28 following public disclosure on December 27. Halo reported patching hosted instances and restoring them on December 28; fixes are available for self-hosted customers. Integrations may expose downstream client credentials if compromised. Review vendor fixes, isolate unpatched self-hosted servers and investigate suspicious access. Downstream compromise and attribution are not established. December 31 CISA KEV listing, reported January 1: CVE-2026-160777, federal remediation deadline January 3, 2027. Vendor acknowledges exploitation of some unpatched self-hosted instances; stable 2.250.115 and beta 2.264.9 are patched versions. Review for prior compromise. A separate early December incident is not established as exploitation of this CVE.",
     "source": "https://www.huntress.com/blog/halo2shell-halopsa",
     "sourceName": "Huntress original technical research, December 28",
     "confidence": "Exploitation observed by Huntress; scope limited to one observed target, downstream impact unknown.",
-    "connection": "Microsoft 365 integrations represent potential downstream exposure, not evidence of a connection to November outages."
+    "connection": "Microsoft 365 integrations represent potential downstream exposure, not evidence of a connection to November outages.",
+    "additionalSources": [
+      {
+        "name": "The Next Web, January 1 — federal deadline",
+        "url": "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa"
+      },
+      {
+        "name": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ]
   },
   {
     "id": "adalflow-pypi-2026-12-24",
@@ -504,7 +514,7 @@
     "sector": "Education / cloud services",
     "type": "Confirmed cyberattack",
     "severity": "high",
-    "summary": "Global LMS shutdown began December 26. On December 27 Blackboard confirmed unauthorized access to a limited subset of customer environments. Its CEO identified a single sign-on configuration issue, as reported by ForeThreat. Restoration began December 27; most services expected within 24–36 hours, with some customers requiring configuration changes. SAML signed assertion update included. Data theft and attribution remain unconfirmed. December 28 SecurityWeek reporting identifies the US government cloud among affected services; this establishes outage scope, not government data compromise.",
+    "summary": "Global LMS shutdown began December 26. On December 27 Blackboard confirmed unauthorized access to a limited subset of customer environments. Its CEO identified a single sign-on configuration issue, as reported by ForeThreat. Restoration began December 27; most services expected within 24–36 hours, with some customers requiring configuration changes. SAML signed assertion update included. Data theft and attribution remain unconfirmed. December 28 SecurityWeek reporting identifies the US government cloud among affected services; this establishes outage scope, not government data compromise. December 29 vendor update, corroborated January 1: seven customer environments in Europe and Bahrain were accessed using techniques including SSO forgery; no evidence of access to other customer environments. Most LMS services restored December 28. No indication of ransomware; data theft remains unconfirmed.",
     "source": "https://blackboardinc.statuspage.io/",
     "sourceName": "Blackboard official status",
     "additionalSources": [
@@ -519,6 +529,14 @@
       {
         "name": "SecurityWeek, December 28",
         "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+      },
+      {
+        "name": "Blackboard outage updates",
+        "url": "https://www.blackboard.com/outage-updates"
+      },
+      {
+        "name": "January 1 reporting on vendor scope",
+        "url": "https://mr1tech.co.za/2027/01/01/blackboard-outage-security-incident-students-staff-guide/"
       }
     ],
     "confidence": "Vendor confirms unauthorized access; SSO detail reported from CEO letter; no confirmed data theft.",
